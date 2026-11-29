@@ -8,7 +8,7 @@ import { LUNAR_MONTHS, WEEKDAYS, formatFullDate } from "@/lib/text";
  * Ngày hôm nay (dương + âm lịch). Tính trên trình duyệt sau khi tải trang:
  * trang được tạo sẵn lúc build nên nếu tính ở máy chủ, ngày sẽ bị "đóng băng".
  */
-export function TopBar({ note }: { note: string }) {
+export function TodayLine({ className }: { className?: string }) {
   const [today, setToday] = useState<string | null>(null);
 
   useEffect(() => {
@@ -20,11 +20,8 @@ export function TopBar({ note }: { note: string }) {
   }, []);
 
   return (
-    <div className="topbar">
-      <div className="container">
-        <span suppressHydrationWarning>{today ?? " "}</span>
-        <span className="topbar-note">{note}</span>
-      </div>
-    </div>
+    <span className={className} suppressHydrationWarning>
+      {today ?? " "}
+    </span>
   );
 }

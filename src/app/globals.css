@@ -1,30 +1,39 @@
-/* =========================================================
+﻿/* =========================================================
    Gia phả họ Nguyễn — hệ thống thiết kế
-   Phong cách: truyền thống tinh gọn. Nền giấy kem, đỏ son làm điểm nhấn,
-   vàng chỉ dùng cho đường kẻ mảnh. Mọi màu đều có bản sáng/tối.
+   Phong cách: di sản hiện đại. Đỏ mận đậm cho các dải tối (đầu trang, chân trang),
+   vàng kim làm điểm nhấn, nền ngà cho phần nội dung. Mọi màu đều có bản sáng/tối.
    ========================================================= */
 
 :root {
   color-scheme: light dark;
 
-  --paper: light-dark(#faf6ee, #16110e);
-  --surface: light-dark(#ffffff, #1f1915);
-  --surface-2: light-dark(#f4ecdd, #2a221c);
-  --ink: light-dark(#2b211b, #efe6da);
-  --ink-2: light-dark(#6a5c52, #b3a596);
-  --line: light-dark(#e7dccb, #3a2f27);
-  --line-strong: light-dark(#d6c6ad, #4d3f34);
-  --accent: light-dark(#a3161c, #e57a6f);
-  --accent-hover: light-dark(#86101a, #f0968c);
-  --accent-soft: light-dark(#f8e7e2, #3a1d19);
-  --accent-ink: light-dark(#fff8ec, #1a0d0b);
-  --gold: light-dark(#b88a2e, #d4ac5a);
-  --gold-soft: light-dark(#f3e6c6, #3a2f1a);
+  /* Bảng màu di sản: đỏ mận, vàng kim, nền ngà */
+  --maroon-950: #1c0708;
+  --maroon-900: #2a0a0c;
+  --maroon-800: #3a0d0d;
+  --maroon-700: #5c0120;
+  --gold-500: #d4af37;
+  --gold-300: #e7c76b;
+  --ivory: #fbf8f1;
+
+  --paper: light-dark(#fbf8f1, #140809);
+  --surface: light-dark(#ffffff, #1f0e0f);
+  --surface-2: light-dark(#f5eedf, #2b1517);
+  --ink: light-dark(#2a1a14, #f1e7d8);
+  --ink-2: light-dark(#6b5a4e, #bba895);
+  --line: light-dark(#eadfca, #3c2427);
+  --line-strong: light-dark(#d9c7a5, #563539);
+  --accent: light-dark(#7b1020, #ec8b86);
+  --accent-hover: light-dark(#5c0120, #f5a8a3);
+  --accent-soft: light-dark(#f7e6e3, #3d1a1c);
+  --accent-ink: light-dark(#fff8ec, #1c0708);
+  --gold: light-dark(#b8922a, #d9b955);
+  --gold-soft: light-dark(#f6ecd0, #3a2e17);
   --female: light-dark(#b07a1a, #d9a94d);
 
-  --r-sm: 6px;
-  --r: 10px;
-  --r-lg: 16px;
+  --r-sm: 4px;
+  --r: 8px;
+  --r-lg: 14px;
 
   --s1: 4px;
   --s2: 8px;
@@ -35,14 +44,13 @@
   --s7: 48px;
   --s8: 64px;
 
-  --shadow: 0 1px 2px rgb(60 30 10 / 0.06), 0 4px 16px -8px rgb(60 30 10 / 0.14);
-  --header-h: 64px;
-  --ease: 150ms ease;
+  --shadow: 0 1px 2px rgb(40 10 10 / 0.06), 0 8px 24px -12px rgb(40 10 10 / 0.18);
+  --header-h: 72px;
+  --ease: 200ms ease;
 
   --font-sans: var(--font-body), system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-serif: var(--font-display), Georgia, "Times New Roman", serif;
-}
-:root[data-theme="light"] {
+}:root[data-theme="light"] {
   color-scheme: light;
 }
 :root[data-theme="dark"] {
@@ -168,22 +176,68 @@ p {
   font-variant-numeric: tabular-nums;
 }
 
-/* ---------- Tiêu đề trang ---------- */
+/* ---------- Tiêu đề trang: dải tối tràn viền ---------- */
 .page-header {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
   justify-content: space-between;
-  gap: var(--s3) var(--s5);
-  margin-bottom: var(--s5);
+  gap: var(--s4) var(--s5);
+  margin: calc(-1 * clamp(24px, 4vw, 40px)) calc(50% - 50vw) var(--s6);
+  padding: clamp(40px, 6vw, 72px) max(clamp(16px, 4vw, 32px), calc(50vw - 590px + clamp(16px, 4vw, 32px)))
+    clamp(28px, 4vw, 44px);
+  background:
+    radial-gradient(ellipse at 80% 0%, rgb(212 175 55 / 0.14), transparent 55%),
+    linear-gradient(180deg, var(--maroon-900), var(--maroon-800));
+  color: #f4e9d6;
+  overflow: hidden;
+}
+.page-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-500), transparent);
+  opacity: 0.6;
+}
+.page-header .eyebrow {
+  color: var(--gold-300);
 }
 .page-header h1 {
-  font-size: clamp(24px, 3.2vw, 30px);
+  font-size: clamp(28px, 4vw, 42px);
+  color: #fff;
 }
 .page-header p {
-  margin: var(--s2) 0 0;
+  margin: var(--s3) 0 0;
   max-width: 68ch;
-  color: var(--ink-2);
+  color: rgb(244 233 214 / 0.78);
+}
+.page-header p b {
+  color: var(--gold-300);
+}
+.page-header .btn {
+  background: transparent;
+  border-color: rgb(231 199 107 / 0.5);
+  color: #f4e9d6;
+}
+.page-header .btn:hover {
+  background: rgb(231 199 107 / 0.12);
+  color: #fff;
+}
+.page-header .btn-primary,
+.page-header .btn-gold {
+  background: var(--gold-500);
+  border-color: var(--gold-500);
+  color: var(--maroon-900);
+}
+.page-header .btn-primary:hover,
+.page-header .btn-gold:hover {
+  background: var(--gold-300);
+  border-color: var(--gold-300);
+  color: var(--maroon-900);
 }
 .page-header-actions {
   display: flex;
@@ -262,6 +316,39 @@ p {
   background: var(--accent-hover);
   border-color: var(--accent-hover);
   color: var(--accent-ink);
+}
+/* Nút vàng kim chữ in hoa nhỏ, dùng trên nền tối */
+.btn-gold {
+  background: var(--gold-500);
+  border-color: var(--gold-500);
+  color: var(--maroon-900);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 0 var(--s5);
+  border-radius: var(--r-sm);
+}
+.btn-gold:hover {
+  background: var(--gold-300);
+  border-color: var(--gold-300);
+  color: var(--maroon-900);
+}
+.btn-outline-light {
+  background: transparent;
+  border-color: rgb(255 255 255 / 0.45);
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0 var(--s5);
+  border-radius: var(--r-sm);
+}
+.btn-outline-light:hover {
+  background: rgb(255 255 255 / 0.1);
+  border-color: #fff;
+  color: #fff;
 }
 .btn-ghost {
   border-color: transparent;
@@ -562,26 +649,81 @@ mark {
     display: none;
   }
 }
+/* Chân trang tối */
 .site-footer {
   margin-top: auto;
-  background: var(--surface-2);
-  color: var(--ink-2);
-  border-top: 1px solid var(--line);
+  background: var(--maroon-950);
+  color: rgb(244 233 214 / 0.7);
   font-size: 14px;
+  border-top: 1px solid rgb(212 175 55 / 0.25);
 }
-.site-footer .container {
+.site-footer a {
+  color: rgb(244 233 214 / 0.85);
+}
+.site-footer a:hover {
+  color: var(--gold-300);
+}
+.footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
+  gap: var(--s6);
+  padding-block: var(--s7) var(--s6);
+}
+.footer-brand {
+  display: flex;
+  gap: var(--s4);
+  align-items: flex-start;
+}
+.footer-brand svg {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  color: var(--gold-500);
+}
+.footer-brand b {
+  display: block;
+  font: 700 18px/1.3 var(--font-serif);
+  color: #fff;
+  margin-bottom: 4px;
+}
+.footer-brand i {
+  display: block;
+  margin-top: var(--s2);
+  font-family: var(--font-serif);
+  color: var(--gold-300);
+}
+.footer-col h2 {
+  font: 600 12px/1.4 var(--font-sans);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-500);
+  margin-bottom: var(--s3);
+}
+.footer-col ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.footer-col li {
+  padding: 3px 0;
+}
+.footer-bottom {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: var(--s2) var(--s5);
-  padding-block: var(--s5);
+  padding-block: var(--s4);
+  border-top: 1px solid rgb(244 233 214 / 0.1);
+  font-size: 13px;
+  color: rgb(244 233 214 / 0.55);
 }
-.site-footer b {
-  color: var(--ink);
-  font-weight: 600;
-}
-.site-footer i {
-  font-family: var(--font-serif);
+@media (max-width: 760px) {
+  .footer-main {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

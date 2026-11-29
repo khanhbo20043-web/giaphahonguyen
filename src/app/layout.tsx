@@ -1,10 +1,12 @@
 import type { Metadata, Viewport } from "next";
+import Link from "next/link";
 import type { ReactNode } from "react";
-import { Be_Vietnam_Pro, Noto_Serif } from "next/font/google";
+import { Be_Vietnam_Pro, Merriweather } from "next/font/google";
+import { Emblem } from "@/components/Emblem";
 import { SiteHeader } from "@/components/SiteHeader";
-import { themeScript } from "@/lib/theme";
-import { TopBar } from "@/components/TopBar";
+import { TodayLine } from "@/components/TopBar";
 import { clan } from "@/lib/genealogy";
+import { themeScript } from "@/lib/theme";
 import "./globals.css";
 
 const body = Be_Vietnam_Pro({
@@ -15,9 +17,9 @@ const body = Be_Vietnam_Pro({
   display: "swap",
 });
 
-const display = Noto_Serif({
+const display = Merriweather({
   subsets: ["vietnamese", "latin"],
-  weight: ["600", "700"],
+  weight: ["400", "700", "900"],
   style: ["normal", "italic"],
   variable: "--font-display",
   display: "swap",
@@ -36,10 +38,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#faf6ee" },
-    { media: "(prefers-color-scheme: dark)", color: "#16110e" },
-  ],
+  themeColor: "#2a0a0c",
   width: "device-width",
   initialScale: 1,
 };
@@ -54,15 +53,54 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <a className="skip" href="#main">
           Bỏ qua, tới nội dung chính
         </a>
-        <TopBar note="Lập từ sơ đồ gia phả và danh sách con cháu" />
-        <SiteHeader surname={clan.surname} title={clan.title} place={clan.place.short} />
+        <SiteHeader title={clan.title} />
         <main id="main">{children}</main>
         <footer className="site-footer">
-          <div className="container">
+          <div className="container footer-main">
+            <div className="footer-brand">
+              <Emblem />
+              <div>
+                <b>{clan.title}</b>
+                <span>
+                  {clan.branchLabel} · {clan.place.full}
+                </span>
+                <i>{clan.motto}</i>
+              </div>
+            </div>
+            <nav className="footer-col" aria-labelledby="ft-tra-cuu">
+              <h2 id="ft-tra-cuu">Tra cứu</h2>
+              <ul>
+                <li>
+                  <Link href="/pha-do">Phả đồ dòng họ</Link>
+                </li>
+                <li>
+                  <Link href="/pha-ky">Phả ký các đời</Link>
+                </li>
+                <li>
+                  <Link href="/ngay-gio">Ngày giỗ trong năm</Link>
+                </li>
+              </ul>
+            </nav>
+            <nav className="footer-col" aria-labelledby="ft-dong-gop">
+              <h2 id="ft-dong-gop">Cùng tiếp nối</h2>
+              <ul>
+                <li>
+                  <Link href="/bo-sung">Đóng góp tư liệu</Link>
+                </li>
+                <li>
+                  <Link href="/pha-do?so-do=cac-doi-tren">Các đời trên</Link>
+                </li>
+                <li>
+                  <Link href="/">Trang chủ</Link>
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <div className="container footer-bottom">
             <span>
-              <b>{clan.title}</b> · {clan.place.full}
+              © {new Date().getFullYear()} {clan.title} — Uống nước nhớ nguồn.
             </span>
-            <i>{clan.motto}</i>
+            <TodayLine />
           </div>
         </footer>
       </body>

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
@@ -162,9 +162,9 @@ export default async function PersonPage({ params }: { params: Promise<Params> }
 
   return (
     <article className="container page">
+      {/* Đầu trang: dải tối */}
+      <div className={`page-header ${styles.band}`}>
       <Breadcrumb chain={chain} />
-
-      {/* Đầu trang */}
       <header className={styles.head}>
         <Avatar name={displayName(p)} seed={p.id} female={female} photo={p.photo} size={88} className={styles.avatar} />
         <div className={styles.headText}>
@@ -191,6 +191,7 @@ export default async function PersonPage({ params }: { params: Promise<Params> }
           <BackButton />
         </div>
       </header>
+      </div>
 
       <div className={styles.layout}>
         {/* Cột trái: thông tin + ghi chú */}
