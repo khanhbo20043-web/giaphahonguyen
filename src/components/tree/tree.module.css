@@ -1,4 +1,4 @@
-/* ---------- Khung chung ---------- */
+﻿/* ---------- Khung chung ---------- */
 .shell {
   display: flex;
   flex-direction: column;
@@ -79,6 +79,7 @@
   border-radius: var(--r);
   overflow: hidden;
 
+  --tree-line: light-dark(#9c7a3c, #b8955a);
   --xy-background-color: var(--surface);
   --xy-background-pattern-color: var(--line-strong);
   --xy-edge-stroke: var(--gold);
@@ -100,10 +101,6 @@
   height: 100dvh;
   border-radius: 0;
   border: 0;
-}
-.canvas :global(.react-flow__edge.edge-path .react-flow__edge-path) {
-  stroke: var(--accent);
-  stroke-width: 2.5;
 }
 .canvas :global(.react-flow__node) {
   cursor: pointer;
@@ -141,6 +138,9 @@
 }
 .minimap :global(.mm-male) {
   fill: color-mix(in srgb, var(--accent) 75%, transparent);
+}
+.minimap :global(.mm-row) {
+  display: none;
 }
 .minimap :global(.mm-female) {
   fill: var(--female);
@@ -186,70 +186,128 @@
   }
 }
 
+/* ---------- Dải đời (trục) ---------- */
+.row {
+  width: 100%;
+  height: 100%;
+  border-top: 1px dashed color-mix(in srgb, var(--gold) 45%, transparent);
+  pointer-events: none;
+}
+.row[data-odd] {
+  background: color-mix(in srgb, var(--surface-2) 55%, transparent);
+}
+.rowLabel {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.2;
+}
+.rowLabel b {
+  font: 700 20px var(--font-serif);
+  color: var(--accent);
+}
+.rowLabel small {
+  font-size: 12px;
+  color: var(--ink-2);
+}
+
+/* Trục đời cố định bên trái */
+.axis {
+  position: absolute;
+  z-index: 4;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 92px;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--surface);
+  border-right: 1.5px solid var(--tree-line);
+  box-shadow: 4px 0 12px -8px rgb(60 30 10 / 0.25);
+}
+.axisCell {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.15;
+  border-top: 1px dashed color-mix(in srgb, var(--gold) 45%, transparent);
+}
+.axisCell[data-odd] {
+  background: var(--surface-2);
+}
+.axisCell b {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+.axisCell small {
+  font-size: 11px;
+  color: var(--ink-2);
+}
+.canvas :global(.react-flow__panel.bottom.left) {
+  left: 92px;
+}
+@media (max-width: 640px) {
+  .axis {
+    width: 64px;
+  }
+  .canvas :global(.react-flow__panel.bottom.left) {
+    left: 64px;
+  }
+}
+
 /* ---------- Ô người ---------- */
 .node {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 3px;
-  width: 168px;
-  height: 112px;
-  padding: 8px 10px 10px 13px;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 156px;
+  height: 92px;
+  padding: 10px 10px 12px;
+  text-align: center;
   background: var(--surface);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--r);
-  box-shadow: 0 1px 2px rgb(60 30 10 / 0.06);
-  overflow: visible;
+  border: 1.5px solid var(--tree-line);
+  border-top: 5px solid var(--accent);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px -2px rgb(60 30 10 / 0.18);
   transition:
     border-color var(--ease),
     box-shadow var(--ease),
     background var(--ease);
 }
-.node::before {
-  content: "";
-  position: absolute;
-  left: -1px;
-  top: -1px;
-  bottom: -1px;
-  width: 4px;
-  border-radius: var(--r) 0 0 var(--r);
-  background: var(--accent);
-}
-.female::before {
-  background: var(--female);
+.female {
+  border-top-color: var(--female);
 }
 .node:hover {
-  border-color: var(--gold);
-  box-shadow: var(--shadow);
+  box-shadow: 0 6px 16px -6px rgb(60 30 10 / 0.35);
 }
 .onPath {
-  background: var(--surface-2);
-  border-color: var(--gold);
+  background: var(--accent-soft);
+  border-color: var(--accent);
 }
 .selected {
-  border: 2px solid var(--accent);
-  box-shadow: 0 0 0 4px var(--accent-soft), var(--shadow);
+  border-color: var(--accent);
+  border-width: 2.5px;
+  border-top-width: 5px;
+  box-shadow: 0 0 0 4px var(--accent-soft), 0 6px 16px -6px rgb(60 30 10 / 0.35);
 }
 .hit {
-  box-shadow: 0 0 0 4px var(--gold-soft), 0 0 0 5px var(--gold);
-}
-.gen {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--gold);
-  line-height: 1.2;
-}
-.nameRow {
-  display: flex;
-  align-items: center;
-  gap: 8px;
+  box-shadow: 0 0 0 3px var(--surface), 0 0 0 6px var(--gold);
 }
 .name {
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.25;
+  font: 700 15px/1.25 var(--font-serif);
   color: var(--ink);
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -257,6 +315,7 @@
   overflow: hidden;
 }
 .meta {
+  max-width: 100%;
   font-size: 12px;
   line-height: 1.3;
   color: var(--ink-2);
@@ -273,10 +332,10 @@
   min-width: 34px;
   height: 24px;
   padding: 0 8px;
-  border: 1px solid var(--gold);
+  border: 1.5px solid var(--tree-line);
   border-radius: 12px;
   background: var(--surface);
-  color: light-dark(#7d5a14, #e6c37a);
+  color: var(--ink);
   font-size: 12px;
   font-weight: 700;
   line-height: 1;
@@ -285,8 +344,9 @@
     color var(--ease);
 }
 .toggle:hover {
-  background: var(--gold);
-  color: var(--surface);
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
 }
 .handle {
   opacity: 0;
@@ -297,7 +357,6 @@
   min-height: 0;
   border: 0;
 }
-
 /* ---------- Bảng chi tiết ---------- */
 .detailPanel {
   margin: var(--s3);

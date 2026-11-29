@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import {
   Background,
@@ -20,8 +20,9 @@ import { CloseIcon, ExpandIcon, HomeIcon, ListIcon, SearchIcon } from "@/compone
 import { normalize } from "@/lib/text";
 import type { ChartId, TreeNode } from "@/lib/types";
 import { DetailPanel } from "./DetailPanel";
-import { layoutTree, NODE_H, type PersonFlowNode } from "./layout";
-import { PersonNode } from "./PersonNode";
+import { GenAxis } from "./GenAxis";
+import { layoutTree, NODE_H, type FlowNode, type GenRowNode } from "./layout";
+import { GenRow, PersonNode } from "./PersonNode";
 import styles from "./tree.module.css";
 
 interface Props {
@@ -31,7 +32,7 @@ interface Props {
   collapseFrom: number;
 }
 
-const nodeTypes: NodeTypes = { person: PersonNode };
+const nodeTypes: NodeTypes = { person: PersonNode, genRow: GenRow };
 const MAX_HITS = 30;
 
 type ViewRequest = { kind: "root" } | { kind: "node"; id: string };
@@ -41,7 +42,7 @@ const prefersReducedMotion = () =>
 
 function Tree({ nodes, charts, collapseFrom }: Props) {
   const router = useRouter();
-  const flow = useReactFlow<PersonFlowNode>();
+  const flow = useReactFlow<FlowNode>();
   const wrapRef = useRef<HTMLDivElement>(null);
 
   /* ---------- Chỉ mục ---------- */
@@ -295,13 +296,13 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
 
       {/* Khung cây */}
       <div ref={wrapRef} className={styles.canvas} data-fullscreen={fullscreen || undefined}>
-        <ReactFlow<PersonFlowNode>
+        <ReactFlow<FlowNode>
           nodes={layout.nodes}
           edges={layout.edges}
           nodeTypes={nodeTypes}
           onInit={() => setReady(true)}
-          onNodeClick={(_, n) => setFocus(n.id)}
-          onNodeDoubleClick={(_, n) => router.push(`/nguoi/${n.id}`)}
+          onNodeClick={(_, n) => n.type === "person" && setFocus(n.id)}
+          onNodeDoubleClick={(_, n) => n.type === "person" && router.push(`/nguoi/${n.id}`)}
           onPaneClick={() => setFocus(null)}
           nodesDraggable={false}
           nodesConnectable={false}
@@ -331,11 +332,12 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
             zoomable
             position="bottom-right"
             className={styles.minimap}
-            nodeClassName={(n) => ((n as PersonFlowNode).data.person.female ? "mm-female" : "mm-male")}
+            nodeClassName={(n) => (n.type !== "person" ? "mm-row" : (n as FlowNode & { type: "person" }).data.person.female ? "mm-female" : "mm-male")}
             nodeBorderRadius={6}
             ariaLabel="Bản đồ thu nhỏ của phả đồ"
           />
-          <Panel position="top-left" className={styles.legend}>
+          <GenAxis rows={layout.nodes.filter((n): n is GenRowNode => n.type === "genRow")} />
+          <Panel position="top-center" className={styles.legend}>
             <span>
               <i className={styles.dotMale} /> Nam
             </span>
