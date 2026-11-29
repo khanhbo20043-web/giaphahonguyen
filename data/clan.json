@@ -1,0 +1,23 @@
+{
+  "surname": "Nguyễn",
+  "title": "Gia phả họ Nguyễn",
+  "place": {
+    "short": ["Khánh Thành", "Yên Thành", "Nghệ An"],
+    "full": "Xóm Mỹ Khánh, Khánh Thành, Yên Thành, Nghệ An"
+  },
+  "branchLabel": "Phái 2, Chi 1",
+  "charts": {
+    "chi-truong": { "label": "Chi trưởng, từ cụ Hướng (Viện)", "rootNote": "tính từ cụ Hướng" },
+    "cac-doi-tren": { "label": "Các đời trên, từ cụ Khiếu", "rootNote": "tính từ cụ Khiếu" }
+  },
+  "intro": [
+    "Người xưa dạy rằng con người có tổ có tông, như cây có cội, như sông có nguồn. Gia phả là sợi chỉ nối các đời với nhau, để con cháu dù ở phương nào cũng biết mình từ đâu mà ra và nhớ về quê hương Khánh Thành, Yên Thành, Nghệ An.",
+    "Trang này được lập từ sơ đồ gia phả họ Nguyễn và danh sách con cháu Phái 2, Chi 1 do dòng họ lưu giữ. Các cụ đời trước phần lớn mới ghi được tên thường gọi; ngày sinh, ngày mất, ngày giỗ và tiểu sử sẽ được con cháu tiếp tục bổ sung."
+  ],
+  "motto": "Cây có cội, nước có nguồn",
+  "privacy": {
+    "birthDateForLiving": "full",
+    "allowSearchEngines": false
+  },
+  "defaultCollapseFromGeneration": 3
+}

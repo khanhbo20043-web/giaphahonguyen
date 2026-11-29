@@ -1,0 +1,6382 @@
+[
+ {
+  "id": "p1",
+  "callName": "Hướng",
+  "gender": "male",
+  "chart": "chi-truong",
+  "alias": "tên khác: Viện",
+  "spouses": [
+   {
+    "name": "Thường"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p2",
+  "callName": "Tư",
+  "gender": "male",
+  "parentId": "p1",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p3",
+  "callName": "Thư",
+  "gender": "male",
+  "parentId": "p1",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Diệu"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p4",
+  "callName": "Hoàn",
+  "gender": "male",
+  "parentId": "p3",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Xoai"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p5",
+  "callName": "Thống",
+  "gender": "male",
+  "parentId": "p4",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p6",
+  "callName": "Oánh",
+  "gender": "female",
+  "parentId": "p4",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p7",
+  "callName": "Hương",
+  "gender": "female",
+  "parentId": "p4",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p8",
+  "callName": "Thế",
+  "gender": "female",
+  "parentId": "p4",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p9",
+  "callName": "Giảng",
+  "gender": "male",
+  "parentId": "p3",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Hòe"
+   }
+  ],
+  "notes": [
+   "Nhánh ông Tràng"
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p10",
+  "callName": "Diêu",
+  "gender": "male",
+  "parentId": "p9",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Hòe"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p11",
+  "callName": "Phiên",
+  "gender": "male",
+  "parentId": "p10",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Đảm"
+   },
+   {
+    "name": "Xoai"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p12",
+  "callName": "Tường",
+  "gender": "male",
+  "parentId": "p11",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p13",
+  "callName": "Thụy",
+  "gender": "male",
+  "parentId": "p11",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p14",
+  "callName": "Nghị",
+  "gender": "male",
+  "parentId": "p11",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p15",
+  "callName": "Tùng",
+  "gender": "male",
+  "parentId": "p11",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p16",
+  "callName": "Liệu",
+  "gender": "male",
+  "parentId": "p11",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p17",
+  "callName": "Đào",
+  "gender": "male",
+  "parentId": "p11",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p18",
+  "callName": "Tích",
+  "gender": "male",
+  "parentId": "p11",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p19",
+  "callName": "Loan",
+  "gender": "female",
+  "parentId": "p11",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p20",
+  "callName": "Lợi",
+  "gender": "female",
+  "parentId": "p11",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p21",
+  "callName": "Bách",
+  "gender": "female",
+  "parentId": "p11",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p22",
+  "callName": "Thúy",
+  "gender": "male",
+  "parentId": "p10",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Tám"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p23",
+  "callName": "Thí",
+  "gender": "male",
+  "parentId": "p22",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p24",
+  "callName": "Dương",
+  "gender": "male",
+  "parentId": "p22",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p25",
+  "callName": "Huy",
+  "gender": "male",
+  "parentId": "p22",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p26",
+  "callName": "Nhỏ",
+  "gender": "male",
+  "parentId": "p22",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p27",
+  "callName": "Mỹ",
+  "gender": "female",
+  "parentId": "p22",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p28",
+  "callName": "Nhuận",
+  "gender": "female",
+  "parentId": "p22",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p29",
+  "callName": "Giai",
+  "gender": "male",
+  "parentId": "p10",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Khai"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p30",
+  "callName": "Hiệp",
+  "gender": "male",
+  "parentId": "p29",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p31",
+  "callName": "Căn",
+  "gender": "female",
+  "parentId": "p29",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p32",
+  "callName": "Bản",
+  "gender": "female",
+  "parentId": "p29",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p33",
+  "callName": "Doãn",
+  "gender": "female",
+  "parentId": "p29",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p34",
+  "callName": "Tiếp",
+  "gender": "male",
+  "parentId": "p29",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p35",
+  "callName": "Ngạn",
+  "gender": "female",
+  "parentId": "p10",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p36",
+  "callName": "Vinh",
+  "gender": "female",
+  "parentId": "p10",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p37",
+  "callName": "Thận",
+  "gender": "female",
+  "parentId": "p10",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p38",
+  "callName": "Điển",
+  "gender": "female",
+  "parentId": "p10",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p39",
+  "callName": "Lễ",
+  "gender": "female",
+  "parentId": "p10",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p40",
+  "callName": "Toản",
+  "gender": "male",
+  "parentId": "p9",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p41",
+  "callName": "Nữ",
+  "gender": "female",
+  "parentId": "p9",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p42",
+  "callName": "Công",
+  "gender": "female",
+  "parentId": "p9",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p43",
+  "callName": "Nguyễn Luận",
+  "gender": "male",
+  "parentId": "p3",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Diện"
+   },
+   {
+    "name": "Nguyên"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p44",
+  "callName": "Thiều",
+  "gender": "male",
+  "parentId": "p43",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Quý"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p45",
+  "callName": "Bạt",
+  "gender": "male",
+  "parentId": "p44",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Giới"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p46",
+  "callName": "Hy",
+  "gender": "female",
+  "parentId": "p45",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p47",
+  "callName": "Liêu",
+  "gender": "male",
+  "parentId": "p45",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Thể"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p48",
+  "callName": "Dưu",
+  "gender": "male",
+  "parentId": "p47",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Thi"
+   },
+   {
+    "name": "Tạo"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p49",
+  "callName": "Hườn",
+  "gender": "female",
+  "parentId": "p48",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p50",
+  "callName": "Em",
+  "gender": "female",
+  "parentId": "p48",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p51",
+  "callName": "Cầu",
+  "gender": "male",
+  "parentId": "p48",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Chung"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p52",
+  "name": "Nguyễn Thị Xuân",
+  "callName": "Xuân",
+  "gender": "female",
+  "parentId": "p51",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p53",
+  "name": "Nguyễn Thị Lan",
+  "callName": "Lan",
+  "gender": "female",
+  "parentId": "p51",
+  "chart": "chi-truong",
+  "status": "Mất khi còn nhỏ",
+  "source": "so-do"
+ },
+ {
+  "id": "p54",
+  "name": "Nguyễn Văn Thu",
+  "callName": "Thu",
+  "gender": "male",
+  "parentId": "p51",
+  "chart": "chi-truong",
+  "residence": "Tân An, Tân Kỳ, Nghệ An",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Kiều"
+   },
+   {
+    "name": "Nguyễn Thị Bình"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p55",
+  "callName": "Thanh",
+  "gender": "female",
+  "parentId": "p54",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p56",
+  "callName": "Thân",
+  "gender": "female",
+  "parentId": "p54",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p57",
+  "name": "Nguyễn Văn Mạnh",
+  "callName": "Mạnh",
+  "gender": "male",
+  "parentId": "p54",
+  "chart": "chi-truong",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Hằng",
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p58",
+  "name": "Nguyễn Thị Hải Yến",
+  "callName": "Yến",
+  "gender": "female",
+  "parentId": "p54",
+  "chart": "chi-truong",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p59",
+  "name": "Nguyễn Thị Dung",
+  "callName": "Dung",
+  "gender": "female",
+  "parentId": "p51",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p60",
+  "name": "Nguyễn Thị Nhàn",
+  "callName": "Nhàn",
+  "gender": "female",
+  "parentId": "p51",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p61",
+  "name": "Nguyễn Văn Lâm",
+  "callName": "Lâm",
+  "gender": "male",
+  "parentId": "p51",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "10/02/1975"
+  },
+  "residence": "TP Đồng Xoài, Bình Phước",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Thanh Vân",
+    "birth": {
+     "solar": "08/08/1979"
+    },
+    "hometown": "Xóm Mỹ Khánh, Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p62",
+  "name": "Nguyễn Nam Khánh",
+  "callName": "Khánh",
+  "gender": "male",
+  "parentId": "p61",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "01/03/2004"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p63",
+  "name": "Nguyễn Ngọc Huyền Trân",
+  "callName": "Trân",
+  "gender": "female",
+  "parentId": "p61",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "29/11/2009"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p64",
+  "name": "Nguyễn Văn Trường",
+  "callName": "Trường",
+  "gender": "male",
+  "parentId": "p51",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "01/01/1979",
+   "lunar": "12/03/1978"
+  },
+  "residence": "TP Đồng Xoài, Bình Phước",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Đoàn Thị Thanh",
+    "birth": {
+     "solar": "24/04/1984"
+    },
+    "hometown": "Xóm Mỹ Khánh, Khánh Thành"
+   }
+  ],
+  "notes": [
+   "Theo xác nhận của gia đình (29/11/2026): tên đúng là Trường (sơ đồ ghi nhầm là Trương)."
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p65",
+  "name": "Nguyễn Trung Hiếu",
+  "callName": "Hiếu",
+  "gender": "male",
+  "parentId": "p64",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "19/01/2010"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p66",
+  "name": "Nguyễn Trung Kiên",
+  "callName": "Kiên",
+  "gender": "male",
+  "parentId": "p64",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "02/04/2015"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p67",
+  "name": "Nguyễn Văn Thọ",
+  "callName": "Thọ",
+  "gender": "male",
+  "parentId": "p51",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "02/05/1981"
+  },
+  "residence": "Đồng Nai",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Tuyết Anh",
+    "birth": {
+     "solar": "07/04/1982"
+    },
+    "hometown": "Xóm Mỹ Khánh, Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p68",
+  "name": "Nguyễn Hoàng Quân",
+  "callName": "Quân",
+  "gender": "male",
+  "parentId": "p67",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "20/02/2011",
+   "lunar": "18/01/2011"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p69",
+  "name": "Nguyễn Hoàng Khánh An",
+  "callName": "An",
+  "gender": "female",
+  "parentId": "p67",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "02/09/2016",
+   "lunar": "01/02/2016"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p70",
+  "callName": "Bảo",
+  "gender": "female",
+  "parentId": "p48",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p71",
+  "callName": "Ngọc",
+  "gender": "male",
+  "parentId": "p48",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Hảo"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p72",
+  "name": "Nguyễn Văn Kỳ",
+  "callName": "Kỳ",
+  "gender": "male",
+  "parentId": "p71",
+  "chart": "chi-truong",
+  "residence": "Quỳ Hợp, Nghệ An",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Hồng"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p73",
+  "name": "Nguyễn Thị Phương",
+  "callName": "Phương",
+  "gender": "female",
+  "parentId": "p72",
+  "chart": "chi-truong",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p74",
+  "gender": "male",
+  "parentId": "p72",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p75",
+  "name": "Nguyễn Văn Quy",
+  "callName": "Quy",
+  "gender": "male",
+  "parentId": "p71",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "22/06/1971"
+  },
+  "residence": "Liên bang Nga",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Lê Thị Mai",
+    "birth": {
+     "solar": "25/07/1978"
+    },
+    "hometown": "Xóm Mỹ Khánh, Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p76",
+  "name": "Nguyễn Thị Tuyết Nga",
+  "callName": "Nga",
+  "gender": "female",
+  "parentId": "p75",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "04/02/2004"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p77",
+  "name": "Nguyễn Thị Minh Ánh",
+  "callName": "Ánh",
+  "gender": "female",
+  "parentId": "p75",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "25/02/2006"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p78",
+  "name": "Nguyễn Văn Hoàng Tùng",
+  "callName": "Tùng",
+  "gender": "male",
+  "parentId": "p75",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "25/03/2010"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p79",
+  "name": "Nguyễn Thị Thanh Trúc",
+  "callName": "Trúc",
+  "gender": "female",
+  "parentId": "p75",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "01/01/2016"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p80",
+  "name": "Nguyễn Thị Phượng",
+  "callName": "Phượng",
+  "gender": "female",
+  "parentId": "p71",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p81",
+  "callName": "Long",
+  "gender": "female",
+  "parentId": "p71",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p82",
+  "name": "Nguyễn Văn Hòe",
+  "callName": "Hòe",
+  "gender": "male",
+  "parentId": "p71",
+  "chart": "chi-truong",
+  "residence": "Xóm Mỹ Khánh, Khánh Thành",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p83",
+  "callName": "Trang",
+  "gender": "female",
+  "parentId": "p48",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p84",
+  "callName": "Điểm",
+  "gender": "female",
+  "parentId": "p48",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p85",
+  "callName": "Đừu",
+  "gender": "male",
+  "parentId": "p47",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Chung"
+   },
+   {
+    "name": "Đông"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p86",
+  "callName": "Cư",
+  "gender": "male",
+  "parentId": "p85",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p87",
+  "callName": "Vụ",
+  "gender": "male",
+  "parentId": "p85",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Huê"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p88",
+  "name": "Nguyễn Thị Vân",
+  "callName": "Vân",
+  "gender": "female",
+  "parentId": "p87",
+  "chart": "chi-truong",
+  "hometown": "Đồng Nai",
+  "source": "so-do"
+ },
+ {
+  "id": "p89",
+  "name": "Nguyễn Văn Đức",
+  "callName": "Đức",
+  "gender": "male",
+  "parentId": "p87",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "20/03/1977"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Thu",
+    "birth": {
+     "solar": "03/05/1976"
+    },
+    "hometown": "Xóm Mỹ Khánh, Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p90",
+  "name": "Nguyễn Văn Cảnh",
+  "callName": "Cảnh",
+  "gender": "male",
+  "parentId": "p89",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "20/05/2000"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p91",
+  "name": "Nguyễn Thị Thành",
+  "callName": "Thành",
+  "gender": "female",
+  "parentId": "p89",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "16/12/2001"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p92",
+  "name": "Nguyễn Văn Công",
+  "callName": "Công",
+  "gender": "male",
+  "parentId": "p89",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "28/07/2005"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p93",
+  "callName": "Tỉu",
+  "gender": "female",
+  "parentId": "p47",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p94",
+  "callName": "Tiu",
+  "gender": "male",
+  "parentId": "p47",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Tân"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p95",
+  "callName": "Lý",
+  "gender": "male",
+  "parentId": "p94",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Lan"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p96",
+  "name": "Nguyễn Thị Tuyết",
+  "callName": "Tuyết",
+  "gender": "female",
+  "parentId": "p95",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p97",
+  "name": "Nguyễn Văn Nguyệt",
+  "callName": "Nguyệt",
+  "gender": "male",
+  "parentId": "p95",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "10/10/1975"
+  },
+  "residence": "Ba Lan",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Đặng Thị Vinh",
+    "birth": {
+     "solar": "09/02/1980"
+    },
+    "residence": "Xóm Mỹ Khánh, Khánh Thành",
+    "hometown": "Xóm Mỹ Khánh, Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p98",
+  "name": "Nguyễn Văn Bách",
+  "callName": "Bách",
+  "gender": "male",
+  "parentId": "p97",
+  "chart": "chi-truong",
+  "residence": "Xóm Mỹ Khánh, Khánh Thành",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p99",
+  "name": "Nguyễn Văn Thảo",
+  "callName": "Thảo",
+  "gender": "male",
+  "parentId": "p97",
+  "chart": "chi-truong",
+  "residence": "Xóm Mỹ Khánh, Khánh Thành",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p100",
+  "name": "Nguyễn Thảo Sương",
+  "callName": "Sương",
+  "gender": "female",
+  "parentId": "p97",
+  "chart": "chi-truong",
+  "residence": "Xóm Mỹ Khánh, Khánh Thành",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p101",
+  "callName": "Quang",
+  "gender": "male",
+  "parentId": "p95",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p102",
+  "callName": "Kha",
+  "gender": "male",
+  "parentId": "p95",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p103",
+  "name": "Nguyễn Văn Vinh",
+  "callName": "Vinh",
+  "gender": "male",
+  "parentId": "p95",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "20/09/1978"
+  },
+  "residence": "Tổ 2, phường Tân Phong, TP Lai Châu, Lai Châu",
+  "hometown": "Khánh Thành, Yên Thành, Nghệ An",
+  "spouses": [
+   {
+    "name": "Trần Thị Lan Anh",
+    "birth": {
+     "solar": "18/09/1978"
+    },
+    "residence": "Tổ 2, phường Tân Phong, TP Lai Châu, Lai Châu",
+    "hometown": "Hiền Ninh, Sóc Sơn, Hà Nội"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p104",
+  "name": "Nguyễn Văn Sơn",
+  "callName": "Sơn",
+  "gender": "male",
+  "parentId": "p103",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "02/08/2007"
+  },
+  "residence": "Tổ 2, phường Tân Phong, TP Lai Châu, Lai Châu",
+  "hometown": "Khánh Thành, Yên Thành, Nghệ An",
+  "source": "so-do"
+ },
+ {
+  "id": "p105",
+  "name": "Nguyễn Văn Hải",
+  "callName": "Hải",
+  "gender": "male",
+  "parentId": "p103",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "04/06/2011"
+  },
+  "residence": "Tổ 2, phường Tân Phong, TP Lai Châu, Lai Châu",
+  "hometown": "Khánh Thành, Yên Thành, Nghệ An",
+  "source": "so-do"
+ },
+ {
+  "id": "p106",
+  "name": "Nguyễn Thị Hoa",
+  "callName": "Hoa",
+  "gender": "female",
+  "parentId": "p95",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p107",
+  "callName": "Liện",
+  "gender": "male",
+  "parentId": "p94",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Nhiêm"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p108",
+  "name": "Nguyễn Văn Yên",
+  "callName": "Yên",
+  "gender": "male",
+  "parentId": "p107",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "25/12/1980",
+   "lunar": "19/11/1980"
+  },
+  "residence": "Bắc Từ Liêm, Hà Nội",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Thạch Thị Trung",
+    "birth": {
+     "solar": "18/08/1988",
+     "lunar": "07/07/1988"
+    },
+    "residence": "Bắc Từ Liêm, Hà Nội",
+    "hometown": "Phúc Thành Yên Thành",
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p109",
+  "name": "Nguyễn Thị Mai Trang",
+  "callName": "Trang",
+  "gender": "female",
+  "parentId": "p108",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "05/01/2013",
+   "lunar": "22/03/2013"
+  },
+  "residence": "Bắc Từ Liêm, Hà Nội",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p110",
+  "name": "Nguyễn Thùy Dung",
+  "callName": "Dung",
+  "gender": "female",
+  "parentId": "p108",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "25/10/2017",
+   "lunar": "09/06/2017"
+  },
+  "residence": "Bắc Từ Liêm, Hà Nội",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p111",
+  "callName": "Thành",
+  "gender": "male",
+  "parentId": "p107",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p112",
+  "name": "Nguyễn Xuân Đạt",
+  "callName": "Đạt",
+  "gender": "male",
+  "parentId": "p107",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "30/05/1988",
+   "lunar": "15/04/1988"
+  },
+  "residence": "Xóm 1, Tăng Thành",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Thái Thị Mai",
+    "birth": {
+     "solar": "12/12/1995",
+     "lunar": "21/10/1995"
+    },
+    "residence": "Xóm 1, Tăng Thành",
+    "hometown": "Xóm 8, Đồng Thành",
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p113",
+  "name": "Nguyễn Bảo Phát",
+  "callName": "Phát",
+  "gender": "male",
+  "parentId": "p112",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "09/09/2022",
+   "lunar": "14/08/2022"
+  },
+  "residence": "Xóm 1, Tăng Thành",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p114",
+  "callName": "Thanh",
+  "gender": "female",
+  "parentId": "p107",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p115",
+  "callName": "Thừu",
+  "gender": "male",
+  "parentId": "p47",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Mai"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p116",
+  "callName": "Hội",
+  "gender": "male",
+  "parentId": "p115",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Bơ"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p117",
+  "name": "Nguyễn Thị Thủy",
+  "callName": "Thủy",
+  "gender": "female",
+  "parentId": "p116",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p118",
+  "name": "Nguyễn Thị Ngân",
+  "callName": "Ngân",
+  "gender": "female",
+  "parentId": "p116",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p119",
+  "name": "Nguyễn Văn Hà",
+  "callName": "Hà",
+  "gender": "male",
+  "parentId": "p116",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "29/10/1978",
+   "lunar": "28/09/1978"
+  },
+  "residence": "TP Đồng Xoài, Bình Phước",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Đổng Thị Tiến",
+    "residence": "TP Đồng Xoài, Bình Phước"
+   },
+   {
+    "name": "Bùi Thị Thu Hiền",
+    "birth": {
+     "solar": "29/04/1985",
+     "lunar": "10/03/1985"
+    },
+    "residence": "TP Đồng Xoài, Bình Phước",
+    "hometown": "Xóm Mỹ Khánh, Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p120",
+  "name": "Nguyễn Tiến Sơn",
+  "callName": "Sơn",
+  "gender": "male",
+  "parentId": "p119",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "06/10/2007",
+   "lunar": "26/08/2007"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p121",
+  "name": "Nguyễn Tiến Dũng",
+  "callName": "Dũng",
+  "gender": "male",
+  "parentId": "p119",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "06/06/2010",
+   "lunar": "25/04/2010"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p122",
+  "name": "Nguyễn Hoàng Bách",
+  "callName": "Bách",
+  "gender": "male",
+  "parentId": "p119",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "20/10/2022",
+   "lunar": "25/09/2022"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p123",
+  "name": "Nguyễn Văn Giang",
+  "callName": "Giang",
+  "gender": "male",
+  "parentId": "p116",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "27/04/1981",
+   "lunar": "23/03/1981"
+  },
+  "residence": "TP Đồng Xoài, Bình Phước",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Dương Thị Vân",
+    "birth": {
+     "solar": "06/12/1982",
+     "lunar": "21/04/1982"
+    },
+    "residence": "TP Đồng Xoài, Bình Phước",
+    "hometown": "Xóm 3, Yên Thắng-Yên Mô-Ninh Bình"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p124",
+  "name": "Nguyễn Dương Anh Thư",
+  "callName": "Thư",
+  "gender": "female",
+  "parentId": "p123",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "25/09/2009",
+   "lunar": "08/07/2009"
+  },
+  "residence": "TP Đồng Xoài, Bình Phước",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p125",
+  "name": "Nguyễn Dương Tú Quyên",
+  "callName": "Quyên",
+  "gender": "female",
+  "parentId": "p123",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "27/12/2013",
+   "lunar": "25/11/2013"
+  },
+  "residence": "TP Đồng Xoài, Bình Phước",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p126",
+  "name": "Nguyễn Văn Hợi",
+  "callName": "Hợi",
+  "gender": "male",
+  "parentId": "p116",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "15/06/1984"
+  },
+  "residence": "Xóm Mỹ Khánh, Khánh Thành",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Hạnh",
+    "birth": {
+     "solar": "15/08/1984"
+    }
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p127",
+  "name": "Nguyễn Thị Hồng Nhung",
+  "callName": "Nhung",
+  "gender": "female",
+  "parentId": "p126",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "19/10/2006"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p128",
+  "callName": "Tùng",
+  "gender": "male",
+  "parentId": "p126",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p129",
+  "name": "Nguyễn Thị Thanh Trúc",
+  "callName": "Trúc",
+  "gender": "female",
+  "parentId": "p126",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "23/09/2016"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p130",
+  "name": "Nguyễn Anh Tuấn",
+  "callName": "Tuấn",
+  "gender": "male",
+  "parentId": "p126",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "22/04/2009"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p131",
+  "callName": "Hợp",
+  "gender": "male",
+  "parentId": "p115",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Bơ"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p132",
+  "name": "Nguyễn Văn Tuyển",
+  "callName": "Tuyển",
+  "gender": "male",
+  "parentId": "p131",
+  "chart": "chi-truong",
+  "birth": {
+   "lunar": "03/10/1975"
+  },
+  "residence": "Tân Châu, Tây Ninh",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Phan Thị Lịnh",
+    "birth": {
+     "lunar": "10/10/1977"
+    },
+    "residence": "Tân Châu, Tây Ninh",
+    "hometown": "Xóm Mỹ Khánh, Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p133",
+  "name": "Nguyễn Văn Tình",
+  "callName": "Tình",
+  "gender": "male",
+  "parentId": "p132",
+  "chart": "chi-truong",
+  "birth": {
+   "lunar": "04/11/1997"
+  },
+  "residence": "Ba Lan",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p134",
+  "name": "Nguyễn Văn Tài",
+  "callName": "Tài",
+  "gender": "male",
+  "parentId": "p132",
+  "chart": "chi-truong",
+  "birth": {
+   "lunar": "09/03/1999"
+  },
+  "residence": "Bình Dương",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p135",
+  "name": "Nguyễn Thị Huyền",
+  "callName": "Huyền",
+  "gender": "female",
+  "parentId": "p131",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p136",
+  "gender": "male",
+  "parentId": "p135",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p137",
+  "gender": "female",
+  "parentId": "p135",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p138",
+  "gender": "female",
+  "parentId": "p135",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p139",
+  "name": "Nguyễn Văn Tam",
+  "callName": "Tam",
+  "gender": "male",
+  "parentId": "p131",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "06/05/1982"
+  },
+  "residence": "Xóm Mỹ Khánh, Khánh Thành",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Hà Thị Dung",
+    "birth": {
+     "solar": "20/08/1986"
+    },
+    "hometown": "Xóm Mỹ Khánh, Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p140",
+  "name": "Nguyễn Văn An",
+  "callName": "An",
+  "gender": "male",
+  "parentId": "p139",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "21/10/2009"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p141",
+  "name": "Nguyễn Hà Thu Hằng",
+  "callName": "Hằng",
+  "gender": "female",
+  "parentId": "p139",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "03/02/2015"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p142",
+  "gender": "female",
+  "parentId": "p139",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p143",
+  "name": "Nguyễn Văn Tứ",
+  "callName": "Tứ",
+  "gender": "male",
+  "parentId": "p131",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "20/10/1987"
+  },
+  "residence": "Bình Dương",
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Thu",
+    "birth": {
+     "solar": "10/10/1989"
+    },
+    "hometown": "Xóm Mỹ Khánh, Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p144",
+  "name": "Nguyễn Thị Thanh Phương",
+  "callName": "Phương",
+  "gender": "female",
+  "parentId": "p143",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "05/05/2014"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p145",
+  "name": "Nguyễn Thị Thảo",
+  "callName": "Thảo",
+  "gender": "female",
+  "parentId": "p143",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "24/02/2018"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p146",
+  "name": "Nguyễn Văn Phúc",
+  "callName": "Phúc",
+  "gender": "male",
+  "parentId": "p143",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "10/06/2020"
+  },
+  "hometown": "Xóm Mỹ Khánh, Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p147",
+  "callName": "Lai",
+  "gender": "female",
+  "parentId": "p115",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p148",
+  "callName": "Khính",
+  "gender": "male",
+  "parentId": "p47",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Rớt"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p149",
+  "callName": "Hương",
+  "gender": "female",
+  "parentId": "p148",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p150",
+  "callName": "Xoai",
+  "gender": "male",
+  "parentId": "p45",
+  "chart": "chi-truong",
+  "alias": "thường gọi là Cố Nghệ",
+  "spouses": [
+   {
+    "name": "Vịnh"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p151",
+  "callName": "Chính",
+  "gender": "female",
+  "parentId": "p150",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p152",
+  "callName": "Chuyên",
+  "gender": "female",
+  "parentId": "p150",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p153",
+  "callName": "Hùng",
+  "gender": "male",
+  "parentId": "p150",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Hiền"
+   }
+  ],
+  "notes": [
+   "Chồng: ông Hoành"
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p154",
+  "callName": "Hiên",
+  "gender": "female",
+  "parentId": "p153",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p155",
+  "callName": "Nguyên",
+  "gender": "female",
+  "parentId": "p153",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p156",
+  "callName": "Viện",
+  "gender": "male",
+  "parentId": "p153",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Phan Thị Lan",
+    "birth": {
+     "solar": "10/01/1959"
+    },
+    "hometown": "Xóm 8, Liên Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p157",
+  "callName": "Hương",
+  "gender": "female",
+  "parentId": "p156",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p158",
+  "name": "Nguyễn Văn Nhâm",
+  "callName": "Nhâm",
+  "gender": "male",
+  "parentId": "p156",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "22/05/1982"
+  },
+  "hometown": "Liên Thành",
+  "spouses": [
+   {
+    "name": "Phạm Thị Tư",
+    "birth": {
+     "solar": "03/06/1981"
+    }
+   }
+  ],
+  "notes": [
+   "Sơ đồ ghi tên là Nhận"
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p159",
+  "name": "Nguyễn Thị Sen",
+  "callName": "Sen",
+  "gender": "female",
+  "parentId": "p158",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "15/05/2004"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p160",
+  "name": "Nguyễn Văn Đức",
+  "callName": "Đức",
+  "gender": "male",
+  "parentId": "p158",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "17/10/2009"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p161",
+  "name": "Nguyễn Văn Mạnh",
+  "callName": "Mạnh",
+  "gender": "male",
+  "parentId": "p158",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "01/06/2011"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p162",
+  "name": "Nguyễn Văn Quý",
+  "callName": "Quý",
+  "gender": "male",
+  "parentId": "p156",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "25/05/1985"
+  },
+  "residence": "Tân Châu, Tây Ninh",
+  "hometown": "Xóm 8, Liên Thành",
+  "spouses": [
+   {
+    "name": "Ngô Thị Hồng",
+    "birth": {
+     "solar": "06/06/1986"
+    },
+    "residence": "Tân Châu, Tây Ninh",
+    "hometown": "Xóm 8, Liên Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p163",
+  "name": "Nguyễn Văn Tuấn",
+  "callName": "Tuấn",
+  "gender": "male",
+  "parentId": "p162",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "22/09/2007"
+  },
+  "residence": "Tân Châu, Tây Ninh",
+  "hometown": "Xóm 8, Liên Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p164",
+  "name": "Nguyễn Văn Tài",
+  "callName": "Tài",
+  "gender": "male",
+  "parentId": "p162",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "06/04/2013"
+  },
+  "residence": "Tân Châu, Tây Ninh",
+  "hometown": "Xóm 8, Liên Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p165",
+  "callName": "Hâm",
+  "gender": "female",
+  "parentId": "p162",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p166",
+  "name": "Nguyễn Gia Hân",
+  "callName": "Hân",
+  "gender": "female",
+  "parentId": "p162",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "11/04/2023"
+  },
+  "residence": "Tân Châu, Tây Ninh",
+  "hometown": "Xóm 8, Liên Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p167",
+  "callName": "Toán",
+  "gender": "female",
+  "parentId": "p153",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p168",
+  "callName": "Thúy",
+  "gender": "female",
+  "parentId": "p153",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p169",
+  "name": "Nguyễn Văn Lục",
+  "callName": "Lục",
+  "gender": "male",
+  "parentId": "p153",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "03/12/1965"
+  },
+  "hometown": "Xóm 8, Liên Thành",
+  "spouses": [
+   {
+    "name": "Trần Thị Sáu",
+    "birth": {
+     "solar": "16/06/1966"
+    },
+    "hometown": "Xóm 8, Liên Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p170",
+  "name": "Nguyễn Thị Nhung",
+  "callName": "Nhung",
+  "gender": "female",
+  "parentId": "p169",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "20/01/1985"
+  },
+  "hometown": "Xóm 8, Liên Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p171",
+  "name": "Nguyễn Thị Hồng",
+  "callName": "Hồng",
+  "gender": "female",
+  "parentId": "p169",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "07/07/1988"
+  },
+  "hometown": "Xóm 8, Liên Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p172",
+  "name": "Nguyễn Thị Tuyết",
+  "callName": "Tuyết",
+  "gender": "female",
+  "parentId": "p169",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "02/02/1991"
+  },
+  "hometown": "Xóm 8, Liên Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p173",
+  "name": "Nguyễn Thị Phương",
+  "callName": "Phương",
+  "gender": "female",
+  "parentId": "p169",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "04/04/2000"
+  },
+  "hometown": "Xóm 8, Liên Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p174",
+  "name": "Nguyễn Thị Hoà",
+  "callName": "Hoà",
+  "gender": "female",
+  "parentId": "p169",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "08/08/2002"
+  },
+  "hometown": "Xóm 8, Liên Thành",
+  "notes": [
+   "Sơ đồ ghi tên là Hòa"
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p175",
+  "name": "Nguyễn Văn Hiệp",
+  "callName": "Hiệp",
+  "gender": "male",
+  "parentId": "p169",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "06/02/2003"
+  },
+  "hometown": "Xóm 8, Liên Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p176",
+  "callName": "Bảy",
+  "gender": "female",
+  "parentId": "p153",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p177",
+  "callName": "Tám",
+  "gender": "female",
+  "parentId": "p153",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p178",
+  "callName": "Hảo",
+  "gender": "male",
+  "parentId": "p150",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Á"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p179",
+  "callName": "Huê",
+  "gender": "female",
+  "parentId": "p178",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p180",
+  "name": "Nguyễn Văn Kim",
+  "callName": "Kim",
+  "gender": "male",
+  "parentId": "p178",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "02/12/1950"
+  },
+  "spouses": [
+   {
+    "name": "Bơ"
+   },
+   {
+    "name": "Phan Thị Tám",
+    "birth": {
+     "solar": "06/06/1959"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p181",
+  "name": "Nguyễn Văn Quyết",
+  "callName": "Quyết",
+  "gender": "male",
+  "parentId": "p180",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "10/01/1981"
+  },
+  "hometown": "Xóm Phú Văn",
+  "spouses": [
+   {
+    "name": "Tuyết"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p182",
+  "name": "Nguyễn Thị Tuyết",
+  "callName": "Tuyết",
+  "gender": "female",
+  "parentId": "p181",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "20/07/2003"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p183",
+  "name": "Nguyễn Thị An",
+  "callName": "An",
+  "gender": "female",
+  "parentId": "p181",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "07/02/2006"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p184",
+  "name": "Nguyễn Văn Toàn",
+  "callName": "Toàn",
+  "gender": "male",
+  "parentId": "p181",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "07/03/2013"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p185",
+  "name": "Nguyễn Thị Ngọc Ánh",
+  "callName": "Ánh",
+  "gender": "female",
+  "parentId": "p181",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "26/03/2020"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p186",
+  "name": "Nguyễn Thị Quỳnh Anh",
+  "callName": "Anh",
+  "gender": "female",
+  "parentId": "p181",
+  "chart": "chi-truong",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p187",
+  "name": "Nguyễn Văn Hiển",
+  "callName": "Hiển",
+  "gender": "male",
+  "parentId": "p180",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "04/08/1984"
+  },
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Lan",
+    "birth": {
+     "solar": "16/09/1984"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p188",
+  "name": "Nguyễn Thị Thuỳ Anh",
+  "callName": "Anh",
+  "gender": "female",
+  "parentId": "p187",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "17/01/2025"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p189",
+  "name": "Nguyễn Văn Huấn",
+  "callName": "Huấn",
+  "gender": "male",
+  "parentId": "p180",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "11/12/1989"
+  },
+  "spouses": [
+   {
+    "name": "Phan Thị Châu",
+    "birth": {
+     "solar": "10/10/1990"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p190",
+  "name": "Nguyễn Văn Ngân",
+  "callName": "Ngân",
+  "gender": "male",
+  "parentId": "p189",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "26/06/2011"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p191",
+  "name": "Nguyễn Thị Thanh Tâm",
+  "callName": "Tâm",
+  "gender": "female",
+  "parentId": "p189",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "31/10/2013"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p192",
+  "name": "Nguyễn Văn Quân",
+  "callName": "Quân",
+  "gender": "male",
+  "parentId": "p189",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "07/08/2015"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p193",
+  "name": "Nguyễn Thị Hằng",
+  "callName": "Hằng",
+  "gender": "female",
+  "parentId": "p180",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "22/03/1997"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p194",
+  "callName": "Bơ",
+  "gender": "female",
+  "parentId": "p178",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p195",
+  "callName": "Bốn",
+  "gender": "female",
+  "parentId": "p178",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p196",
+  "callName": "Bính",
+  "gender": "male",
+  "parentId": "p178",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Ngọc"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p197",
+  "name": "Nguyễn Văn Dinh",
+  "callName": "Dinh",
+  "gender": "male",
+  "parentId": "p196",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "30/06/1987",
+   "lunar": "05/06/1987"
+  },
+  "hometown": "Xóm Mỹ Khánh",
+  "spouses": [
+   {
+    "name": "Trần Thị Hằng Ni",
+    "birth": {
+     "solar": "10/05/1990",
+     "lunar": "16/04/1990"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p198",
+  "name": "Nguyễn Văn Dũng",
+  "callName": "Dũng",
+  "gender": "male",
+  "parentId": "p197",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "25/09/2012",
+   "lunar": "10/08/2012"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p199",
+  "name": "Nguyễn Văn Đức",
+  "callName": "Đức",
+  "gender": "male",
+  "parentId": "p197",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "08/02/2018",
+   "lunar": "23/12/2017"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p200",
+  "name": "Nguyễn Văn Định",
+  "callName": "Định",
+  "gender": "male",
+  "parentId": "p196",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "30/03/1989"
+  },
+  "spouses": [
+   {
+    "name": "Bùi Thị Hằng",
+    "birth": {
+     "solar": "29/08/1989"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p201",
+  "name": "Nguyễn Bùi Anh Minh",
+  "callName": "Minh",
+  "gender": "male",
+  "parentId": "p200",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "28/04/2017"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p202",
+  "name": "Nguyễn Bùi Bảo Uyên",
+  "callName": "Uyên",
+  "gender": "female",
+  "parentId": "p200",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "09/09/2021"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p203",
+  "name": "Nguyễn Văn Điền",
+  "callName": "Điền",
+  "gender": "male",
+  "parentId": "p196",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p204",
+  "callName": "Khuông",
+  "gender": "male",
+  "parentId": "p150",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p205",
+  "callName": "Nhạ",
+  "gender": "male",
+  "parentId": "p150",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Tư"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p206",
+  "callName": "Ngọ",
+  "gender": "female",
+  "parentId": "p205",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p207",
+  "name": "Nguyễn Văn Hai",
+  "callName": "Hai",
+  "gender": "male",
+  "parentId": "p205",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "15/07/1957"
+  },
+  "hometown": "Khánh Thành, Yên Thành",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Bảy",
+    "birth": {
+     "solar": "20/05/1956"
+    }
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p208",
+  "callName": "Nhật",
+  "gender": "female",
+  "parentId": "p207",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p209",
+  "callName": "Nguyệt",
+  "gender": "female",
+  "parentId": "p207",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p210",
+  "name": "Nguyễn Văn Trinh",
+  "callName": "Trinh",
+  "gender": "male",
+  "parentId": "p207",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "03/10/1985"
+  },
+  "hometown": "Xóm Phú Văn",
+  "spouses": [
+   {
+    "name": "Trần Thị Liên",
+    "birth": {
+     "solar": "06/12/1990"
+    }
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p211",
+  "name": "Nguyễn Văn Hiếu",
+  "callName": "Hiếu",
+  "gender": "male",
+  "parentId": "p210",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "12/02/2009"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p212",
+  "name": "Nguyễn Thị Tuyết",
+  "callName": "Tuyết",
+  "gender": "female",
+  "parentId": "p210",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "21/07/2013"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p213",
+  "name": "Nguyễn Văn Quang",
+  "callName": "Quang",
+  "gender": "male",
+  "parentId": "p207",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "15/03/1992"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p214",
+  "name": "Nguyễn Thị Nhã Uyên",
+  "callName": "Uyên",
+  "gender": "female",
+  "parentId": "p213",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "17/02/2017"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p215",
+  "name": "Nguyễn Thị Minh Trang",
+  "callName": "Trang",
+  "gender": "female",
+  "parentId": "p213",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "29/11/2020"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p216",
+  "callName": "Ba",
+  "gender": "female",
+  "parentId": "p205",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p217",
+  "name": "Nguyễn Văn Bốn",
+  "callName": "Bốn",
+  "gender": "male",
+  "parentId": "p205",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "18/01/1963"
+  },
+  "residence": "Ea Tam, TP Buôn Ma Thuột, Đắk Lắk",
+  "spouses": [
+   {
+    "name": "Trần Thị Toan",
+    "birth": {
+     "solar": "24/02/1967"
+    }
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p218",
+  "name": "Nguyễn Văn Khánh",
+  "callName": "Khánh",
+  "gender": "male",
+  "parentId": "p217",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "18/08/1990"
+  },
+  "spouses": [
+   {
+    "name": "Lan"
+   },
+   {
+    "name": "Nguyễn Thị Nhi",
+    "birth": {
+     "solar": "20/12/1992"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p219",
+  "callName": "Hà",
+  "gender": "male",
+  "parentId": "p218",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p220",
+  "callName": "Giang",
+  "gender": "female",
+  "parentId": "p218",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p221",
+  "callName": "Trang",
+  "gender": "female",
+  "parentId": "p218",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p222",
+  "name": "Nguyễn Vũ Lâm",
+  "callName": "Lâm",
+  "gender": "male",
+  "parentId": "p218",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "25/03/2021"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p223",
+  "name": "Nguyễn Văn Hòa",
+  "callName": "Hòa",
+  "gender": "male",
+  "parentId": "p217",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p224",
+  "name": "Nguyễn Văn Văn",
+  "callName": "Văn",
+  "gender": "male",
+  "parentId": "p205",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "05/06/1966"
+  },
+  "hometown": "Xóm Đập, Khánh Thành",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Vân",
+    "birth": {
+     "solar": "15/10/1968"
+    }
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p225",
+  "name": "Nguyễn Văn Tiến",
+  "callName": "Tiến",
+  "gender": "male",
+  "parentId": "p224",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "28/07/1994"
+  },
+  "hometown": "Xóm Đập",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Thuỷ",
+    "birth": {
+     "solar": "09/08/1994"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p226",
+  "name": "Nguyễn Thị Phương Chi",
+  "callName": "Chi",
+  "gender": "female",
+  "parentId": "p225",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "21/06/2016"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p227",
+  "name": "Nguyễn Văn Ngân",
+  "callName": "Ngân",
+  "gender": "male",
+  "parentId": "p225",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "09/03/2019"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p228",
+  "name": "Nguyễn Văn Dũng",
+  "callName": "Dũng",
+  "gender": "male",
+  "parentId": "p224",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "02/04/1991"
+  },
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Minh",
+    "birth": {
+     "solar": "09/08/1995"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "notes": [
+   "Sơ đồ ghi tên là Dụng"
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p229",
+  "name": "Nguyễn Văn Đoàn",
+  "callName": "Đoàn",
+  "gender": "male",
+  "parentId": "p228",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "10/07/2017"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p230",
+  "callName": "Minh",
+  "gender": "female",
+  "parentId": "p205",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p231",
+  "name": "Nguyễn Văn Bảy",
+  "callName": "Bảy",
+  "gender": "male",
+  "parentId": "p205",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "26/06/1973"
+  },
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Nguyệt",
+    "birth": {
+     "solar": "07/12/1975"
+    }
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p232",
+  "name": "Nguyễn Văn Thịnh",
+  "callName": "Thịnh",
+  "gender": "male",
+  "parentId": "p231",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "21/06/2002"
+  },
+  "hometown": "Xóm Phú Văn",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Phương",
+    "birth": {
+     "solar": "25/01/2004"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p233",
+  "name": "Nguyễn Thị Thương",
+  "callName": "Thương",
+  "gender": "female",
+  "parentId": "p231",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p234",
+  "name": "Nguyễn Văn Thiện",
+  "callName": "Thiện",
+  "gender": "male",
+  "parentId": "p231",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "10/09/2011"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p235",
+  "name": "Nguyễn Thị Anh Thư",
+  "callName": "Thư",
+  "gender": "female",
+  "parentId": "p231",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "12/10/2016"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p236",
+  "callName": "Tám",
+  "gender": "male",
+  "parentId": "p205",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Phan Thị Thu",
+    "birth": {
+     "solar": "01/10/1979"
+    }
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p237",
+  "name": "Nguyễn Văn Thìn",
+  "callName": "Thìn",
+  "gender": "male",
+  "parentId": "p236",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "19/11/2000"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p238",
+  "callName": "Mai",
+  "gender": "female",
+  "parentId": "p236",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p239",
+  "callName": "Khôi",
+  "gender": "male",
+  "parentId": "p45",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Năm"
+   },
+   {
+    "name": "Thiện"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p240",
+  "callName": "Ngô",
+  "gender": "male",
+  "parentId": "p239",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p241",
+  "callName": "Đồng",
+  "gender": "male",
+  "parentId": "p239",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Nhỏ"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p242",
+  "callName": "Trí",
+  "gender": "female",
+  "parentId": "p241",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p243",
+  "callName": "Dũng",
+  "gender": "male",
+  "parentId": "p241",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Thủy"
+   },
+   {
+    "name": "Ngát"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p244",
+  "callName": "Xuân",
+  "gender": "female",
+  "parentId": "p243",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p245",
+  "callName": "An",
+  "gender": "female",
+  "parentId": "p243",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p246",
+  "name": "Nguyễn Văn Thu",
+  "callName": "Thu",
+  "gender": "male",
+  "parentId": "p243",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "1987"
+  },
+  "hometown": "Xóm Phú Văn",
+  "spouses": [
+   {
+    "name": "Hà Thị Tuyết",
+    "birth": {
+     "solar": "1991"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p247",
+  "name": "Nguyễn Hoàng Xuân Mai",
+  "callName": "Mai",
+  "gender": "female",
+  "parentId": "p246",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "2014"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p248",
+  "name": "Nguyễn Phan Kim Ngân",
+  "callName": "Ngân",
+  "gender": "female",
+  "parentId": "p246",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "2014"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p249",
+  "name": "Nguyễn Thanh Tâm",
+  "callName": "Tâm",
+  "gender": "female",
+  "parentId": "p246",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "2019"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p250",
+  "name": "Nguyễn Văn Gia Hưng",
+  "callName": "Hưng",
+  "gender": "male",
+  "parentId": "p246",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "2019"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p251",
+  "callName": "Hà",
+  "gender": "female",
+  "parentId": "p243",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p252",
+  "name": "Nguyễn Văn Dâng",
+  "callName": "Dâng",
+  "gender": "male",
+  "parentId": "p243",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p253",
+  "callName": "Tam",
+  "gender": "female",
+  "parentId": "p241",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p254",
+  "callName": "Lược",
+  "gender": "male",
+  "parentId": "p241",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Phan Thị Bảy",
+    "birth": {
+     "solar": "1966"
+    }
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p255",
+  "name": "Nguyễn Thị Thanh",
+  "callName": "Thanh",
+  "gender": "female",
+  "parentId": "p254",
+  "chart": "chi-truong",
+  "hometown": "Xóm Quỳnh Khôi",
+  "source": "so-do"
+ },
+ {
+  "id": "p256",
+  "name": "Nguyễn Văn Bình",
+  "callName": "Bình",
+  "gender": "male",
+  "parentId": "p254",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "1990"
+  },
+  "spouses": [
+   {
+    "name": "Lê Thị Mộng Tuyền",
+    "birth": {
+     "solar": "1986"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p257",
+  "name": "Nguyễn Hoàng Thái Khang",
+  "callName": "Khang",
+  "gender": "male",
+  "parentId": "p256",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "2022"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p258",
+  "name": "Nguyễn Thị Linh",
+  "callName": "Linh",
+  "gender": "female",
+  "parentId": "p254",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p259",
+  "callName": "Lĩnh",
+  "gender": "male",
+  "parentId": "p241",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p260",
+  "callName": "Nam",
+  "gender": "male",
+  "parentId": "p241",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p261",
+  "callName": "Định",
+  "gender": "male",
+  "parentId": "p241",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p262",
+  "callName": "Hoàng",
+  "gender": "male",
+  "parentId": "p45",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Hồng"
+   },
+   {
+    "name": "Quý"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p263",
+  "callName": "Viềng",
+  "gender": "male",
+  "parentId": "p262",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Ngũ"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p264",
+  "callName": "Huỳnh",
+  "gender": "male",
+  "parentId": "p263",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Liên"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p265",
+  "name": "Nguyễn Văn Tuấn",
+  "callName": "Tuấn",
+  "gender": "male",
+  "parentId": "p264",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "22/03/1978"
+  },
+  "hometown": "Xóm Phú Văn",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Mỹ",
+    "birth": {
+     "solar": "07/03/1976"
+    }
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p266",
+  "name": "Nguyễn Thị Tình",
+  "callName": "Tình",
+  "gender": "female",
+  "parentId": "p265",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "19/04/1997"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p267",
+  "name": "Nguyễn Thị Thương",
+  "callName": "Thương",
+  "gender": "female",
+  "parentId": "p265",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "21/03/1999"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p268",
+  "name": "Nguyễn Thị Thơm",
+  "callName": "Thơm",
+  "gender": "female",
+  "parentId": "p265",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "11/06/2001"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p269",
+  "name": "Nguyễn Thị Bảo Trâm",
+  "callName": "Trâm",
+  "gender": "female",
+  "parentId": "p265",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "01/01/2005"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p270",
+  "name": "Nguyễn Thị Châu Uyên",
+  "callName": "Uyên",
+  "gender": "female",
+  "parentId": "p265",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "11/01/2007"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p271",
+  "name": "Nguyễn An Na",
+  "callName": "Na",
+  "gender": "female",
+  "parentId": "p265",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "11/01/2013"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p272",
+  "name": "Nguyễn Văn Tú",
+  "callName": "Tú",
+  "gender": "male",
+  "parentId": "p264",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "14/08/1981"
+  },
+  "residence": "Ba Lan",
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Thoa",
+    "birth": {
+     "solar": "09/02/1984"
+    },
+    "hometown": "Xóm Phú Văn, xã Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p273",
+  "name": "Nguyễn Thị Hà Vy",
+  "callName": "Vy",
+  "gender": "female",
+  "parentId": "p272",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "16/11/2010"
+  },
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p274",
+  "name": "Nguyễn Thị Trà My",
+  "callName": "My",
+  "gender": "female",
+  "parentId": "p272",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "12/06/2012"
+  },
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p275",
+  "callName": "Tuyết",
+  "gender": "female",
+  "parentId": "p264",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p276",
+  "callName": "Tùng",
+  "gender": "female",
+  "parentId": "p264",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p277",
+  "callName": "Hà",
+  "gender": "male",
+  "parentId": "p263",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Trường"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p278",
+  "callName": "Thao",
+  "gender": "female",
+  "parentId": "p277",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p279",
+  "name": "Nguyễn Văn Thành",
+  "callName": "Thành",
+  "gender": "male",
+  "parentId": "p277",
+  "chart": "chi-truong",
+  "hometown": "Xóm Đập",
+  "source": "so-do"
+ },
+ {
+  "id": "p280",
+  "callName": "Loan",
+  "gender": "female",
+  "parentId": "p277",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p281",
+  "name": "Nguyễn Văn Linh",
+  "callName": "Linh",
+  "gender": "male",
+  "parentId": "p277",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p282",
+  "name": "Nguyễn Văn Quyên",
+  "callName": "Quyên",
+  "gender": "male",
+  "parentId": "p277",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p283",
+  "callName": "Bá",
+  "gender": "male",
+  "parentId": "p263",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p284",
+  "callName": "Hương",
+  "gender": "female",
+  "parentId": "p263",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p285",
+  "callName": "Tứ",
+  "gender": "male",
+  "parentId": "p263",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Huấn",
+    "hometown": "Xóm Phú Văn, xã Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p286",
+  "callName": "Huyền",
+  "gender": "female",
+  "parentId": "p285",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p287",
+  "callName": "Hảo",
+  "gender": "female",
+  "parentId": "p285",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p288",
+  "name": "Nguyễn Văn Hiệp",
+  "callName": "Hiệp",
+  "gender": "male",
+  "parentId": "p285",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "18/06/1992"
+  },
+  "residence": "Ba Lan",
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "spouses": [
+   {
+    "name": "Thái Thị Yến",
+    "birth": {
+     "solar": "03/06/1996"
+    },
+    "residence": "Ba Lan",
+    "hometown": "Xóm Phú Văn, xã Khánh Thành",
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p289",
+  "name": "Nguyễn Tuệ Nhi",
+  "callName": "Nhi",
+  "gender": "female",
+  "parentId": "p288",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "04/08/2022"
+  },
+  "residence": "Xóm Phú Văn, Khánh Thành",
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p290",
+  "name": "Nguyễn Nhật Huy",
+  "callName": "Huy",
+  "gender": "male",
+  "parentId": "p288",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "15/02/2024"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p291",
+  "callName": "Hậu",
+  "gender": "female",
+  "parentId": "p285",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p292",
+  "name": "Nguyễn Văn Phúc",
+  "callName": "Phúc",
+  "gender": "male",
+  "parentId": "p263",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "11/12/1966"
+  },
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Hoà",
+    "birth": {
+     "solar": "11/10/1967"
+    },
+    "hometown": "Xóm Phú Văn, xã Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p293",
+  "name": "Nguyễn Thị Hiền",
+  "callName": "Hiền",
+  "gender": "female",
+  "parentId": "p292",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "28/08/1986"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p294",
+  "name": "Nguyễn Thị Hằng",
+  "callName": "Hằng",
+  "gender": "female",
+  "parentId": "p292",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "14/10/1989"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p295",
+  "name": "Nguyễn Văn Hải",
+  "callName": "Hải",
+  "gender": "male",
+  "parentId": "p292",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "28/04/1991"
+  },
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "spouses": [
+   {
+    "name": "Nguyễn Thị Thuý Hiền",
+    "birth": {
+     "solar": "06/06/1994"
+    },
+    "hometown": "Xóm Phú Văn, xã Khánh Thành",
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p296",
+  "name": "Nguyễn Minh Thùy",
+  "callName": "Thùy",
+  "gender": "female",
+  "parentId": "p295",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "25/03/2015"
+  },
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p297",
+  "name": "Nguyễn Minh Ngọc",
+  "callName": "Ngọc",
+  "gender": "female",
+  "parentId": "p295",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "01/02/2019"
+  },
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p298",
+  "name": "Nguyễn Văn Minh Khang",
+  "callName": "Khang",
+  "gender": "male",
+  "parentId": "p295",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "16/02/2024"
+  },
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p299",
+  "name": "Nguyễn Minh Anh",
+  "callName": "Anh",
+  "gender": "female",
+  "parentId": "p295",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "25/02/2025"
+  },
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p300",
+  "callName": "Yến",
+  "gender": "female",
+  "parentId": "p292",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p301",
+  "name": "Nguyễn Thị Yến",
+  "callName": "Yến",
+  "gender": "female",
+  "parentId": "p292",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "09/12/2022"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p302",
+  "callName": "Thu",
+  "gender": "male",
+  "parentId": "p263",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Thái Thị Nga",
+    "hometown": "Xóm Phú Văn, xã Khánh Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p303",
+  "name": "Nguyễn Văn Sơn",
+  "callName": "Sơn",
+  "gender": "male",
+  "parentId": "p302",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "08/08/1995"
+  },
+  "residence": "Ba Lan",
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "spouses": [
+   {
+    "name": "Vũ Thị Kim Ngân",
+    "birth": {
+     "solar": "27/11/1991"
+    },
+    "residence": "Tây Mỗ, Nam Từ Liêm, Hà Nội",
+    "hometown": "Xóm Phú Văn, xã Khánh Thành",
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p304",
+  "name": "Nguyễn Vũ Bình An",
+  "callName": "An",
+  "gender": "male",
+  "parentId": "p303",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "10/06/2021"
+  },
+  "residence": "Tây Mỗ, Nam Từ Liêm, Hà Nội",
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p305",
+  "name": "Nguyễn Văn Thảo",
+  "callName": "Thảo",
+  "gender": "male",
+  "parentId": "p302",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "16/01/1998"
+  },
+  "residence": "Tây Mỗ, Nam Từ Liêm, Hà Nội",
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "spouses": [
+   {
+    "name": "Dương Thị Ngọc Anh",
+    "birth": {
+     "solar": "08/06/2001"
+    },
+    "residence": "Tây Mỗ, Nam Từ Liêm, Hà Nội",
+    "hometown": "Xóm Phú Văn, xã Khánh Thành",
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p306",
+  "name": "Nguyễn Văn Chí Kiên",
+  "callName": "Kiên",
+  "gender": "male",
+  "parentId": "p305",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "03/10/2025"
+  },
+  "residence": "Tây Mỗ, Nam Từ Liêm, Hà Nội",
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "source": "danh-sach"
+ },
+ {
+  "id": "p307",
+  "name": "Nguyễn Thị Mai Phương",
+  "callName": "Phương",
+  "gender": "female",
+  "parentId": "p302",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "05/10/2013"
+  },
+  "residence": "Xóm Phú Văn, xã Khánh Thành",
+  "hometown": "Xóm Phú Văn, xã Khánh Thành",
+  "source": "so-do"
+ },
+ {
+  "id": "p308",
+  "gender": "male",
+  "parentId": "p302",
+  "chart": "chi-truong",
+  "residence": "Ba Lan",
+  "source": "so-do"
+ },
+ {
+  "id": "p309",
+  "callName": "Xuân",
+  "gender": "female",
+  "parentId": "p263",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p310",
+  "callName": "Chín",
+  "gender": "female",
+  "parentId": "p263",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p311",
+  "callName": "Ý",
+  "gender": "female",
+  "parentId": "p262",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p312",
+  "callName": "Hởn",
+  "gender": "male",
+  "parentId": "p262",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Hai"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p313",
+  "callName": "Việt",
+  "gender": "male",
+  "parentId": "p312",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Trần Thị Nguyệt",
+    "birth": {
+     "solar": "05/05/1964"
+    }
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p314",
+  "name": "Nguyễn Văn Tiến",
+  "callName": "Tiến",
+  "gender": "male",
+  "parentId": "p313",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "21/12/1985"
+  },
+  "hometown": "Xóm Phú Văn",
+  "spouses": [
+   {
+    "name": "Trần Thị Nguyệt",
+    "birth": {
+     "solar": "21/09/1990"
+    }
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p315",
+  "name": "Nguyễn Văn Tuấn Anh",
+  "callName": "Anh",
+  "gender": "male",
+  "parentId": "p314",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "27/01/2009"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p316",
+  "name": "Nguyễn Văn Đăng",
+  "callName": "Đăng",
+  "gender": "male",
+  "parentId": "p314",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "24/08/2011"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p317",
+  "name": "Nguyễn Văn Tuấn Khôi",
+  "callName": "Khôi",
+  "gender": "male",
+  "parentId": "p314",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "02/02/2015"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p318",
+  "name": "Nguyễn Thị Minh",
+  "callName": "Minh",
+  "gender": "female",
+  "parentId": "p313",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "23/03/1990"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p319",
+  "name": "Nguyễn Thị Tình",
+  "callName": "Tình",
+  "gender": "female",
+  "parentId": "p313",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "26/06/1992"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p320",
+  "name": "Nguyễn Thị Nghĩa",
+  "callName": "Nghĩa",
+  "gender": "female",
+  "parentId": "p313",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "07/07/1994"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p321",
+  "name": "Nguyễn Thị Ngọc",
+  "callName": "Ngọc",
+  "gender": "female",
+  "parentId": "p313",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "08/08/1998"
+  },
+  "source": "so-do"
+ },
+ {
+  "id": "p322",
+  "name": "Nguyễn Văn Huy",
+  "callName": "Huy",
+  "gender": "male",
+  "parentId": "p313",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "18/08/2000"
+  },
+  "spouses": [
+   {
+    "name": "Đặng Thị Thu",
+    "birth": {
+     "solar": "30/03/2004"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p323",
+  "name": "Nguyễn Văn Hiếu",
+  "callName": "Hiếu",
+  "gender": "male",
+  "parentId": "p322",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "21/12/2022"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p324",
+  "callName": "Nguyệt",
+  "gender": "female",
+  "parentId": "p312",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p325",
+  "callName": "Nga",
+  "gender": "male",
+  "parentId": "p312",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Khai"
+   },
+   {
+    "name": "Nguyên"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p326",
+  "callName": "Trung",
+  "gender": "male",
+  "parentId": "p325",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p327",
+  "callName": "Trinh",
+  "gender": "female",
+  "parentId": "p325",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p328",
+  "callName": "Quang",
+  "gender": "male",
+  "parentId": "p325",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p329",
+  "callName": "Hoa",
+  "gender": "female",
+  "parentId": "p312",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p330",
+  "name": "Nguyễn Văn Hồng",
+  "callName": "Hồng",
+  "gender": "male",
+  "parentId": "p312",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "11/10/1975"
+  },
+  "spouses": [
+   {
+    "name": "Ngọc"
+   },
+   {
+    "name": "Nguyễn Thị Hồng",
+    "birth": {
+     "solar": "01/10/1976"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p331",
+  "callName": "Hiệp",
+  "gender": "male",
+  "parentId": "p330",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p332",
+  "callName": "Hậu",
+  "gender": "female",
+  "parentId": "p330",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p333",
+  "name": "Nguyễn Thị Dung",
+  "callName": "Dung",
+  "gender": "female",
+  "parentId": "p330",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "01/10/1995"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p334",
+  "name": "Nguyễn Thị Nhung",
+  "callName": "Nhung",
+  "gender": "female",
+  "parentId": "p330",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "06/10/1997"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p335",
+  "callName": "Đang",
+  "gender": "male",
+  "parentId": "p45",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Mai"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p336",
+  "callName": "Khương",
+  "gender": "male",
+  "parentId": "p335",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Hán"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p337",
+  "callName": "Oanh",
+  "gender": "female",
+  "parentId": "p336",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p338",
+  "callName": "Tuyến",
+  "gender": "female",
+  "parentId": "p336",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p339",
+  "callName": "Tiệp",
+  "gender": "male",
+  "parentId": "p336",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Lục"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p340",
+  "callName": "Thiệp",
+  "gender": "male",
+  "parentId": "p339",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p341",
+  "callName": "Hiệp",
+  "gender": "male",
+  "parentId": "p339",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p342",
+  "callName": "Hòa",
+  "gender": "female",
+  "parentId": "p339",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p343",
+  "callName": "Nhiếp",
+  "gender": "male",
+  "parentId": "p336",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Hạ"
+   },
+   {
+    "name": "Ngọc"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p344",
+  "callName": "Hiên",
+  "gender": "female",
+  "parentId": "p343",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p345",
+  "callName": "Kiên",
+  "gender": "male",
+  "parentId": "p343",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p346",
+  "callName": "Đạt",
+  "gender": "male",
+  "parentId": "p343",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p347",
+  "callName": "Tiến",
+  "gender": "male",
+  "parentId": "p343",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p348",
+  "callName": "Tuyết",
+  "gender": "female",
+  "parentId": "p336",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p349",
+  "callName": "Vân",
+  "gender": "female",
+  "parentId": "p336",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p350",
+  "callName": "Kiều",
+  "gender": "female",
+  "parentId": "p336",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p351",
+  "callName": "Luân",
+  "gender": "female",
+  "parentId": "p336",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p352",
+  "callName": "Cửu",
+  "gender": "male",
+  "parentId": "p336",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Sen"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p353",
+  "callName": "Anh",
+  "gender": "female",
+  "parentId": "p352",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p354",
+  "callName": "Pháp",
+  "gender": "male",
+  "parentId": "p44",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Kính"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p355",
+  "callName": "Liêm",
+  "gender": "female",
+  "parentId": "p354",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p356",
+  "callName": "Lập",
+  "gender": "female",
+  "parentId": "p354",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p357",
+  "callName": "Huột",
+  "gender": "male",
+  "parentId": "p354",
+  "chart": "chi-truong",
+  "alias": "thường gọi là Cố Yêm",
+  "spouses": [
+   {
+    "name": "Em"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p358",
+  "callName": "Yêm",
+  "gender": "female",
+  "parentId": "p357",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p359",
+  "callName": "Thoại",
+  "gender": "male",
+  "parentId": "p357",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Tám"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p360",
+  "callName": "Ngân",
+  "gender": "female",
+  "parentId": "p359",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p361",
+  "callName": "Khánh",
+  "gender": "male",
+  "parentId": "p359",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Lan"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p362",
+  "callName": "Hà",
+  "gender": "male",
+  "parentId": "p361",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p363",
+  "callName": "Giang",
+  "gender": "female",
+  "parentId": "p361",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p364",
+  "callName": "Trang",
+  "gender": "female",
+  "parentId": "p361",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p365",
+  "callName": "Hòa",
+  "gender": "female",
+  "parentId": "p359",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p366",
+  "callName": "Hưng",
+  "gender": "male",
+  "parentId": "p359",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Nguyên"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p367",
+  "callName": "Nam",
+  "gender": "male",
+  "parentId": "p366",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p368",
+  "callName": "Bơ",
+  "gender": "male",
+  "parentId": "p357",
+  "chart": "chi-truong",
+  "alias": "tên khác: Thanh",
+  "spouses": [
+   {
+    "name": "Quế"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p369",
+  "callName": "Hùng",
+  "gender": "male",
+  "parentId": "p368",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Lam"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p370",
+  "callName": "Mạnh",
+  "gender": "male",
+  "parentId": "p369",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p371",
+  "callName": "Đạt",
+  "gender": "male",
+  "parentId": "p369",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p372",
+  "callName": "Nhung",
+  "gender": "female",
+  "parentId": "p368",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p373",
+  "callName": "Sâm",
+  "gender": "female",
+  "parentId": "p368",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p374",
+  "callName": "Tâm",
+  "gender": "male",
+  "parentId": "p368",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p375",
+  "callName": "Bốn",
+  "gender": "male",
+  "parentId": "p357",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p376",
+  "callName": "Trị",
+  "gender": "male",
+  "parentId": "p354",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p377",
+  "callName": "Phiệt",
+  "gender": "male",
+  "parentId": "p354",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Thuấn"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p378",
+  "callName": "Thát",
+  "gender": "male",
+  "parentId": "p377",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Tích"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p379",
+  "callName": "Châu",
+  "gender": "male",
+  "parentId": "p378",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p380",
+  "callName": "Hoàn",
+  "gender": "male",
+  "parentId": "p378",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p381",
+  "callName": "Ba",
+  "gender": "male",
+  "parentId": "p378",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Ngữ"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p382",
+  "callName": "Bình",
+  "gender": "female",
+  "parentId": "p381",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p383",
+  "callName": "Minh",
+  "gender": "male",
+  "parentId": "p381",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p384",
+  "callName": "Thắng",
+  "gender": "female",
+  "parentId": "p381",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p385",
+  "callName": "Thanh",
+  "gender": "female",
+  "parentId": "p381",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p386",
+  "callName": "Niên",
+  "gender": "male",
+  "parentId": "p381",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p387",
+  "callName": "Bốn",
+  "gender": "female",
+  "parentId": "p378",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p388",
+  "callName": "Năm",
+  "gender": "male",
+  "parentId": "p378",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Oanh"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p389",
+  "callName": "Thân",
+  "gender": "male",
+  "parentId": "p388",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p390",
+  "callName": "Sinh",
+  "gender": "female",
+  "parentId": "p388",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p391",
+  "callName": "Sáu",
+  "gender": "male",
+  "parentId": "p378",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Hồng"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p392",
+  "callName": "Trường",
+  "gender": "male",
+  "parentId": "p391",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p393",
+  "callName": "Trinh",
+  "gender": "female",
+  "parentId": "p391",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p394",
+  "callName": "Hiếu",
+  "gender": "female",
+  "parentId": "p391",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p395",
+  "callName": "Đề",
+  "gender": "male",
+  "parentId": "p44",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Sử"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p396",
+  "callName": "Tân",
+  "gender": "male",
+  "parentId": "p395",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Hai"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p397",
+  "callName": "Tân",
+  "gender": "female",
+  "parentId": "p396",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p398",
+  "callName": "Hai",
+  "gender": "female",
+  "parentId": "p396",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p399",
+  "callName": "Thanh",
+  "gender": "male",
+  "parentId": "p396",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p400",
+  "callName": "Quế",
+  "gender": "female",
+  "parentId": "p399",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p401",
+  "callName": "Huệ",
+  "gender": "female",
+  "parentId": "p399",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p402",
+  "callName": "Thịnh",
+  "gender": "male",
+  "parentId": "p399",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Thu"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p403",
+  "callName": "Huyền",
+  "gender": "female",
+  "parentId": "p402",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p404",
+  "callName": "Đức",
+  "gender": "male",
+  "parentId": "p402",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p405",
+  "callName": "Thủy",
+  "gender": "female",
+  "parentId": "p399",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p406",
+  "callName": "Kỷ",
+  "gender": "female",
+  "parentId": "p399",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p407",
+  "callName": "Sửu",
+  "gender": "male",
+  "parentId": "p399",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Xuyến"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p408",
+  "callName": "Thắng",
+  "gender": "male",
+  "parentId": "p407",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p409",
+  "callName": "Tư",
+  "gender": "male",
+  "parentId": "p396",
+  "chart": "chi-truong",
+  "residence": "Thịnh Thành",
+  "spouses": [
+   {
+    "name": "Thảo"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p410",
+  "callName": "Bình",
+  "gender": "female",
+  "parentId": "p409",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p411",
+  "callName": "Minh",
+  "gender": "female",
+  "parentId": "p409",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p412",
+  "callName": "Hiên",
+  "gender": "male",
+  "parentId": "p409",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Thương"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p413",
+  "callName": "Hiếu",
+  "gender": "female",
+  "parentId": "p409",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p414",
+  "callName": "Phương",
+  "gender": "female",
+  "parentId": "p409",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p415",
+  "gender": "female",
+  "parentId": "p396",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p416",
+  "gender": "female",
+  "parentId": "p396",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p417",
+  "callName": "Tìu",
+  "gender": "male",
+  "parentId": "p395",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p418",
+  "callName": "Hoa",
+  "gender": "female",
+  "parentId": "p417",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p419",
+  "name": "Nguyễn Văn Sơn",
+  "callName": "Sơn",
+  "gender": "male",
+  "parentId": "p429",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "12/12/1951"
+  },
+  "hometown": "Diễn Châu",
+  "spouses": [
+   {
+    "name": "Đậu Thị Biên",
+    "birth": {
+     "solar": "11/01/1960"
+    }
+   }
+  ],
+  "notes": [
+   "Theo xác nhận của gia đình (29/11/2026): ông Sơn là con bà Tiu."
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p420",
+  "name": "Nguyễn Hải Thành",
+  "callName": "Thành",
+  "gender": "male",
+  "parentId": "p419",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "26/05/1983"
+  },
+  "spouses": [
+   {
+    "name": "Cao Thị Vân",
+    "birth": {
+     "solar": "09/05/1989"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p421",
+  "name": "Nguyễn Hải Đạt",
+  "callName": "Đạt",
+  "gender": "male",
+  "parentId": "p420",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "17/05/2011"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p422",
+  "name": "Nguyễn Hải Đăng",
+  "callName": "Đăng",
+  "gender": "male",
+  "parentId": "p420",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "23/10/2020"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p423",
+  "callName": "Bình",
+  "gender": "male",
+  "parentId": "p419",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p424",
+  "name": "Nguyễn Hải Long",
+  "callName": "Long",
+  "gender": "male",
+  "parentId": "p419",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "16/03/1988"
+  },
+  "spouses": [
+   {
+    "name": "Phạm Thị Hà Trang",
+    "birth": {
+     "solar": "03/01/1995"
+    },
+    "source": "danh-sach"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p425",
+  "name": "Nguyễn Hải Nam",
+  "callName": "Nam",
+  "gender": "male",
+  "parentId": "p424",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "17/07/2019"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p426",
+  "name": "Nguyễn Hải Minh",
+  "callName": "Minh",
+  "gender": "male",
+  "parentId": "p424",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "06/07/2021"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p427",
+  "name": "Nguyễn Hải Linh",
+  "callName": "Linh",
+  "gender": "female",
+  "parentId": "p424",
+  "chart": "chi-truong",
+  "birth": {
+   "solar": "23/02/2023"
+  },
+  "source": "danh-sach"
+ },
+ {
+  "id": "p428",
+  "gender": "female",
+  "parentId": "p429",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p429",
+  "callName": "Tiu",
+  "gender": "female",
+  "parentId": "p395",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p430",
+  "callName": "Cu",
+  "gender": "male",
+  "parentId": "p395",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p431",
+  "callName": "Tài",
+  "gender": "male",
+  "parentId": "p395",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p432",
+  "callName": "Hoe",
+  "gender": "female",
+  "parentId": "p395",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p433",
+  "callName": "Bốn",
+  "gender": "male",
+  "parentId": "p395",
+  "chart": "chi-truong",
+  "alias": "tên khác: Tuân",
+  "spouses": [
+   {
+    "name": "Ba"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p434",
+  "callName": "Yên",
+  "gender": "female",
+  "parentId": "p44",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p435",
+  "callName": "Thục",
+  "gender": "female",
+  "parentId": "p44",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p436",
+  "callName": "Biểu",
+  "gender": "female",
+  "parentId": "p44",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p437",
+  "callName": "Diện",
+  "gender": "male",
+  "parentId": "p43",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Ngân"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p438",
+  "callName": "Hành",
+  "gender": "male",
+  "parentId": "p437",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Kham"
+   },
+   {
+    "name": "Lan"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p439",
+  "callName": "Kham",
+  "gender": "female",
+  "parentId": "p438",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p440",
+  "callName": "Thuật",
+  "gender": "male",
+  "parentId": "p438",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Tỉu"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p441",
+  "callName": "Phương",
+  "gender": "female",
+  "parentId": "p440",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p442",
+  "callName": "Thông",
+  "gender": "male",
+  "parentId": "p440",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Nhường"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p443",
+  "callName": "Thưởng",
+  "gender": "male",
+  "parentId": "p442",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Sáu"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p444",
+  "callName": "Biên",
+  "gender": "male",
+  "parentId": "p442",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p445",
+  "callName": "Liên",
+  "gender": "female",
+  "parentId": "p442",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p446",
+  "callName": "Nhiên",
+  "gender": "female",
+  "parentId": "p442",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p447",
+  "callName": "Hiển",
+  "gender": "male",
+  "parentId": "p442",
+  "chart": "chi-truong",
+  "alias": "tên khác: Viện",
+  "source": "so-do"
+ },
+ {
+  "id": "p448",
+  "callName": "Hiên",
+  "gender": "female",
+  "parentId": "p442",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p449",
+  "callName": "Hiến",
+  "gender": "male",
+  "parentId": "p442",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p450",
+  "callName": "Đệ",
+  "gender": "male",
+  "parentId": "p440",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Bốn"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p451",
+  "callName": "Thanh",
+  "gender": "male",
+  "parentId": "p450",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p452",
+  "callName": "Tăng",
+  "gender": "male",
+  "parentId": "p450",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p453",
+  "callName": "Thảo",
+  "gender": "female",
+  "parentId": "p440",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p454",
+  "callName": "Ngạn",
+  "gender": "male",
+  "parentId": "p440",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Thành"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p455",
+  "callName": "Ngọc",
+  "gender": "female",
+  "parentId": "p454",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p456",
+  "callName": "Văn",
+  "gender": "male",
+  "parentId": "p454",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p457",
+  "callName": "Cúc",
+  "gender": "female",
+  "parentId": "p440",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p458",
+  "callName": "Luật",
+  "gender": "male",
+  "parentId": "p438",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p459",
+  "callName": "Lữ",
+  "gender": "male",
+  "parentId": "p458",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Bích"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p460",
+  "callName": "Điều",
+  "gender": "male",
+  "parentId": "p459",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Thúy"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p461",
+  "callName": "Hoàn",
+  "gender": "male",
+  "parentId": "p459",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Ba"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p462",
+  "callName": "Đại",
+  "gender": "male",
+  "parentId": "p459",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p463",
+  "callName": "Vy",
+  "gender": "male",
+  "parentId": "p458",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Thuyết"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p464",
+  "callName": "Hồng",
+  "gender": "male",
+  "parentId": "p463",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p465",
+  "callName": "Thái",
+  "gender": "male",
+  "parentId": "p463",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p466",
+  "callName": "Kiêm",
+  "gender": "female",
+  "parentId": "p438",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p467",
+  "callName": "Yêm",
+  "gender": "female",
+  "parentId": "p438",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p468",
+  "callName": "Tiềm",
+  "gender": "female",
+  "parentId": "p438",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p469",
+  "callName": "Nghĩa",
+  "gender": "male",
+  "parentId": "p437",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Quyến"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p470",
+  "callName": "Thuyên",
+  "gender": "female",
+  "parentId": "p469",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p471",
+  "callName": "Thân",
+  "gender": "female",
+  "parentId": "p469",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p472",
+  "callName": "Mãi",
+  "gender": "male",
+  "parentId": "p469",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p473",
+  "callName": "Đợt",
+  "gender": "male",
+  "parentId": "p469",
+  "chart": "chi-truong",
+  "alias": "tên khác: Thoại",
+  "spouses": [
+   {
+    "name": "Tám"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p474",
+  "callName": "Huyên",
+  "gender": "female",
+  "parentId": "p437",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p475",
+  "callName": "Hòa",
+  "gender": "male",
+  "parentId": "p43",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p476",
+  "gender": "female",
+  "parentId": "p475",
+  "chart": "chi-truong",
+  "notes": [
+   "Chồng: ông Khang Phú Ninh"
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p477",
+  "callName": "Lý",
+  "gender": "male",
+  "parentId": "p1",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "(không rõ tên)"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p478",
+  "callName": "Tân",
+  "gender": "male",
+  "parentId": "p1",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Oánh"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p479",
+  "callName": "Xuyên",
+  "gender": "male",
+  "parentId": "p478",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Lục"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p480",
+  "callName": "Trác",
+  "gender": "male",
+  "parentId": "p479",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p481",
+  "callName": "Thường",
+  "gender": "male",
+  "parentId": "p479",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Nguyễn"
+   },
+   {
+    "name": "Phạm"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p482",
+  "callName": "Nghiêm",
+  "gender": "male",
+  "parentId": "p481",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Vận"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p483",
+  "callName": "Cung",
+  "gender": "male",
+  "parentId": "p481",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Khuê"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p484",
+  "callName": "Bích",
+  "gender": "male",
+  "parentId": "p481",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Khang"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p485",
+  "callName": "Khiêm",
+  "gender": "female",
+  "parentId": "p481",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p486",
+  "callName": "Thuận",
+  "gender": "female",
+  "parentId": "p481",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p487",
+  "callName": "Đỏ",
+  "gender": "female",
+  "parentId": "p481",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p488",
+  "callName": "Đường",
+  "gender": "male",
+  "parentId": "p479",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p489",
+  "callName": "Hiền",
+  "gender": "female",
+  "parentId": "p479",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p490",
+  "callName": "Châu",
+  "gender": "male",
+  "parentId": "p478",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Nhu"
+   },
+   {
+    "name": "Cam"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p491",
+  "callName": "Côn",
+  "gender": "male",
+  "parentId": "p478",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Nhụ"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p492",
+  "callName": "Lưu",
+  "gender": "female",
+  "parentId": "p491",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p493",
+  "callName": "Củng",
+  "gender": "male",
+  "parentId": "p478",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p494",
+  "callName": "Đạm",
+  "gender": "female",
+  "parentId": "p478",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p495",
+  "callName": "Thanh",
+  "gender": "female",
+  "parentId": "p478",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p496",
+  "callName": "Nhàn",
+  "gender": "female",
+  "parentId": "p478",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p497",
+  "callName": "Tài",
+  "gender": "male",
+  "parentId": "p1",
+  "chart": "chi-truong",
+  "status": "Liệt sĩ",
+  "source": "so-do"
+ },
+ {
+  "id": "p498",
+  "callName": "Quang",
+  "gender": "male",
+  "parentId": "p1",
+  "chart": "chi-truong",
+  "status": "Liệt sĩ",
+  "source": "so-do"
+ },
+ {
+  "id": "p499",
+  "callName": "Diệm",
+  "gender": "male",
+  "parentId": "p1",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Nguyên"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p500",
+  "callName": "Dụ",
+  "gender": "male",
+  "parentId": "p499",
+  "chart": "chi-truong",
+  "alias": "thường gọi là Cố Cảnh",
+  "spouses": [
+   {
+    "name": "Phạm"
+   },
+   {
+    "name": "Nhị"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p501",
+  "callName": "Bảo",
+  "gender": "male",
+  "parentId": "p500",
+  "chart": "chi-truong",
+  "spouses": [
+   {
+    "name": "Thế"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p502",
+  "callName": "Hựu",
+  "gender": "male",
+  "parentId": "p501",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p503",
+  "callName": "Tình",
+  "gender": "male",
+  "parentId": "p501",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p504",
+  "callName": "Ba",
+  "gender": "female",
+  "parentId": "p501",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p505",
+  "callName": "Đán",
+  "gender": "male",
+  "parentId": "p500",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p506",
+  "callName": "Vạn",
+  "gender": "male",
+  "parentId": "p500",
+  "chart": "chi-truong",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p507",
+  "callName": "Thể",
+  "gender": "female",
+  "parentId": "p1",
+  "chart": "chi-truong",
+  "source": "so-do"
+ },
+ {
+  "id": "p508",
+  "callName": "Khiếu",
+  "gender": "male",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Đỉnh"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p509",
+  "callName": "Chào",
+  "gender": "male",
+  "parentId": "p508",
+  "chart": "cac-doi-tren",
+  "status": "Mất sớm",
+  "source": "so-do"
+ },
+ {
+  "id": "p510",
+  "callName": "Vị",
+  "gender": "male",
+  "parentId": "p508",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Hoan"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p511",
+  "callName": "Kỳ",
+  "gender": "male",
+  "parentId": "p510",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Hiệu"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p512",
+  "callName": "Cơ",
+  "gender": "male",
+  "parentId": "p511",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Lam"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p513",
+  "callName": "Duệ",
+  "gender": "male",
+  "parentId": "p512",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Hà"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p514",
+  "callName": "Tư",
+  "gender": "male",
+  "parentId": "p513",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Tư"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p515",
+  "callName": "Thọ",
+  "gender": "male",
+  "parentId": "p514",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Lãng"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p516",
+  "callName": "Hưng",
+  "gender": "male",
+  "parentId": "p515",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p517",
+  "callName": "Thuyên",
+  "gender": "male",
+  "parentId": "p516",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p518",
+  "callName": "Quỳnh",
+  "gender": "male",
+  "parentId": "p515",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Liên"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p519",
+  "callName": "Triều",
+  "gender": "female",
+  "parentId": "p518",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p520",
+  "callName": "Kiều",
+  "gender": "female",
+  "parentId": "p518",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p521",
+  "callName": "Phai",
+  "gender": "male",
+  "parentId": "p518",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Lai"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p522",
+  "callName": "Điệp",
+  "gender": "female",
+  "parentId": "p521",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p523",
+  "callName": "Kiên",
+  "gender": "male",
+  "parentId": "p521",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Hường"
+   }
+  ],
+  "notes": [
+   "Chi ông Tràng (theo sơ đồ)"
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p524",
+  "callName": "Quyết",
+  "gender": "male",
+  "parentId": "p521",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p525",
+  "callName": "Xung",
+  "gender": "male",
+  "parentId": "p521",
+  "chart": "cac-doi-tren",
+  "notes": [
+   "Chi ông Giản (theo sơ đồ)"
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p526",
+  "callName": "Thú",
+  "gender": "female",
+  "parentId": "p518",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p527",
+  "callName": "Đỉnh",
+  "gender": "male",
+  "parentId": "p518",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Sinh"
+   },
+   {
+    "name": "Nhẫn"
+   }
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p528",
+  "callName": "Liên",
+  "gender": "male",
+  "parentId": "p527",
+  "chart": "cac-doi-tren",
+  "spouses": [
+   {
+    "name": "Ngạn"
+   }
+  ],
+  "notes": [
+   "Nhánh ông Quang (theo sơ đồ)"
+  ],
+  "source": "so-do"
+ },
+ {
+  "id": "p529",
+  "callName": "Linh",
+  "gender": "male",
+  "parentId": "p527",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p530",
+  "callName": "Thiều",
+  "gender": "male",
+  "parentId": "p527",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p531",
+  "callName": "Huyền",
+  "gender": "male",
+  "parentId": "p527",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p532",
+  "callName": "Cừ",
+  "gender": "male",
+  "parentId": "p527",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p533",
+  "callName": "Thiệu",
+  "gender": "female",
+  "parentId": "p527",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p534",
+  "callName": "Bôi",
+  "gender": "female",
+  "parentId": "p518",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p535",
+  "callName": "Yến",
+  "gender": "female",
+  "parentId": "p518",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p536",
+  "callName": "Cẩn",
+  "gender": "male",
+  "parentId": "p515",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p537",
+  "callName": "Đạt",
+  "gender": "male",
+  "parentId": "p515",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p538",
+  "callName": "Đa",
+  "gender": "female",
+  "parentId": "p515",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p539",
+  "callName": "Thiếu",
+  "gender": "female",
+  "parentId": "p515",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p540",
+  "callName": "Thụy",
+  "gender": "male",
+  "parentId": "p515",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p541",
+  "callName": "Giáo",
+  "gender": "male",
+  "parentId": "p515",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p542",
+  "callName": "Đức",
+  "gender": "male",
+  "parentId": "p515",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p543",
+  "callName": "Thường",
+  "gender": "male",
+  "parentId": "p514",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p544",
+  "callName": "Tám",
+  "gender": "female",
+  "parentId": "p514",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p545",
+  "callName": "Bằng",
+  "gender": "female",
+  "parentId": "p514",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p546",
+  "callName": "Quần",
+  "gender": "female",
+  "parentId": "p513",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p547",
+  "callName": "Hướng",
+  "gender": "female",
+  "parentId": "p512",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p548",
+  "callName": "Tám",
+  "gender": "female",
+  "parentId": "p512",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p549",
+  "callName": "Huế",
+  "gender": "female",
+  "parentId": "p512",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p550",
+  "callName": "Chi",
+  "gender": "male",
+  "parentId": "p512",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p551",
+  "callName": "Đài",
+  "gender": "female",
+  "parentId": "p511",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p552",
+  "callName": "Liêu",
+  "gender": "female",
+  "parentId": "p511",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p553",
+  "callName": "Uyển",
+  "gender": "male",
+  "parentId": "p510",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p554",
+  "callName": "Ích",
+  "gender": "male",
+  "parentId": "p510",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p555",
+  "callName": "Úc",
+  "gender": "female",
+  "parentId": "p510",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p556",
+  "callName": "Uy",
+  "gender": "female",
+  "parentId": "p510",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
+  "id": "p557",
+  "callName": "Yết",
+  "gender": "male",
+  "parentId": "p510",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ }
+]
