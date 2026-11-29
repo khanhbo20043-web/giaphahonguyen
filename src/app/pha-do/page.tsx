@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/PageHeader";
-import { FamilyTree } from "@/components/tree/FamilyTree";
+import { PhaDo } from "@/components/tree/PhaDo";
 import { clan, treeNodes } from "@/lib/genealogy";
 import type { ChartId } from "@/lib/types";
 
@@ -14,12 +14,12 @@ export default function TreePage() {
         title="Phả đồ dòng họ"
         description={
           <>
-            Các nhánh từ đời thứ {clan.defaultCollapseFromGeneration + 1} trở xuống đang được thu gọn. Bấm nút{" "}
-            <b>+</b> dưới mỗi ô để mở, hoặc gõ tên vào ô tìm để đi thẳng tới người đó.
+            Bấm nút <b>▸</b> bên trái mỗi người để mở các con, bấm vào tên để xem thông tin chi tiết. Gõ tên vào ô
+            tìm để đi thẳng tới người đó.
           </>
         }
       />
-      <FamilyTree nodes={treeNodes()} charts={charts} collapseFrom={clan.defaultCollapseFromGeneration} />
+      <PhaDo nodes={treeNodes()} charts={charts} collapseFrom={clan.defaultCollapseFromGeneration} />
     </div>
   );
 }

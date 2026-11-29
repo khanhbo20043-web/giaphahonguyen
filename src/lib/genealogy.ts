@@ -144,6 +144,11 @@ export function treeNodes(): TreeNode[] {
       female: p.gender === "female",
       descendants: getDescendantCount(p.id),
       photo: p.photo,
+      years: year && p.death?.year ? `${year} – ${p.death.year}` : year ? String(year) : p.death?.year ? `? – ${p.death.year}` : undefined,
+      spouses: spouses.map((s) => {
+        const sy = yearOf(s.birth?.solar);
+        return { name: spouseName(s, p), years: sy ? String(sy) : undefined };
+      }),
       search: normalize(`${displayName(p)} ${p.callName ?? ""} ${spouses.map((s) => s.name).join(" ")}`),
     };
   });

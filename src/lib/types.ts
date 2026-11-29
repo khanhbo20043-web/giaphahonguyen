@@ -84,6 +84,10 @@ export interface TreeNode {
   female: boolean;
   descendants: number;
   photo?: string;
+  /** "1904 – 1983", "1950", hoặc trống */
+  years?: string;
+  /** Vợ/chồng, tên đầy đủ để hiện trong phả đồ dạng danh sách */
+  spouses: { name: string; years?: string }[];
   /** Chuỗi đã bỏ dấu để tìm kiếm */
   search: string;
 }

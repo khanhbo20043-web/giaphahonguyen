@@ -1,0 +1,282 @@
+/* Phả đồ dạng cây danh sách thụt lề */
+.wrap {
+  --o-male: light-dark(#4a6382, #8fb0d1);
+  --o-female: light-dark(#7b1020, #ec8b86);
+  --o-line: light-dark(#cdbb98, #5a4636);
+  --o-btn: light-dark(#9a7520, #d9b955);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s5);
+}
+
+/* ---------- Ô tìm và các nút ---------- */
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s4);
+}
+.searchRow {
+  display: flex;
+  gap: var(--s3);
+  width: 100%;
+  max-width: 560px;
+}
+.searchInput {
+  flex: 1;
+  min-width: 0;
+  height: 50px;
+  padding: 0 var(--s4);
+  font: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+.searchInput:focus {
+  outline: 2px solid var(--o-btn);
+  outline-offset: 1px;
+}
+.searchNote {
+  margin: calc(-1 * var(--s2)) 0 0;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s3);
+}
+.outlineBtn {
+  min-height: 50px;
+  padding: 0 var(--s5);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--o-btn);
+  background: transparent;
+  border: 1px solid var(--o-btn);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.outlineBtn:hover {
+  background: var(--o-btn);
+  color: light-dark(#fff, #1c0708);
+}
+
+/* ---------- Cây ---------- */
+.scroller {
+  overflow-x: auto;
+  padding: var(--s2) 0 var(--s6);
+}
+.tree,
+.children {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.tree {
+  min-width: max-content;
+}
+.children {
+  margin-left: 12px;
+  padding-left: 26px;
+}
+.children > li {
+  position: relative;
+}
+/* đường dọc nối anh em */
+.children > li::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid var(--o-line);
+}
+.children > li:last-child::before {
+  bottom: auto;
+  height: 36px;
+}
+/* gạch ngang tới từng người */
+.children > li::after {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 36px;
+  width: 22px;
+  border-top: 1px solid var(--o-line);
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s3);
+  padding: 7px 0;
+  scroll-margin-top: calc(var(--header-h) + 80px);
+}
+.toggle,
+.toggleSpacer {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin-top: 17px;
+}
+.toggle {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--ink-2);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgb(60 30 10 / 0.08);
+}
+.toggle:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.card {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 58px;
+  padding: 0 var(--s5) 0 var(--s4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--o-male);
+  border-radius: 2px;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 1px 2px rgb(60 30 10 / 0.05);
+}
+.card[data-female] {
+  border-left-color: var(--o-female);
+}
+a.card:hover {
+  border-color: var(--o-btn);
+  border-left-color: inherit;
+  box-shadow: 0 4px 14px -6px rgb(60 30 10 / 0.25);
+}
+a.card[data-female]:hover {
+  border-left-color: var(--o-female);
+}
+a.card:not([data-female]):hover {
+  border-left-color: var(--o-male);
+}
+.card[data-hit] {
+  background: light-dark(#fdf3d4, #3a2c12);
+}
+.card[data-current] {
+  outline: 2px solid var(--o-btn);
+  outline-offset: 2px;
+}
+.sym {
+  font-size: 15px;
+  color: var(--ink-2);
+}
+.ring {
+  font-size: 13px;
+  color: var(--o-female);
+}
+.card[data-spouse] .ring {
+  color: var(--o-btn);
+}
+.name {
+  font-family: var(--font-display), serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.years {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.count {
+  align-self: center;
+  font-size: 14px;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .tree {
+    min-width: 0;
+  }
+  .searchRow {
+    max-width: none;
+  }
+  .actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  .actions > :last-child {
+    grid-column: 1 / -1;
+  }
+  .outlineBtn {
+    padding: 0 var(--s3);
+    letter-spacing: 0.08em;
+  }
+  .children {
+    margin-left: 12px;
+    padding-left: 18px;
+  }
+  .children > li::before,
+  .children > li::after {
+    left: -18px;
+  }
+  .children > li::after {
+    width: 14px;
+  }
+  .row {
+    flex-wrap: wrap;
+    gap: var(--s2);
+    padding: 5px 0;
+  }
+  .card {
+    height: 48px;
+    padding: 0 var(--s3);
+    gap: 6px;
+  }
+  .toggle,
+  .toggleSpacer {
+    margin-top: 12px;
+  }
+  .children > li:last-child::before {
+    height: 29px;
+  }
+  .children > li::after {
+    top: 29px;
+  }
+  .name {
+    font-size: 16px;
+  }
+  .years,
+  .count {
+    font-size: 12px;
+  }
+  .count {
+    margin-top: -4px;
+    padding-left: 32px;
+  }
+}
+
+@media print {
+  .controls {
+    display: none;
+  }
+  .scroller {
+    overflow: visible;
+  }
+}
