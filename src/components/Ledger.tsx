@@ -1,9 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { Fragment, useMemo, useState, type ReactNode } from "react";
 import type { ChartId, LedgerRow } from "@/lib/types";
 import { normalize } from "@/lib/text";
+import { CloseIcon, SearchIcon } from "./icons";
+import styles from "./Ledger.module.css";
 
 interface Props {
   rows: LedgerRow[];
@@ -11,40 +13,70 @@ interface Props {
   branches: Record<ChartId, { id: string; label: string }[]>;
 }
 
+/** Tô nổi phần khớp từ khóa, so khớp không phân biệt dấu. */
+function highlight(text: string, q: string): ReactNode {
+  if (!q) return text;
+  // normalize() giữ nguyên độ dài cho chữ tiếng Việt dựng sẵn (NFC), nên vị trí khớp dùng lại được.
+  const plain = normalize(text);
+  if (plain.length !== text.toLowerCase().trim().length) return text;
+  const start = plain.indexOf(q);
+  if (start < 0) return text;
+  const offset = text.length - text.trimStart().length;
+  const s = start + offset;
+  return (
+    <>
+      {text.slice(0, s)}
+      <mark>{text.slice(s, s + q.length)}</mark>
+      {text.slice(s + q.length)}
+    </>
+  );
+}
+
 export function Ledger({ rows, charts, branches }: Props) {
   const [chart, setChart] = useState<ChartId>(charts[0].id);
   const [branch, setBranch] = useState("");
   const [query, setQuery] = useState("");
+  const q = normalize(query);
 
-  const filtered = useMemo(() => {
-    const q = normalize(query);
-    return rows.filter((r) => r.chart === chart && (!branch || r.branchId === branch) && (!q || r.search.includes(q)));
-  }, [rows, chart, branch, query]);
+  const filtered = useMemo(
+    () => rows.filter((r) => r.chart === chart && (!branch || r.branchId === branch) && (!q || r.search.includes(q))),
+    [rows, chart, branch, q],
+  );
 
   const groups = useMemo(() => {
     const map = new Map<number, LedgerRow[]>();
-    for (const r of filtered) map.set(r.gen, [...(map.get(r.gen) ?? []), r]);
+    for (const r of filtered) {
+      const list = map.get(r.gen) ?? [];
+      list.push(r);
+      map.set(r.gen, list);
+    }
     return [...map.entries()].sort((a, b) => a[0] - b[0]);
   }, [filtered]);
 
   return (
     <>
-      <div className="bar">
-        <select
-          aria-label="Chọn sơ đồ"
-          value={chart}
-          onChange={(e) => {
-            setChart(e.target.value as ChartId);
-            setBranch("");
-          }}
-        >
+      <div className={styles.filters}>
+        <div className="segmented" role="group" aria-label="Chọn sơ đồ">
           {charts.map((c) => (
-            <option key={c.id} value={c.id}>
+            <button
+              key={c.id}
+              type="button"
+              aria-pressed={chart === c.id}
+              onClick={() => {
+                setChart(c.id);
+                setBranch("");
+              }}
+            >
               {c.label}
-            </option>
+            </button>
           ))}
-        </select>
-        <select aria-label="Lọc theo nhánh" value={branch} onChange={(e) => setBranch(e.target.value)}>
+        </div>
+        <select
+          className={`select ${styles.branch}`}
+          aria-label="Lọc theo nhánh"
+          value={branch}
+          onChange={(e) => setBranch(e.target.value)}
+        >
           <option value="">Tất cả các nhánh</option>
           {branches[chart].map((b) => (
             <option key={b.id} value={b.id}>
@@ -52,56 +84,74 @@ export function Ledger({ rows, charts, branches }: Props) {
             </option>
           ))}
         </select>
-        <div className="field">
-          <label htmlFor="ledger-search">Tìm tên</label>
-          <input id="ledger-search" type="search" autoComplete="off" value={query} onChange={(e) => setQuery(e.target.value)} />
+        <div className={`field ${styles.search}`}>
+          <SearchIcon />
+          <input
+            className="input"
+            type="search"
+            placeholder="Tìm tên, vợ/chồng…"
+            aria-label="Tìm tên"
+            autoComplete="off"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+          />
+          {query && (
+            <button type="button" className="field-clear" aria-label="Xóa ô tìm" onClick={() => setQuery("")}>
+              <CloseIcon />
+            </button>
+          )}
         </div>
+        <p className={styles.count} aria-live="polite">
+          <b className="num">{filtered.length}</b> người
+        </p>
       </div>
-
-      <p className="count" aria-live="polite">
-        {filtered.length} người
-      </p>
 
       {groups.length === 0 && <p className="empty">Không có ai khớp với điều kiện tìm.</p>}
 
       {groups.map(([gen, list]) => (
-        <div className="gen" key={gen}>
-          <h3>
-            Đời thứ {gen}
-            <span>{list.length} người</span>
-          </h3>
-          <table className="ledger stack">
-            <thead>
-              <tr>
-                <th>Họ và tên</th>
-                <th>Vợ / chồng</th>
-                <th>Ngày sinh</th>
-                <th>Con của</th>
-                <th>Nơi ở</th>
-              </tr>
-            </thead>
-            <tbody>
-              {list.map((r) => (
-                <tr key={r.id}>
-                  <td data-l="Họ và tên">
-                    <Link href={`/nguoi/${r.id}`}>{r.label}</Link>
-                    {r.tags.map((t) => (
-                      <span key={t} className={t === "bổ sung" ? "tag n" : "tag"}>
-                        {t}
-                      </span>
-                    ))}
-                  </td>
-                  <td data-l="Vợ / chồng">{r.spouses || "—"}</td>
-                  <td className="y" data-l="Ngày sinh">
-                    {r.birth || "—"}
-                  </td>
-                  <td data-l="Con của">{r.parentId ? <Link href={`/nguoi/${r.parentId}`}>{r.parentLabel}</Link> : "—"}</td>
-                  <td data-l="Nơi ở">{r.residence || "—"}</td>
+        <section className={styles.gen} key={gen} aria-labelledby={`doi-${gen}`}>
+          <h2 id={`doi-${gen}`}>
+            Đời thứ {gen} <span className="tag">{list.length} người</span>
+          </h2>
+          <div className="table-wrap">
+            <table className="table table-cards">
+              <thead>
+                <tr>
+                  <th>Họ và tên</th>
+                  <th>Vợ / chồng</th>
+                  <th>Ngày sinh</th>
+                  <th>Con của</th>
+                  <th>Nơi ở</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+              </thead>
+              <tbody>
+                {list.map((r) => (
+                  <tr key={r.id}>
+                    <td data-primary>
+                      <Link href={`/nguoi/${r.id}`} className={styles.name}>
+                        {highlight(r.label, q)}
+                      </Link>
+                      {r.tags.map((t) => (
+                        <Fragment key={t}>
+                          {" "}
+                          <span className={t === "bổ sung" ? "tag tag-gold" : "tag tag-accent"}>{t}</span>
+                        </Fragment>
+                      ))}
+                    </td>
+                    <td data-label="Vợ / chồng">{r.spouses ? highlight(r.spouses, q) : <span className="na">—</span>}</td>
+                    <td data-label="Ngày sinh" className="nowrap num">
+                      {r.birth || <span className="na">—</span>}
+                    </td>
+                    <td data-label="Con của">
+                      {r.parentId ? <Link href={`/nguoi/${r.parentId}`}>{r.parentLabel}</Link> : <span className="na">—</span>}
+                    </td>
+                    <td data-label="Nơi ở">{r.residence || <span className="na">—</span>}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
       ))}
     </>
   );

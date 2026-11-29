@@ -1,23 +1,24 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Be_Vietnam_Pro, Playfair_Display } from "next/font/google";
-import { Banner } from "@/components/Banner";
-import { SiteNav } from "@/components/SiteNav";
+import { Be_Vietnam_Pro, Noto_Serif } from "next/font/google";
+import { SiteHeader } from "@/components/SiteHeader";
+import { themeScript } from "@/lib/theme";
 import { TopBar } from "@/components/TopBar";
 import { clan } from "@/lib/genealogy";
 import "./globals.css";
 
 const body = Be_Vietnam_Pro({
   subsets: ["vietnamese", "latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
   variable: "--font-body",
   display: "swap",
 });
 
-const display = Playfair_Display({
+const display = Noto_Serif({
   subsets: ["vietnamese", "latin"],
-  weight: ["700", "800", "900"],
+  weight: ["600", "700"],
+  style: ["normal", "italic"],
   variable: "--font-display",
   display: "swap",
 });
@@ -35,30 +36,33 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#850c11",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#faf6ee" },
+    { media: "(prefers-color-scheme: dark)", color: "#16110e" },
+  ],
   width: "device-width",
   initialScale: 1,
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="vi" className={`${body.variable} ${display.variable}`}>
+    <html lang="vi" className={`${body.variable} ${display.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body>
         <a className="skip" href="#main">
           Bỏ qua, tới nội dung chính
         </a>
         <TopBar note="Lập từ sơ đồ gia phả và danh sách con cháu" />
-        <Banner />
-        <SiteNav />
-        <main className="wrap" id="main">
-          {children}
-        </main>
-        <footer>
-          <div className="wrap">
+        <SiteHeader surname={clan.surname} title={clan.title} place={clan.place.short} />
+        <main id="main">{children}</main>
+        <footer className="site-footer">
+          <div className="container">
             <span>
               <b>{clan.title}</b> · {clan.place.full}
             </span>
-            <span>{clan.motto}</span>
+            <i>{clan.motto}</i>
           </div>
         </footer>
       </body>

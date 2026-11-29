@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Ledger } from "@/components/Ledger";
+import { PageHeader } from "@/components/PageHeader";
 import { branchOptions, clan, ledgerRows } from "@/lib/genealogy";
 import type { ChartId } from "@/lib/types";
 
@@ -13,12 +14,12 @@ export default function LedgerPage() {
     { id: string; label: string }[]
   >;
   return (
-    <section>
-      <div className="vt">
-        <h2>Phả ký các đời</h2>
-        <p>Danh sách thành viên theo từng đời. Bấm vào tên để xem thông tin chi tiết.</p>
-      </div>
+    <div className="container page">
+      <PageHeader
+        title="Phả ký các đời"
+        description="Danh sách thành viên theo từng đời. Gõ tên (có dấu hay không dấu đều được) hoặc lọc theo nhánh, bấm vào tên để xem chi tiết."
+      />
       <Ledger rows={ledgerRows()} charts={charts} branches={branches} />
-    </section>
+    </div>
   );
 }

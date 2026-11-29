@@ -5,11 +5,15 @@ import { useEffect, useState } from "react";
 import type { GioEntry } from "@/lib/types";
 import { nextSolarForLunar } from "@/lib/lunar";
 import { WEEKDAYS, formatFullDate, lunarDateText } from "@/lib/text";
+import { IncenseIcon } from "./icons";
+import styles from "./GioList.module.css";
 
 interface Upcoming extends GioEntry {
   date?: Date;
   days?: number;
 }
+
+const daysText = (d?: number) => (d === undefined ? "…" : d === 0 ? "Hôm nay" : `Còn ${d} ngày`);
 
 /** Danh sách ngày giỗ, đổi sang dương lịch theo ngày hiện tại của người xem. */
 export function GioList({ entries }: { entries: GioEntry[] }) {
@@ -24,37 +28,69 @@ export function GioList({ entries }: { entries: GioEntry[] }) {
     );
   }, [entries]);
 
+  const rows: Upcoming[] = list ?? entries;
+  const next = list?.[0];
+
   return (
-    <table className="ledger stack">
-      <thead>
-        <tr>
-          <th>Dương lịch</th>
-          <th>Âm lịch</th>
-          <th>Giỗ</th>
-          <th>Còn</th>
-        </tr>
-      </thead>
-      <tbody>
-        {(list ?? entries).map((e) => {
-          const u = e as Upcoming;
-          return (
-            <tr key={`${e.personId}-${e.lunarDate}`}>
-              <td className="y" data-l="Dương lịch">
-                <b>{u.date ? formatFullDate(u.date) : "…"}</b>
-                {u.date && <span className="na"> {WEEKDAYS[u.date.getDay()]}</span>}
-              </td>
-              <td data-l="Âm lịch">{lunarDateText(e.lunarDate)}</td>
-              <td data-l="Giỗ">
-                <Link href={`/nguoi/${e.personId}`}>Giỗ {e.who}</Link>
-              </td>
-              <td className="y" data-l="Còn">
-                {u.days === undefined ? "…" : u.days === 0 ? "Hôm nay" : `${u.days} ngày`}
-              </td>
+    <>
+      {next?.date && (
+        <section className={styles.next} aria-label="Kỳ giỗ gần nhất">
+          <div className={styles.nextIcon}>
+            <IncenseIcon />
+          </div>
+          <div className={styles.nextBody}>
+            <span className="eyebrow">Kỳ giỗ gần nhất</span>
+            <h2>
+              <Link href={`/nguoi/${next.personId}`}>Giỗ {next.who}</Link>
+            </h2>
+            <p>
+              {WEEKDAYS[next.date.getDay()]}, {formatFullDate(next.date)} · {lunarDateText(next.lunarDate)}
+            </p>
+          </div>
+          <div className={styles.nextDays}>
+            <b className="num">{next.days === 0 ? "Hôm nay" : next.days}</b>
+            {next.days !== 0 && <span>ngày nữa</span>}
+          </div>
+        </section>
+      )}
+
+      <div className="table-wrap">
+        <table className="table table-cards">
+          <thead>
+            <tr>
+              <th>Giỗ</th>
+              <th>Dương lịch</th>
+              <th>Âm lịch</th>
+              <th className="right">Còn</th>
             </tr>
-          );
-        })}
-      </tbody>
-    </table>
+          </thead>
+          <tbody>
+            {rows.map((e) => (
+              <tr key={`${e.personId}-${e.lunarDate}`}>
+                <td data-primary>
+                  <Link href={`/nguoi/${e.personId}`}>
+                    <b>Giỗ {e.who}</b>
+                  </Link>
+                </td>
+                <td data-label="Dương lịch" className="nowrap num">
+                  {e.date ? (
+                    <>
+                      {formatFullDate(e.date)} <span className="na">{WEEKDAYS[e.date.getDay()]}</span>
+                    </>
+                  ) : (
+                    "…"
+                  )}
+                </td>
+                <td data-label="Âm lịch">{lunarDateText(e.lunarDate)}</td>
+                <td data-label="Còn" className="right nowrap">
+                  {e.days === 0 ? <span className="tag tag-accent">Hôm nay</span> : daysText(e.days)}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
   );
 }
 

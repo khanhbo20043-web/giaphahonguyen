@@ -49,6 +49,8 @@ export interface Person {
   spouses?: Spouse[];
   notes?: string[];
   source: Source;
+  /** Đường dẫn ảnh chân dung (tùy chọn), ví dụ "/anh/nguoi/p12.jpg" trong thư mục public/ */
+  photo?: string;
 }
 
 export interface ClanInfo {
@@ -59,6 +61,8 @@ export interface ClanInfo {
   charts: Record<ChartId, { label: string; rootNote: string }>;
   intro: string[];
   motto: string;
+  /** Ảnh lớn ở trang chủ (tùy chọn), ví dụ "/anh/nha-tho-ho.jpg" trong thư mục public/ */
+  heroImage?: string;
   privacy: {
     /** "full": hiện đủ ngày sinh; "year": chỉ hiện năm sinh của người chưa có thông tin mất */
     birthDateForLiving: "full" | "year";
@@ -79,6 +83,7 @@ export interface TreeNode {
   sub?: string;
   female: boolean;
   descendants: number;
+  photo?: string;
   /** Chuỗi đã bỏ dấu để tìm kiếm */
   search: string;
 }

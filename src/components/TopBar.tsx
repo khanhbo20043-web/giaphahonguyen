@@ -21,9 +21,9 @@ export function TopBar({ note }: { note: string }) {
 
   return (
     <div className="topbar">
-      <div className="wrap">
-        <span suppressHydrationWarning>{today ?? " "}</span>
-        <span>{note}</span>
+      <div className="container">
+        <span suppressHydrationWarning>{today ?? " "}</span>
+        <span className="topbar-note">{note}</span>
       </div>
     </div>
   );

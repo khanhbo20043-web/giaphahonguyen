@@ -143,6 +143,7 @@ export function treeNodes(): TreeNode[] {
       sub: year ? `Sinh ${year}` : p.status,
       female: p.gender === "female",
       descendants: getDescendantCount(p.id),
+      photo: p.photo,
       search: normalize(`${displayName(p)} ${p.callName ?? ""} ${spouses.map((s) => s.name).join(" ")}`),
     };
   });

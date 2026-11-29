@@ -1,0 +1,403 @@
+/* ---------- Khung chung ---------- */
+.shell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s3);
+}
+.toolbarActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin-left: auto;
+}
+.search {
+  position: relative;
+  flex: 1 1 260px;
+  max-width: 380px;
+}
+.hits {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  max-height: 340px;
+  overflow-y: auto;
+  margin: 0;
+  padding: var(--s1);
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  box-shadow: 0 12px 32px -12px rgb(40 20 10 / 0.3);
+}
+.hits li[role="option"] {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 12px;
+  border-radius: var(--r-sm);
+  cursor: pointer;
+  line-height: 1.35;
+}
+.hits li[aria-selected="true"] {
+  background: var(--surface-2);
+}
+.hits li b {
+  font-weight: 600;
+}
+.hits li small {
+  color: var(--ink-2);
+  font-size: 13px;
+}
+.noHit {
+  padding: 8px 12px;
+  color: var(--ink-2);
+  font-style: italic;
+}
+@media (max-width: 640px) {
+  .search {
+    max-width: none;
+    flex-basis: 100%;
+  }
+  .toolbarActions {
+    margin-left: 0;
+  }
+}
+
+/* ---------- Khung React Flow ---------- */
+.canvas {
+  position: relative;
+  height: max(520px, calc(100dvh - var(--header-h) - 230px));
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: hidden;
+
+  --xy-background-color: var(--surface);
+  --xy-background-pattern-color: var(--line-strong);
+  --xy-edge-stroke: var(--gold);
+  --xy-edge-stroke-width: 1.5;
+  --xy-edge-stroke-selected: var(--accent);
+  --xy-node-boxshadow-selected: none;
+  --xy-controls-button-background-color: var(--surface);
+  --xy-controls-button-background-color-hover: var(--surface-2);
+  --xy-controls-button-color: var(--ink);
+  --xy-controls-button-color-hover: var(--ink);
+  --xy-controls-button-border-color: var(--line);
+  --xy-controls-box-shadow: var(--shadow);
+  --xy-minimap-background-color: var(--surface);
+  --xy-minimap-mask-background-color: color-mix(in srgb, var(--paper) 70%, transparent);
+  --xy-minimap-mask-stroke-color: var(--gold);
+  --xy-minimap-mask-stroke-width: 2;
+}
+.canvas[data-fullscreen] {
+  height: 100dvh;
+  border-radius: 0;
+  border: 0;
+}
+.canvas :global(.react-flow__edge.edge-path .react-flow__edge-path) {
+  stroke: var(--accent);
+  stroke-width: 2.5;
+}
+.canvas :global(.react-flow__node) {
+  cursor: pointer;
+}
+.canvas :global(.react-flow__node:focus-visible) {
+  outline: none;
+}
+.canvas :global(.react-flow__node:focus-visible) > div {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.canvas :global(.react-flow__controls) {
+  border-radius: var(--r);
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.canvas :global(.react-flow__controls-button) {
+  width: 36px;
+  height: 36px;
+}
+.canvas :global(.react-flow__controls-button svg) {
+  max-width: 18px;
+  max-height: 18px;
+  fill: none;
+}
+.canvas :global(.react-flow__controls-button:not(:has(svg[stroke])) svg) {
+  fill: currentColor;
+}
+
+.minimap {
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.minimap :global(.mm-male) {
+  fill: color-mix(in srgb, var(--accent) 75%, transparent);
+}
+.minimap :global(.mm-female) {
+  fill: var(--female);
+}
+@media (max-width: 640px) {
+  .minimap {
+    display: none;
+  }
+}
+
+/* Chú thích */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2) var(--s4);
+  padding: 6px 12px;
+  font-size: 13px;
+  color: var(--ink-2);
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.dotMale,
+.dotFemale {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--accent);
+}
+.dotFemale {
+  background: var(--female);
+}
+@media (max-width: 760px) {
+  .legendHint {
+    display: none !important;
+  }
+}
+
+/* ---------- Ô người ---------- */
+.node {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 168px;
+  height: 112px;
+  padding: 8px 10px 10px 13px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r);
+  box-shadow: 0 1px 2px rgb(60 30 10 / 0.06);
+  overflow: visible;
+  transition:
+    border-color var(--ease),
+    box-shadow var(--ease),
+    background var(--ease);
+}
+.node::before {
+  content: "";
+  position: absolute;
+  left: -1px;
+  top: -1px;
+  bottom: -1px;
+  width: 4px;
+  border-radius: var(--r) 0 0 var(--r);
+  background: var(--accent);
+}
+.female::before {
+  background: var(--female);
+}
+.node:hover {
+  border-color: var(--gold);
+  box-shadow: var(--shadow);
+}
+.onPath {
+  background: var(--surface-2);
+  border-color: var(--gold);
+}
+.selected {
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft), var(--shadow);
+}
+.hit {
+  box-shadow: 0 0 0 4px var(--gold-soft), 0 0 0 5px var(--gold);
+}
+.gen {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  line-height: 1.2;
+}
+.nameRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.name {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.meta {
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.toggle {
+  position: absolute;
+  left: 50%;
+  bottom: -13px;
+  transform: translateX(-50%);
+  z-index: 2;
+  min-width: 34px;
+  height: 24px;
+  padding: 0 8px;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background: var(--surface);
+  color: light-dark(#7d5a14, #e6c37a);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  transition:
+    background var(--ease),
+    color var(--ease);
+}
+.toggle:hover {
+  background: var(--gold);
+  color: var(--surface);
+}
+.handle {
+  opacity: 0;
+  pointer-events: none;
+  width: 1px;
+  height: 1px;
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+}
+
+/* ---------- Bảng chi tiết ---------- */
+.detailPanel {
+  margin: var(--s3);
+}
+.detail {
+  position: relative;
+  width: 300px;
+  padding: var(--s4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  box-shadow: 0 12px 32px -12px rgb(40 20 10 / 0.3);
+}
+.detailClose {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--ink-2);
+}
+.detailClose:hover {
+  background: var(--surface-2);
+  color: var(--ink);
+}
+.detailClose svg {
+  width: 18px;
+  height: 18px;
+}
+.detailHead {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  margin-bottom: var(--s3);
+  padding-right: 28px;
+}
+.detailName {
+  font-size: 18px;
+}
+.detailActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin-top: var(--s3);
+}
+.linkBtn {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-weight: 500;
+  text-align: left;
+}
+.linkBtn:hover {
+  text-decoration: underline;
+}
+@media (max-width: 640px) {
+  .detailPanel {
+    position: absolute !important;
+    inset: auto 0 0 0 !important;
+    margin: 0 !important;
+    transform: none !important;
+  }
+  .detail {
+    width: 100%;
+    border-radius: var(--r-lg) var(--r-lg) 0 0;
+    border-bottom: 0;
+  }
+}
+
+.altLink {
+  margin: 0;
+}
+.altLink a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+}
+.inlineIcon {
+  width: 16px;
+  height: 16px;
+}
+
+@media print {
+  .toolbar,
+  .altLink,
+  .minimap,
+  .legend,
+  .detailPanel,
+  .canvas :global(.react-flow__controls) {
+    display: none !important;
+  }
+  .canvas {
+    height: 90vh;
+    border: 0;
+  }
+}

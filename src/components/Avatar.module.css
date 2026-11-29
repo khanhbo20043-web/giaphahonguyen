@@ -1,0 +1,42 @@
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  border-radius: 50%;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1;
+  object-fit: cover;
+  user-select: none;
+  border: 1.5px solid var(--accent);
+}
+.male {
+  border-color: color-mix(in srgb, var(--accent) 70%, transparent);
+}
+.female {
+  border-color: var(--female);
+}
+.avatar[data-tone="0"] {
+  background: light-dark(#f3e3d3, #3b2a20);
+  color: light-dark(#8a4b25, #e8b48c);
+}
+.avatar[data-tone="1"] {
+  background: light-dark(#efe5c9, #363019);
+  color: light-dark(#7a5d14, #e2c779);
+}
+.avatar[data-tone="2"] {
+  background: light-dark(#e3e9d6, #263022);
+  color: light-dark(#4f6431, #b7cc93);
+}
+.avatar[data-tone="3"] {
+  background: light-dark(#f2dcd7, #3d221f);
+  color: light-dark(#93342b, #f0a59b);
+}
+.avatar[data-tone="4"] {
+  background: light-dark(#e4dfd6, #2e2a25);
+  color: light-dark(#5e5245, #cfc2b0);
+}
+.avatar[data-tone="5"] {
+  background: light-dark(#ece0cc, #352b1f);
+  color: light-dark(#7b5530, #e0bd92);
+}

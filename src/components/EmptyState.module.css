@@ -1,0 +1,34 @@
+.box {
+  text-align: center;
+  padding: var(--s7) var(--s5);
+}
+.icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto var(--s4);
+  border-radius: 50%;
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+.icon svg {
+  width: 28px;
+  height: 28px;
+}
+.title {
+  font-size: 20px;
+  margin-bottom: var(--s2);
+}
+.body {
+  max-width: 60ch;
+  margin: 0 auto;
+  color: var(--ink-2);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s2);
+  margin-top: var(--s5);
+}

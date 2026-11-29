@@ -1,0 +1,64 @@
+.next {
+  display: flex;
+  align-items: center;
+  gap: var(--s5);
+  margin-bottom: var(--s5);
+  padding: var(--s5);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--r);
+  box-shadow: var(--shadow);
+}
+.nextIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+.nextIcon svg {
+  width: 26px;
+  height: 26px;
+}
+.nextBody {
+  flex: 1;
+}
+.nextBody h2 {
+  font-size: 22px;
+  margin: 2px 0 4px;
+}
+.nextBody h2 a {
+  color: var(--ink);
+}
+.nextBody p {
+  margin: 0;
+  color: var(--ink-2);
+}
+.nextDays {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.1;
+}
+.nextDays b {
+  font: 700 40px/1 var(--font-serif);
+  color: var(--accent);
+}
+.nextDays span {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+@media (max-width: 560px) {
+  .next {
+    flex-wrap: wrap;
+  }
+  .nextDays {
+    flex-direction: row;
+    gap: var(--s2);
+    align-items: baseline;
+  }
+}
