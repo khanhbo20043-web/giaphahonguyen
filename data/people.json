@@ -480,13 +480,14 @@
  },
  {
   "id": "p51",
+  "name": "Nguyễn Hồng Cầu",
   "callName": "Cầu",
   "gender": "male",
   "parentId": "p48",
   "chart": "chi-truong",
   "spouses": [
    {
-    "name": "Chung"
+    "name": "Hoàng Thị Chung"
    }
   ],
   "source": "so-do"
