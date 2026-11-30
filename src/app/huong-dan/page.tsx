@@ -48,41 +48,6 @@ const PAGES: { title: string; href: string; text: string }[] = [
   },
 ];
 
-const TECH: { title: string; text: string }[] = [
-  {
-    title: "Dữ liệu gọn một nơi",
-    text: "Toàn bộ gia phả được ghi trong vài tệp dữ liệu riêng. Sửa một dòng là phả đồ, phả ký và trang thành viên tự cập nhật theo — không phải sửa từng trang.",
-  },
-  {
-    title: "Trang dựng sẵn, tải nhanh",
-    text: "Mọi trang được dựng sẵn từ trước, nên mở ra gần như tức thì, nhẹ cả khi mạng yếu, và không cần máy chủ chạy liên tục.",
-  },
-  {
-    title: "Phả đồ tương tác",
-    text: "Sơ đồ phả hệ được dựng riêng cho website, hỗ trợ tìm kiếm, gập/mở nhánh và xem trực hệ — thay vì chỉ là một bức ảnh tĩnh.",
-  },
-  {
-    title: "Lịch âm – dương",
-    text: "Một bộ chuyển đổi âm lịch được tích hợp để tính ngày giỗ theo âm lịch và hiển thị song song âm – dương cho dễ tra cứu.",
-  },
-  {
-    title: "Ký hiệu dễ nhận",
-    text: "Trên phả đồ, hình người áo thẳng màu xanh là nam, hình người váy xoè màu đỏ mận là nữ; ký hiệu ⚭ đứng trước tên vợ hoặc chồng.",
-  },
-  {
-    title: "Sáng – tối",
-    text: "Nút ở góc trên bên phải đổi giữa nền sáng và nền tối, cho dễ đọc cả ngày lẫn đêm.",
-  },
-  {
-    title: "Phông chữ & bảng màu",
-    text: "Chữ tiêu đề Merriweather kết hợp thân bài Be Vietnam Pro; tông màu đỏ mận – vàng kim – giấy ngà gợi không khí câu đối, nhà thờ tổ.",
-  },
-  {
-    title: "Tối ưu điện thoại",
-    text: "Mọi trang đều hiển thị gọn gàng, dễ đọc và dễ thao tác trên điện thoại lẫn máy tính.",
-  },
-];
-
 export default function GuidePage() {
   return (
     <div className="container page">
@@ -119,24 +84,6 @@ export default function GuidePage() {
                 <Link href={p.href}>{p.title}</Link>
               </h3>
               <p>{p.text}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className={styles.section} aria-labelledby="ky-thuat">
-        <span className={styles.eyebrow}>Kỹ thuật & công cụ</span>
-        <h2 className={styles.title} id="ky-thuat">
-          Được dựng nên như thế nào
-        </h2>
-        <p className={styles.lead}>
-          Ưu tiên sự nhẹ nhàng, bền vững và dễ gìn giữ lâu dài — để nhiều năm sau con cháu vẫn mở lại được.
-        </p>
-        <div className={styles.grid}>
-          {TECH.map((t) => (
-            <article key={t.title} className={styles.item}>
-              <h3>{t.title}</h3>
-              <p>{t.text}</p>
             </article>
           ))}
         </div>
