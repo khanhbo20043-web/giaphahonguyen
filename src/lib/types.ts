@@ -65,7 +65,7 @@ export interface ClanInfo {
   contact?: { email?: string; phone?: string; address?: string };
   /** Ảnh lớn ở trang chủ (tùy chọn), ví dụ "/anh/nha-tho-ho.jpg" trong thư mục public/ */
   heroImage?: string;
-  /** Phần ảnh được giữ lại khi màn hình cắt bớt: "ngang dọc", ví dụ "50% 30%" (0% = trái/trên, 100% = phải/dưới) */
+  /** Chỗ đặt ảnh trong khung trên máy tính (ảnh luôn hiện trọn): "ngang dọc", mặc định "50% 50%" là chính giữa */
   heroImagePosition?: string;
   /** Độ sáng ảnh, tính theo %: 100 = giữ nguyên, nhỏ hơn = tối hơn, lớn hơn = sáng hơn */
   heroImageBrightness?: number;

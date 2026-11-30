@@ -50,11 +50,58 @@
     linear-gradient(180deg, rgb(20 6 7 / 0.55) 0%, rgb(20 6 7 / 0.15) 35%, rgb(20 6 7 / 0.35) 70%, rgb(20 6 7 / 0.85) 100%),
     radial-gradient(ellipse at 50% 55%, transparent 30%, rgb(20 6 7 / 0.45) 100%);
 }
-/* Có ảnh thật: phủ tối đều hơn để chữ trắng luôn đọc rõ trên nền ảnh sáng */
+/* ---------- Có ảnh thật ----------
+   Ảnh hiện trọn vẹn, căn giữa (không cắt mất câu đối hay lư hương);
+   phần trống hai bên/trên dưới lấp bằng chính ảnh đó làm mờ, tối đi. */
+.heroBlur {
+  position: absolute;
+  inset: -40px;
+  z-index: -4;
+  width: calc(100% + 80px);
+  height: calc(100% + 80px);
+  object-fit: cover;
+  filter: blur(28px) brightness(0.35) saturate(1.2);
+}
+.heroPhoto {
+  object-fit: contain;
+  object-position: var(--hero-pos, 50% 50%);
+  animation: none;
+}
+/* Chữ dồn lên vùng mái nhà phía trên, chừa lư hương và hai câu đối cho rõ */
+.hero[data-photo] {
+  align-items: start;
+  padding-top: calc(var(--header-h) + 28px);
+}
+.hero[data-photo] .heroTitle {
+  margin: 14px 0 10px;
+  font-size: clamp(34px, 4.6vw, 60px);
+}
+.hero[data-photo] .heroMotto {
+  font-size: clamp(15px, 1.6vw, 19px);
+}
+.hero[data-photo] .heroActions {
+  margin-top: 18px;
+}
+@media (min-width: 900px) {
+  .hero[data-photo] .heroTitle br {
+    display: none;
+  }
+}
+/* Điện thoại: ảnh nằm sát đáy, chữ ở trên */
+@media (max-width: 640px) {
+  .heroPhoto {
+    object-position: 50% 100%;
+    /* mép trên của ảnh mờ dần vào nền (ảnh cao ≈ 88% bề ngang màn hình) */
+    -webkit-mask-image: linear-gradient(to top, #000 68vw, transparent 88vw);
+    mask-image: linear-gradient(to top, #000 68vw, transparent 88vw);
+  }
+}
 .hero[data-photo] .heroShade {
   background:
-    linear-gradient(180deg, rgb(20 6 7 / 0.7) 0%, rgb(20 6 7 / 0.5) 40%, rgb(20 6 7 / 0.55) 70%, rgb(20 6 7 / 0.9) 100%),
-    radial-gradient(ellipse at 50% 50%, transparent 30%, rgb(20 6 7 / 0.5) 100%);
+    linear-gradient(180deg, rgb(20 6 7 / 0.55) 0%, rgb(20 6 7 / 0.25) 30%, rgb(20 6 7 / 0.25) 70%, rgb(20 6 7 / 0.6) 100%);
+}
+.hero[data-photo] .heroBody {
+  text-shadow: 0 2px 18px rgb(0 0 0 / 0.75), 0 1px 3px rgb(0 0 0 / 0.6);
 }
 .heroFrame {
   position: absolute;

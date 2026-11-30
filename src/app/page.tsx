@@ -71,13 +71,14 @@ export default function HomePage() {
     <>
       {/* 1. Hero */}
       <section className={styles.hero} data-photo={clan.heroImage ? true : undefined}>
+        {clan.heroImage && <img className={styles.heroBlur} src={clan.heroImage} alt="" aria-hidden="true" />}
         {clan.heroImage ? (
           <img
-            className={styles.heroMedia}
+            className={`${styles.heroMedia} ${styles.heroPhoto}`}
             src={clan.heroImage}
             alt=""
             style={{
-              objectPosition: clan.heroImagePosition || "50% 50%",
+              ["--hero-pos" as string]: clan.heroImagePosition || "50% 50%",
               filter: clan.heroImageBrightness ? `brightness(${clan.heroImageBrightness / 100})` : undefined,
             }}
           />
@@ -91,7 +92,7 @@ export default function HomePage() {
             {clan.branchLabel} · {clan.place.short.join(" · ")}
           </span>
           <h1 className={styles.heroTitle}>
-            Gia Phả
+            Gia Phả{" "}
             <br />
             Dòng Họ {clan.surname}
           </h1>

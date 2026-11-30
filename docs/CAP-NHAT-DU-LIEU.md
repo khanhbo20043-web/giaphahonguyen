@@ -93,7 +93,7 @@ Mã mới nên bắt đầu từ `p1001`, `p1002`... để không trùng mã cũ
   "heroImageBrightness": 100,
 ```
 - `heroImage`: đường dẫn ảnh. Ảnh để trong thư mục `public/anh/`; ghi `/anh/ten-anh.jpg` (bỏ chữ `public`).
-- `heroImagePosition`: phần ảnh được giữ lại khi màn hình phải cắt bớt ảnh. Số đầu là chiều ngang (`0%` = mép trái, `50%` = giữa, `100%` = mép phải), số sau là chiều dọc (`0%` = mép trên, `100%` = mép dưới). Điện thoại thường cắt hai bên, máy tính thường cắt trên dưới.
+- `heroImagePosition`: ảnh luôn hiện trọn vẹn, không bị cắt (phần trống hai bên được lấp bằng chính ảnh đó làm mờ). Ô này chỉ đổi chỗ đặt ảnh trong khung trên máy tính: `"50% 50%"` là chính giữa (nên giữ nguyên). Trên điện thoại ảnh luôn nằm sát đáy, chữ ở phía trên.
 - `heroImageBrightness`: độ sáng ảnh, `100` = giữ nguyên, `80` = tối hơn, `120` = sáng hơn.
 
 ### Thông tin trang Liên hệ (`data/clan.json`)
