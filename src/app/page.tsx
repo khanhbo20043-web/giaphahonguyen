@@ -72,7 +72,15 @@ export default function HomePage() {
       {/* 1. Hero */}
       <section className={styles.hero} data-photo={clan.heroImage ? true : undefined}>
         {clan.heroImage ? (
-          <img className={styles.heroMedia} src={clan.heroImage} alt="" />
+          <img
+            className={styles.heroMedia}
+            src={clan.heroImage}
+            alt=""
+            style={{
+              objectPosition: clan.heroImagePosition || "50% 50%",
+              filter: clan.heroImageBrightness ? `brightness(${clan.heroImageBrightness / 100})` : undefined,
+            }}
+          />
         ) : (
           <HeroScape className={styles.heroMedia} />
         )}

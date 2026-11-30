@@ -16,6 +16,8 @@
   ],
   "motto": "Cây có cội, nước có nguồn",
   "heroImage": "/anh/nha-tho-ho.jpg",
+  "heroImagePosition": "50% 50%",
+  "heroImageBrightness": 100,
   "contact": {
     "email": "",
     "phone": "",

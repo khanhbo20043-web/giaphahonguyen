@@ -86,6 +86,16 @@ Thêm một khối mới vào **ngay sau anh chị em của cháu**, nhớ dấu
 ```
 Mã mới nên bắt đầu từ `p1001`, `p1002`... để không trùng mã cũ.
 
+### Ảnh đầu trang chủ (`data/clan.json`)
+```json
+  "heroImage": "/anh/nha-tho-ho.jpg",
+  "heroImagePosition": "50% 50%",
+  "heroImageBrightness": 100,
+```
+- `heroImage`: đường dẫn ảnh. Ảnh để trong thư mục `public/anh/`; ghi `/anh/ten-anh.jpg` (bỏ chữ `public`).
+- `heroImagePosition`: phần ảnh được giữ lại khi màn hình phải cắt bớt ảnh. Số đầu là chiều ngang (`0%` = mép trái, `50%` = giữa, `100%` = mép phải), số sau là chiều dọc (`0%` = mép trên, `100%` = mép dưới). Điện thoại thường cắt hai bên, máy tính thường cắt trên dưới.
+- `heroImageBrightness`: độ sáng ảnh, `100` = giữ nguyên, `80` = tối hơn, `120` = sáng hơn.
+
 ### Thông tin trang Liên hệ (`data/clan.json`)
 Điền vào mục `contact`; ô nào để trống `""` thì trang ghi "Đang cập nhật". Có email thì trang Liên hệ tự hiện ô gửi lời nhắn.
 ```json
