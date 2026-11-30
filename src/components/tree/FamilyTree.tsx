@@ -295,8 +295,16 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
         </div>
       </div>
 
+      {/* Điện thoại: ghi chú nằm trên khung cây để không đè lên các ô */}
+      <GenderLegend showRing={false} className={styles.legendMobile} />
+
       {/* Khung cây */}
-      <div ref={wrapRef} className={styles.canvas} data-fullscreen={fullscreen || undefined}>
+      <div
+        ref={wrapRef}
+        className={styles.canvas}
+        data-fullscreen={fullscreen || undefined}
+        data-detail={selected ? true : undefined}
+      >
         <ReactFlow<FlowNode>
           nodes={layout.nodes}
           edges={layout.edges}
