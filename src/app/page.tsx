@@ -10,6 +10,8 @@ import {
   displayName,
   getChildren,
   getDescendantCount,
+  firstGeneration,
+  generationCount,
   getGeneration,
   getParent,
   gioEntries,
@@ -46,7 +48,7 @@ export default function HomePage() {
   const gioCount = gioEntries().length;
 
   const tiles: [number, string][] = [
-    [maxGeneration("chi-truong"), "Đời trong chi trưởng"],
+    [generationCount("chi-truong"), `Đời trong chi trưởng (đời ${firstGeneration("chi-truong")}–${maxGeneration("chi-truong")})`],
     [s.total, "Người được ghi chép"],
     [branches.length, "Nhánh con cụ " + root.callName],
     [places.length, "Tỉnh, thành con cháu sinh sống"],

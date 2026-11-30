@@ -34,7 +34,7 @@ export function OutlineTree({ nodes, charts, chart, onChartChange, collapseFrom,
   }, [nodes]);
 
   const foldedDefault = useCallback(
-    () => new Set(nodes.filter((n) => n.gen >= collapseFrom && children.has(n.id)).map((n) => n.id)),
+    () => new Set(nodes.filter((n) => n.depth >= collapseFrom && children.has(n.id)).map((n) => n.id)),
     [nodes, children, collapseFrom],
   );
 

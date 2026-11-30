@@ -45,12 +45,19 @@ people.forEach((p) => computeDescendants(p.id));
 export const getPerson = (id: string) => byId.get(id);
 export const getChildren = (id: string) => childrenOf.get(id) ?? [];
 export const getParent = (p: Person) => (p.parentId ? byId.get(p.parentId) : undefined);
-export const getGeneration = (p: Person) => generation.get(p.id) ?? 1;
+/** Đời thứ mấy của cụ đứng đầu mỗi sơ đồ (cụ Hướng là đời 10). */
+export const firstGeneration = (chart: ChartId) => clan.charts[chart]?.firstGeneration ?? 1;
+/** Bậc trong sơ đồ: cụ đứng đầu = 1. */
+export const getDepth = (p: Person) => generation.get(p.id) ?? 1;
+/** Đời thứ mấy trong dòng họ. */
+export const getGeneration = (p: Person) => getDepth(p) + firstGeneration(p.chart) - 1;
 export const getDescendantCount = (id: string) => descendantCount.get(id) ?? 0;
 export const getSiblings = (p: Person) => (p.parentId ? getChildren(p.parentId) : [p]);
 export const peopleInChart = (chart: ChartId) => people.filter((p) => p.chart === chart);
 export const chartRoot = (chart: ChartId) => people.find((p) => p.chart === chart && !p.parentId)!;
 export const maxGeneration = (chart: ChartId) => Math.max(...peopleInChart(chart).map(getGeneration));
+/** Số đời được ghi trong một sơ đồ. */
+export const generationCount = (chart: ChartId) => Math.max(...peopleInChart(chart).map(getDepth));
 
 /** Từ cụ tổ của sơ đồ xuống tới người này. */
 export function lineage(p: Person): Person[] {
@@ -136,6 +143,7 @@ export function treeNodes(): TreeNode[] {
       parentId: p.parentId,
       chart: p.chart,
       gen: getGeneration(p),
+      depth: getDepth(p),
       label: nodeLabel(p),
       spouseLine: spouses.length
         ? `${p.gender === "female" ? "Chồng" : "Vợ"}: ${spouses.map(spouseShort).join(", ")}`
@@ -155,7 +163,7 @@ export function treeNodes(): TreeNode[] {
 }
 
 /** Nhánh dùng để lọc: chi trưởng lọc theo đời 3, các đời trên lọc theo đời 2. */
-export const branchGeneration = (chart: ChartId) => (chart === "chi-truong" ? 3 : 2);
+export const branchGeneration = (chart: ChartId) => firstGeneration(chart) + (chart === "chi-truong" ? 2 : 1);
 
 export function ledgerRows(): LedgerRow[] {
   return people.map((p) => {

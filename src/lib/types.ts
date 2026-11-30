@@ -58,7 +58,15 @@ export interface ClanInfo {
   title: string;
   place: { short: string[]; full: string };
   branchLabel: string;
-  charts: Record<ChartId, { label: string; rootNote: string }>;
+  charts: Record<
+    ChartId,
+    {
+      label: string;
+      rootNote: string;
+      /** Đời thứ mấy của cụ đứng đầu sơ đồ (phả hệ chỉ là phần cắt ra từ các đời của dòng họ) */
+      firstGeneration?: number;
+    }
+  >;
   intro: string[];
   motto: string;
   /** Thông tin trang Liên hệ; để trống thì trang ghi "Đang cập nhật" */
@@ -89,7 +97,10 @@ export interface TreeNode {
   id: string;
   parentId?: string;
   chart: ChartId;
+  /** Đời thứ mấy trong dòng họ (đã cộng đời của cụ đứng đầu sơ đồ) */
   gen: number;
+  /** Bậc trong sơ đồ, cụ đứng đầu = 1 (dùng để thu gọn cây) */
+  depth: number;
   label: string;
   spouseLine?: string;
   sub?: string;

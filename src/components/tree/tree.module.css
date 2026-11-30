@@ -182,21 +182,12 @@
     display: none !important;
   }
 }
-.legendMobile {
-  display: none;
-}
-@media (max-width: 640px) {
-  .legend {
-    display: none !important;
-  }
-  .legendMobile {
-    display: flex;
-    padding: 6px 12px;
-    font-size: 14px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--r);
-  }
+.shell > .legendBar {
+  padding: 6px 12px;
+  font-size: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
 }
 
 /* ---------- Dải đời (trục) ---------- */

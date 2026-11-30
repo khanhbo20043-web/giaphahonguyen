@@ -12,6 +12,7 @@ import {
   clan,
   displayName,
   getChildren,
+  firstGeneration,
   getGeneration,
   getParent,
   getPerson,
@@ -107,7 +108,8 @@ export default async function PersonPage({ params }: { params: Promise<Params> }
   const birth = visibleBirth(p.birth, living);
   const lunarBirth = visibleLunarBirth(p.birth, living);
   const gen = getGeneration(p);
-  const branch = p.chart === "chi-truong" && gen >= 2 ? ancestorAt(p, 2) : undefined;
+  const branchGen = firstGeneration(p.chart) + 1;
+  const branch = p.chart === "chi-truong" && gen >= branchGen ? ancestorAt(p, branchGen) : undefined;
   const chain = lineage(p);
 
   const badges = [

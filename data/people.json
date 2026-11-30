@@ -81,6 +81,7 @@
  },
  {
   "id": "p9",
+  "name": "Nguyễn Giảng",
   "callName": "Giảng",
   "gender": "male",
   "parentId": "p3",
@@ -400,6 +401,7 @@
  },
  {
   "id": "p44",
+  "name": "Nguyễn Thiều",
   "callName": "Thiều",
   "gender": "male",
   "parentId": "p43",
@@ -413,6 +415,7 @@
  },
  {
   "id": "p45",
+  "name": "Nguyễn Bạt",
   "callName": "Bạt",
   "gender": "male",
   "parentId": "p44",
@@ -4370,6 +4373,7 @@
  },
  {
   "id": "p354",
+  "name": "Nguyễn Pháp",
   "callName": "Pháp",
   "gender": "male",
   "parentId": "p44",
@@ -4761,6 +4765,7 @@
  },
  {
   "id": "p395",
+  "name": "Nguyễn Đề",
   "callName": "Đề",
   "gender": "male",
   "parentId": "p44",
@@ -5178,6 +5183,7 @@
  },
  {
   "id": "p435",
+  "name": "Nguyễn Thị Thục",
   "callName": "Thục",
   "gender": "female",
   "parentId": "p44",
@@ -5194,13 +5200,14 @@
  },
  {
   "id": "p437",
+  "name": "Nguyễn Diện",
   "callName": "Diện",
   "gender": "male",
   "parentId": "p43",
   "chart": "chi-truong",
   "spouses": [
    {
-    "name": "Ngân"
+    "name": "Phan Thị Ngân"
    }
   ],
   "source": "so-do"
@@ -5509,6 +5516,7 @@
  },
  {
   "id": "p469",
+  "name": "Nguyễn Nghĩa",
   "callName": "Nghĩa",
   "gender": "male",
   "parentId": "p437",
@@ -5586,6 +5594,7 @@
  },
  {
   "id": "p477",
+  "name": "Nguyễn Lý",
   "callName": "Lý",
   "gender": "male",
   "parentId": "p1",
@@ -5599,6 +5608,7 @@
  },
  {
   "id": "p478",
+  "name": "Nguyễn Tân",
   "callName": "Tân",
   "gender": "male",
   "parentId": "p1",
@@ -5612,27 +5622,33 @@
  },
  {
   "id": "p479",
+  "name": "Nguyễn Xuyên",
   "callName": "Xuyên",
   "gender": "male",
   "parentId": "p478",
   "chart": "chi-truong",
   "spouses": [
    {
-    "name": "Lục"
+    "name": "Trần Thị Lục"
    }
   ],
   "source": "so-do"
  },
  {
   "id": "p480",
+  "name": "Nguyễn Trác",
   "callName": "Trác",
   "gender": "male",
   "parentId": "p479",
   "chart": "chi-truong",
-  "source": "so-do"
+  "source": "so-do",
+  "notes": [
+   "Theo sơ đồ ở nhà thờ: không có con."
+  ]
  },
  {
   "id": "p481",
+  "name": "Nguyễn Thường",
   "callName": "Thường",
   "gender": "male",
   "parentId": "p479",
@@ -5649,6 +5665,7 @@
  },
  {
   "id": "p482",
+  "name": "Nguyễn Nghiêm",
   "callName": "Nghiêm",
   "gender": "male",
   "parentId": "p481",
@@ -5662,19 +5679,21 @@
  },
  {
   "id": "p483",
+  "name": "Nguyễn Cung",
   "callName": "Cung",
   "gender": "male",
   "parentId": "p481",
   "chart": "chi-truong",
   "spouses": [
    {
-    "name": "Khuê"
+    "name": "Nguyễn Thị Khuê"
    }
   ],
   "source": "so-do"
  },
  {
   "id": "p484",
+  "name": "Nguyễn Bích",
   "callName": "Bích",
   "gender": "male",
   "parentId": "p481",
@@ -5688,6 +5707,7 @@
  },
  {
   "id": "p485",
+  "name": "Nguyễn Thị Khiêm",
   "callName": "Khiêm",
   "gender": "female",
   "parentId": "p481",
@@ -5696,6 +5716,7 @@
  },
  {
   "id": "p486",
+  "name": "Nguyễn Thị Thuận",
   "callName": "Thuận",
   "gender": "female",
   "parentId": "p481",
@@ -5704,6 +5725,7 @@
  },
  {
   "id": "p487",
+  "name": "Nguyễn Thị Đỏ",
   "callName": "Đỏ",
   "gender": "female",
   "parentId": "p481",
@@ -5721,6 +5743,7 @@
  },
  {
   "id": "p489",
+  "name": "Nguyễn Thị Hiền",
   "callName": "Hiền",
   "gender": "female",
   "parentId": "p479",
@@ -5729,6 +5752,7 @@
  },
  {
   "id": "p490",
+  "name": "Nguyễn Châu",
   "callName": "Châu",
   "gender": "male",
   "parentId": "p478",
@@ -5745,6 +5769,7 @@
  },
  {
   "id": "p491",
+  "name": "Nguyễn Côn",
   "callName": "Côn",
   "gender": "male",
   "parentId": "p478",
@@ -5783,6 +5808,7 @@
  },
  {
   "id": "p495",
+  "name": "Nguyễn Thị Thanh",
   "callName": "Thanh",
   "gender": "female",
   "parentId": "p478",
@@ -5791,6 +5817,7 @@
  },
  {
   "id": "p496",
+  "name": "Nguyễn Thị Nhàn",
   "callName": "Nhàn",
   "gender": "female",
   "parentId": "p478",
@@ -5799,6 +5826,7 @@
  },
  {
   "id": "p497",
+  "name": "Nguyễn Tài",
   "callName": "Tài",
   "gender": "male",
   "parentId": "p1",
@@ -5808,6 +5836,7 @@
  },
  {
   "id": "p498",
+  "name": "Nguyễn Quang",
   "callName": "Quang",
   "gender": "male",
   "parentId": "p1",
@@ -5817,6 +5846,7 @@
  },
  {
   "id": "p499",
+  "name": "Nguyễn Diệm",
   "callName": "Diệm",
   "gender": "male",
   "parentId": "p1",
@@ -5847,6 +5877,7 @@
  },
  {
   "id": "p501",
+  "name": "Nguyễn Bảo",
   "callName": "Bảo",
   "gender": "male",
   "parentId": "p500",
@@ -5868,6 +5899,7 @@
  },
  {
   "id": "p503",
+  "name": "Nguyễn Tình",
   "callName": "Tình",
   "gender": "male",
   "parentId": "p501",
@@ -5876,6 +5908,7 @@
  },
  {
   "id": "p504",
+  "name": "Nguyễn Thị Ba",
   "callName": "Ba",
   "gender": "female",
   "parentId": "p501",
@@ -5884,6 +5917,7 @@
  },
  {
   "id": "p505",
+  "name": "Nguyễn Đán",
   "callName": "Đán",
   "gender": "male",
   "parentId": "p500",
@@ -5893,6 +5927,7 @@
  },
  {
   "id": "p506",
+  "name": "Nguyễn Vạn",
   "callName": "Vạn",
   "gender": "male",
   "parentId": "p500",

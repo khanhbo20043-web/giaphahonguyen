@@ -60,7 +60,7 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
   }, [nodes]);
 
   const foldedDefault = useCallback(
-    () => new Set(nodes.filter((n) => n.gen >= collapseFrom && children.has(n.id)).map((n) => n.id)),
+    () => new Set(nodes.filter((n) => n.depth >= collapseFrom && children.has(n.id)).map((n) => n.id)),
     [nodes, children, collapseFrom],
   );
 
@@ -290,13 +290,15 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
               setView({ kind: "root" });
             }}
           >
-            Thu gọn đến đời {collapseFrom}
+            Thu gọn đến đời {(nodes.find((n) => n.chart === chart && !n.parentId)?.gen ?? 1) + collapseFrom - 1}
           </button>
         </div>
       </div>
 
-      {/* Điện thoại: ghi chú nằm trên khung cây để không đè lên các ô */}
-      <GenderLegend showRing={false} className={styles.legendMobile} />
+      {/* Ghi chú nằm trên khung cây để không đè lên các ô */}
+      <GenderLegend showRing={false} className={styles.legendBar}>
+        <span className={styles.legendHint}>Kéo để di chuyển · Cuộn hoặc véo để phóng to</span>
+      </GenderLegend>
 
       {/* Khung cây */}
       <div
@@ -346,11 +348,6 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
             ariaLabel="Bản đồ thu nhỏ của phả đồ"
           />
           <GenAxis rows={layout.nodes.filter((n): n is GenRowNode => n.type === "genRow")} />
-          <Panel position="top-center" className={styles.legend}>
-            <GenderLegend showRing={false}>
-              <span className={styles.legendHint}>Kéo để di chuyển · Cuộn hoặc véo để phóng to</span>
-            </GenderLegend>
-          </Panel>
           {selected && (
             <Panel position="top-right" className={styles.detailPanel}>
               <DetailPanel

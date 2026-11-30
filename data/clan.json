@@ -7,8 +7,8 @@
   },
   "branchLabel": "Phái 2, Chi 1",
   "charts": {
-    "chi-truong": { "label": "Chi trưởng, từ cụ Hướng (Viện)", "rootNote": "tính từ cụ Hướng" },
-    "cac-doi-tren": { "label": "Các đời trên, từ cụ Khiếu", "rootNote": "tính từ cụ Khiếu" }
+    "chi-truong": { "label": "Chi trưởng, từ cụ Hướng (Viện)", "rootNote": "cụ Hướng (Viện) là đời thứ 10", "firstGeneration": 10 },
+    "cac-doi-tren": { "label": "Các đời trên, từ cụ Khiếu", "rootNote": "cụ Khiếu là đời thứ 6", "firstGeneration": 6 }
   },
   "intro": [
     "Người xưa dạy rằng con người có tổ có tông, như cây có cội, như sông có nguồn. Gia phả là sợi chỉ nối các đời với nhau, để con cháu dù ở phương nào cũng biết mình từ đâu mà ra và nhớ về quê hương Khánh Thành, Yên Thành, Nghệ An.",
