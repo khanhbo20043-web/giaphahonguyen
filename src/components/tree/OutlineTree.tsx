@@ -13,6 +13,8 @@ interface Props {
   chart: ChartId;
   onChartChange: (c: ChartId) => void;
   /** Thu gọn sẵn các nhánh từ đời này trở xuống */
+  /** Người đứng đầu chi trưởng: đường dòng dõi tới người này được mở sẵn */
+  mainRootId: string;
   collapseFrom: number;
   /** Người cần mở sẵn và làm nổi (từ ?focus=) */
   initialFocus?: string;
@@ -20,7 +22,7 @@ interface Props {
 }
 
 /** Phả đồ dạng cây danh sách thụt lề: mỗi dòng một người, kèm vợ/chồng và số hậu duệ. */
-export function OutlineTree({ nodes, charts, chart, onChartChange, collapseFrom, initialFocus, onHorizontal }: Props) {
+export function OutlineTree({ nodes, charts, chart, onChartChange, mainRootId, collapseFrom, initialFocus, onHorizontal }: Props) {
   const byId = useMemo(() => new Map(nodes.map((n) => [n.id, n])), [nodes]);
   const children = useMemo(() => {
     const map = new Map<string, TreeNode[]>();
@@ -34,8 +36,21 @@ export function OutlineTree({ nodes, charts, chart, onChartChange, collapseFrom,
   }, [nodes]);
 
   const foldedDefault = useCallback(
-    () => new Set(nodes.filter((n) => n.depth >= collapseFrom && children.has(n.id)).map((n) => n.id)),
-    [nodes, children, collapseFrom],
+    () => {
+      // Mở sẵn đường dòng dõi từ cụ đứng đầu xuống người đứng đầu chi trưởng; nhánh phụ ở các đời trên thu gọn,
+      // trong chi trưởng thì thu gọn từ bậc `collapseFrom` trở xuống.
+      const main = byId.get(mainRootId);
+      const onPath = new Set<string>();
+      for (let cur = main; cur; cur = cur.parentId ? byId.get(cur.parentId) : undefined) onPath.add(cur.id);
+      const mainGen = main?.gen ?? 1;
+      return new Set(
+        nodes
+          .filter((n) => children.has(n.id) && !onPath.has(n.id))
+          .filter((n) => n.chart !== main?.chart || n.gen - mainGen + 1 >= collapseFrom)
+          .map((n) => n.id),
+      );
+    },
+    [nodes, children, collapseFrom, byId, mainRootId],
   );
 
   const [collapsed, setCollapsed] = useState<Set<string>>(foldedDefault);
@@ -44,7 +59,7 @@ export function OutlineTree({ nodes, charts, chart, onChartChange, collapseFrom,
   const [hitIndex, setHitIndex] = useState(0);
   const [current, setCurrent] = useState<string | null>(null);
 
-  const root = useMemo(() => nodes.find((n) => n.chart === chart && (!n.parentId || byId.get(n.parentId)?.chart !== chart)), [nodes, chart]);
+  const root = useMemo(() => nodes.find((n) => !n.parentId), [nodes, chart]);
 
   const ancestorsOf = useCallback(
     (id: string) => {

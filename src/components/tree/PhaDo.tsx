@@ -9,11 +9,13 @@ import styles from "./outline.module.css";
 interface Props {
   nodes: TreeNode[];
   charts: { id: ChartId; label: string }[];
+  /** Người đứng đầu chi trưởng (cụ Hướng): đường dòng dõi tới người này được mở sẵn */
+  mainRootId: string;
   collapseFrom: number;
 }
 
 /** Trang phả đồ: mặc định dạng cây danh sách, có thể chuyển sang sơ đồ ngang. */
-export function PhaDo({ nodes, charts, collapseFrom }: Props) {
+export function PhaDo({ nodes, charts, mainRootId, collapseFrom }: Props) {
   const [mode, setMode] = useState<"list" | "chart">("list");
   const [chart, setChart] = useState<ChartId>(charts[0].id);
   const [focus, setFocus] = useState<string | undefined>();
@@ -45,7 +47,7 @@ export function PhaDo({ nodes, charts, collapseFrom }: Props) {
             ← Xem dạng cây danh sách
           </button>
         </div>
-        <FamilyTree nodes={nodes} charts={charts} collapseFrom={collapseFrom} />
+        <FamilyTree nodes={nodes} charts={charts} mainRootId={mainRootId} collapseFrom={collapseFrom} />
       </div>
     );
   }
@@ -56,6 +58,7 @@ export function PhaDo({ nodes, charts, collapseFrom }: Props) {
       charts={charts}
       chart={chart}
       onChartChange={setChart}
+      mainRootId={mainRootId}
       collapseFrom={collapseFrom}
       initialFocus={focus}
       onHorizontal={() => switchTo("chart")}

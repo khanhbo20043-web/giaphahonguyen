@@ -30,6 +30,8 @@ interface Props {
   nodes: TreeNode[];
   charts: { id: ChartId; label: string }[];
   /** Thu gọn sẵn các nhánh từ đời này trở xuống */
+  /** Người đứng đầu chi trưởng: đường dòng dõi tới người này được mở sẵn */
+  mainRootId: string;
   collapseFrom: number;
 }
 
@@ -41,7 +43,7 @@ type ViewRequest = { kind: "root" } | { kind: "node"; id: string };
 const prefersReducedMotion = () =>
   typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function Tree({ nodes, charts, collapseFrom }: Props) {
+function Tree({ nodes, charts, mainRootId, collapseFrom }: Props) {
   const router = useRouter();
   const flow = useReactFlow<FlowNode>();
   const wrapRef = useRef<HTMLDivElement>(null);
@@ -60,8 +62,21 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
   }, [nodes]);
 
   const foldedDefault = useCallback(
-    () => new Set(nodes.filter((n) => n.depth >= collapseFrom && children.has(n.id)).map((n) => n.id)),
-    [nodes, children, collapseFrom],
+    () => {
+      // Mở sẵn đường dòng dõi từ cụ đứng đầu xuống người đứng đầu chi trưởng; nhánh phụ ở các đời trên thu gọn,
+      // trong chi trưởng thì thu gọn từ bậc `collapseFrom` trở xuống.
+      const main = byId.get(mainRootId);
+      const onPath = new Set<string>();
+      for (let cur = main; cur; cur = cur.parentId ? byId.get(cur.parentId) : undefined) onPath.add(cur.id);
+      const mainGen = main?.gen ?? 1;
+      return new Set(
+        nodes
+          .filter((n) => children.has(n.id) && !onPath.has(n.id))
+          .filter((n) => n.chart !== main?.chart || n.gen - mainGen + 1 >= collapseFrom)
+          .map((n) => n.id),
+      );
+    },
+    [nodes, children, collapseFrom, byId, mainRootId],
   );
 
   /* ---------- Trạng thái ---------- */
@@ -74,7 +89,7 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
   const [ready, setReady] = useState(false);
   const [fullscreen, setFullscreen] = useState(false);
 
-  const root = useMemo(() => nodes.find((n) => n.chart === chart && (!n.parentId || byId.get(n.parentId)?.chart !== chart)), [nodes, chart]);
+  const root = useMemo(() => nodes.find((n) => !n.parentId), [nodes, chart]);
 
   const ancestorsOf = useCallback(
     (id: string) => {
@@ -190,22 +205,24 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
     <div className={styles.shell}>
       {/* Thanh công cụ */}
       <div className={styles.toolbar}>
-        <div className="segmented" role="group" aria-label="Chọn sơ đồ">
-          {charts.map((c) => (
-            <button
-              key={c.id}
-              type="button"
-              aria-pressed={chart === c.id}
-              onClick={() => {
-                setChart(c.id);
-                setFocus(null);
-                setView({ kind: "root" });
-              }}
-            >
-              {c.label}
-            </button>
-          ))}
-        </div>
+        {charts.length > 1 && (
+          <div className="segmented" role="group" aria-label="Chọn sơ đồ">
+            {charts.map((c) => (
+              <button
+                key={c.id}
+                type="button"
+                aria-pressed={chart === c.id}
+                onClick={() => {
+                  setChart(c.id);
+                  setFocus(null);
+                  setView({ kind: "root" });
+                }}
+              >
+                {c.label}
+              </button>
+            ))}
+          </div>
+        )}
 
         <div className={styles.search}>
           <div className="field">
@@ -290,7 +307,7 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
               setView({ kind: "root" });
             }}
           >
-            Thu gọn đến đời {(root?.gen ?? 1) + collapseFrom - 1}
+            Thu gọn đến đời {(byId.get(mainRootId)?.gen ?? 1) + collapseFrom - 1}
           </button>
         </div>
       </div>
