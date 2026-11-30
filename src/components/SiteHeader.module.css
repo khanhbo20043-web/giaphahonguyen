@@ -91,6 +91,86 @@
   color: var(--gold-300);
 }
 
+/* ---------- Menu con "Thư viện" ---------- */
+.group {
+  position: relative;
+}
+.groupBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 var(--s3);
+  border: 0;
+  background: transparent;
+  color: rgb(244 233 214 / 0.82);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color var(--ease);
+}
+.groupBtn:hover,
+.group[data-open] .groupBtn {
+  color: #fff;
+}
+.group[data-active] .groupBtn {
+  color: var(--gold-300);
+}
+.chevron {
+  transition: transform var(--ease);
+}
+.group[data-open] .chevron {
+  transform: rotate(180deg);
+}
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 41;
+  display: none;
+  min-width: 240px;
+  padding: var(--s2) 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--gold-500);
+  border-radius: 0 0 var(--r) var(--r);
+  box-shadow: 0 14px 32px -12px rgb(30 8 8 / 0.45);
+}
+/* Máy tính: rê chuột vào là mở; mọi máy: bấm là mở/đóng */
+@media (hover: hover) and (min-width: 961px) {
+  .group:hover .submenu {
+    display: block;
+  }
+  .group:hover .chevron {
+    transform: rotate(180deg);
+  }
+}
+.group[data-open] .submenu {
+  display: block;
+}
+.nav .submenu a {
+  display: flex;
+  min-height: 46px;
+  padding: 0 var(--s4);
+  color: var(--ink);
+  letter-spacing: 0.06em;
+}
+.nav .submenu a::after {
+  display: none;
+}
+.nav .submenu a:hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.nav .submenu a[aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
 .tools {
   display: flex;
   align-items: center;
@@ -147,6 +227,43 @@
     right: auto;
     width: 32px;
     bottom: 10px;
+  }
+  /* Điện thoại: menu con luôn hiện, thụt vào dưới chữ "Thư viện" */
+  .groupBtn,
+  .group[data-active] .groupBtn,
+  .groupBtn:hover {
+    width: 100%;
+    min-height: 56px;
+    padding: 0 var(--s2);
+    font-size: 15px;
+    color: var(--gold-300);
+    cursor: default;
+    border-bottom: 1px solid rgb(244 233 214 / 0.1);
+  }
+  .chevron {
+    display: none;
+  }
+  .submenu,
+  .group[data-open] .submenu {
+    position: static;
+    display: block;
+    min-width: 0;
+    padding: 0 0 0 var(--s4);
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+  }
+  .nav .submenu a {
+    min-height: 52px;
+    padding: 0 var(--s2);
+    color: rgb(244 233 214 / 0.82);
+  }
+  .nav .submenu a:hover {
+    color: #fff;
+    background: transparent;
+  }
+  .nav .submenu a[aria-current="page"] {
+    color: var(--gold-300);
   }
 }
 @media (max-width: 420px) {

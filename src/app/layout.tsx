@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { Be_Vietnam_Pro, Merriweather } from "next/font/google";
 import { Emblem } from "@/components/Emblem";
 import { SiteHeader } from "@/components/SiteHeader";
+import { LIBRARY_LINKS } from "@/lib/nav";
 import { TodayLine } from "@/components/TopBar";
 import { clan } from "@/lib/genealogy";
 import { themeScript } from "@/lib/theme";
@@ -79,6 +80,16 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 <li>
                   <Link href="/ngay-gio">Ngày giỗ trong năm</Link>
                 </li>
+              </ul>
+            </nav>
+            <nav className="footer-col" aria-labelledby="ft-thu-vien">
+              <h2 id="ft-thu-vien">Thư viện</h2>
+              <ul>
+                {LIBRARY_LINKS.map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.href}>{l.label}</Link>
+                  </li>
+                ))}
               </ul>
             </nav>
             <nav className="footer-col" aria-labelledby="ft-dong-gop">

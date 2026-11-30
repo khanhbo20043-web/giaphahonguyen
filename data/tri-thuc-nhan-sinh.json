@@ -1,0 +1,4 @@
+{
+  "_ghiChu": "Bài viết mục Tri thức nhân sinh. Mỗi bài là một khối { \"id\": \"ten-bai-khong-dau\", \"title\": \"Tên bài\", \"date\": \"dd/mm/yyyy\", \"author\": \"Người viết\", \"summary\": \"Tóm tắt (không bắt buộc)\", \"paragraphs\": [\"Đoạn 1\", \"Đoạn 2\"] }. Bài mới đặt lên đầu danh sách, nhớ dấu phẩy giữa các bài.",
+  "posts": []
+}
