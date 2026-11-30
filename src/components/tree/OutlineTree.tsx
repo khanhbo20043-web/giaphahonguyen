@@ -4,6 +4,7 @@ import Link from "next/link";
 import { memo, useCallback, useEffect, useMemo, useState } from "react";
 import { normalize } from "@/lib/text";
 import type { ChartId, TreeNode } from "@/lib/types";
+import { GenderFigure, GenderLegend, MarriageRing } from "@/components/GenderFigure";
 import styles from "./outline.module.css";
 
 interface Props {
@@ -17,9 +18,6 @@ interface Props {
   initialFocus?: string;
   onHorizontal: () => void;
 }
-
-const Male = () => <span className={styles.sym} aria-hidden="true">♂</span>;
-const Female = () => <span className={styles.sym} aria-hidden="true">♀</span>;
 
 /** Phả đồ dạng cây danh sách thụt lề: mỗi dòng một người, kèm vợ/chồng và số hậu duệ. */
 export function OutlineTree({ nodes, charts, chart, onChartChange, collapseFrom, initialFocus, onHorizontal }: Props) {
@@ -187,6 +185,8 @@ export function OutlineTree({ nodes, charts, chart, onChartChange, collapseFrom,
         </div>
       </div>
 
+      <GenderLegend className={styles.legend} />
+
       <div className={styles.scroller}>
         {root ? (
           <ul className={styles.tree} aria-label="Phả đồ dạng danh sách">
@@ -243,15 +243,15 @@ const Branch = memo(function Branch({ node, childrenOf, collapsed, hits, current
           data-hit={hits.has(node.id) || undefined}
           data-current={current === node.id || undefined}
         >
-          {node.female ? <Female /> : <Male />}
+          <GenderFigure female={node.female} />
           <span className={styles.name}>{node.label}</span>
           {node.years && <span className={styles.years}>{node.years}</span>}
         </Link>
 
         {node.spouses.map((s, i) => (
           <span key={i} className={styles.card} data-spouse data-female={!node.female || undefined}>
-            <span className={styles.ring} aria-hidden="true">⚭</span>
-            {node.female ? <Male /> : <Female />}
+            <MarriageRing />
+            <GenderFigure female={!node.female} />
             <span className={styles.name}>{s.name}</span>
             {s.years && <span className={styles.years}>{s.years}</span>}
           </span>

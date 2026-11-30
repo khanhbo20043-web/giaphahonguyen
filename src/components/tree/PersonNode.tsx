@@ -2,6 +2,7 @@
 
 import { Handle, Position, type NodeProps } from "@xyflow/react";
 import { memo } from "react";
+import { GenderFigure } from "@/components/GenderFigure";
 import type { GenRowNode, PersonFlowNode } from "./layout";
 import styles from "./tree.module.css";
 
@@ -21,6 +22,7 @@ function PersonNodeView({ data }: NodeProps<PersonFlowNode>) {
   return (
     <div className={cls} aria-label={`${p.label}, đời ${p.gen}${p.sub ? `, ${p.sub}` : ""}`}>
       <Handle type="target" position={Position.Top} className={styles.handle} isConnectable={false} />
+      <GenderFigure female={p.female} size={28} className={styles.badge} />
       <b className={styles.name}>{p.label}</b>
       {p.spouseLine && <span className={styles.meta}>{p.spouseLine}</span>}
       {p.sub && <span className={styles.meta}>{p.sub}</span>}

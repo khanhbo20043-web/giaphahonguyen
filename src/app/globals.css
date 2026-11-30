@@ -30,6 +30,9 @@
   --gold: light-dark(#b8922a, #d9b955);
   --gold-soft: light-dark(#f6ecd0, #3a2e17);
   --female: light-dark(#b07a1a, #d9a94d);
+  /* Màu giới tính trên phả đồ: nam xanh, nữ đỏ mận */
+  --g-male: light-dark(#4a6382, #8fb0d1);
+  --g-female: light-dark(#7b1020, #ec8b86);
 
   --r-sm: 4px;
   --r: 8px;

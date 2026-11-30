@@ -1,0 +1,31 @@
+.figure {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--g-male);
+  background: color-mix(in srgb, var(--g-male) 15%, var(--surface));
+}
+.figure[data-female] {
+  color: var(--g-female);
+  background: color-mix(in srgb, var(--g-female) 15%, var(--surface));
+}
+.ring {
+  font-size: 18px;
+  line-height: 1;
+  color: var(--gold);
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s2) var(--s5);
+  font-size: 15px;
+  color: var(--ink-2);
+}
+.legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}

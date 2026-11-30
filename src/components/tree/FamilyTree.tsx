@@ -23,6 +23,7 @@ import { DetailPanel } from "./DetailPanel";
 import { GenAxis } from "./GenAxis";
 import { layoutTree, NODE_H, type FlowNode, type GenRowNode } from "./layout";
 import { GenRow, PersonNode } from "./PersonNode";
+import { GenderLegend } from "@/components/GenderFigure";
 import styles from "./tree.module.css";
 
 interface Props {
@@ -338,13 +339,9 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
           />
           <GenAxis rows={layout.nodes.filter((n): n is GenRowNode => n.type === "genRow")} />
           <Panel position="top-center" className={styles.legend}>
-            <span>
-              <i className={styles.dotMale} /> Nam
-            </span>
-            <span>
-              <i className={styles.dotFemale} /> Nữ
-            </span>
-            <span className={styles.legendHint}>Kéo để di chuyển · Cuộn hoặc véo để phóng to</span>
+            <GenderLegend showRing={false}>
+              <span className={styles.legendHint}>Kéo để di chuyển · Cuộn hoặc véo để phóng to</span>
+            </GenderLegend>
           </Panel>
           {selected && (
             <Panel position="top-right" className={styles.detailPanel}>

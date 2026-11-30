@@ -1,7 +1,7 @@
 /* Phả đồ dạng cây danh sách thụt lề */
 .wrap {
-  --o-male: light-dark(#4a6382, #8fb0d1);
-  --o-female: light-dark(#7b1020, #ec8b86);
+  --o-male: var(--g-male);
+  --o-female: var(--g-female);
   --o-line: light-dark(#cdbb98, #5a4636);
   --o-btn: light-dark(#9a7520, #d9b955);
   display: flex;
@@ -181,16 +181,11 @@ a.card:not([data-female]):hover {
   outline: 2px solid var(--o-btn);
   outline-offset: 2px;
 }
-.sym {
-  font-size: 15px;
-  color: var(--ink-2);
-}
-.ring {
-  font-size: 13px;
-  color: var(--o-female);
-}
-.card[data-spouse] .ring {
-  color: var(--o-btn);
+.legend {
+  padding: var(--s3) var(--s4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 2px;
 }
 .name {
   font-family: var(--font-display), serif;
