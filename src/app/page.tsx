@@ -70,7 +70,7 @@ export default function HomePage() {
   return (
     <>
       {/* 1. Hero */}
-      <section className={styles.hero}>
+      <section className={styles.hero} data-photo={clan.heroImage ? true : undefined}>
         {clan.heroImage ? (
           <img className={styles.heroMedia} src={clan.heroImage} alt="" />
         ) : (
