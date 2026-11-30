@@ -1,20 +1,72 @@
 .form {
   display: flex;
   flex-direction: column;
-  gap: var(--s3);
+  gap: var(--s5);
+  margin-top: var(--s4);
 }
-.form label {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  font-weight: 500;
-}
-.form textarea {
-  min-height: 140px;
-  padding-block: var(--s2);
-  resize: vertical;
+.field {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 18px;
   font: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  transition: border-color var(--ease), box-shadow var(--ease);
 }
-.form button {
-  align-self: flex-start;
+.field::placeholder {
+  color: var(--ink-2);
+  opacity: 0.75;
+}
+.field:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px var(--gold-soft);
+}
+textarea.field {
+  min-height: 170px;
+  resize: vertical;
+}
+.submit {
+  width: 100%;
+  min-height: 52px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: 700 14px/1 var(--font-sans);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background var(--ease);
+}
+.submit:hover {
+  background: var(--accent-hover);
+}
+.submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+.status {
+  margin: calc(-1 * var(--s3)) 0 0;
+  font-size: 15px;
+}
+.status:empty {
+  display: none;
+}
+.status[data-state="sent"] {
+  color: light-dark(#2f6b3a, #8fd19e);
+}
+.status[data-state="error"] {
+  color: var(--accent);
+}
+/* Ô bẫy chống tin rác */
+.honey {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
 }

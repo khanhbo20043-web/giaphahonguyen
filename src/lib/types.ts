@@ -62,7 +62,13 @@ export interface ClanInfo {
   intro: string[];
   motto: string;
   /** Thông tin trang Liên hệ; để trống thì trang ghi "Đang cập nhật" */
-  contact?: { email?: string; phone?: string; address?: string };
+  contact?: {
+    /** Email nhận tin nhắn từ ô "Gửi lời nhắn" (không hiện ra trên trang) */
+    formEmail?: string;
+    email?: string;
+    phone?: string;
+    address?: string;
+  };
   /** Ảnh lớn ở trang chủ (tùy chọn), ví dụ "/anh/nha-tho-ho.jpg" trong thư mục public/ */
   heroImage?: string;
   /** Chỗ đặt ảnh trong khung trên máy tính (ảnh luôn hiện trọn): "ngang dọc", mặc định "50% 50%" là chính giữa */

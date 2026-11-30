@@ -3,46 +3,68 @@
 import { useState } from "react";
 import styles from "./ContactForm.module.css";
 
+type Status = "idle" | "sending" | "sent" | "error";
+
 /**
- * Ô gửi lời nhắn. Trang web không có máy chủ gửi thư, nên bấm "Gửi" sẽ mở ứng dụng email
- * của người xem với sẵn nội dung đã điền, gửi tới địa chỉ của ban liên lạc.
+ * Ô gửi lời nhắn. Trang web không có máy chủ gửi thư, nên nội dung được chuyển qua dịch vụ
+ * FormSubmit (formsubmit.co) tới email của ban liên lạc. Lần gửi đầu tiên FormSubmit sẽ gửi
+ * một thư "Activate Form" tới email đó: bấm xác nhận một lần là từ đó thư về thẳng hộp thư.
  */
 export function ContactForm({ email }: { email: string }) {
-  const [name, setName] = useState("");
-  const [from, setFrom] = useState("");
-  const [phone, setPhone] = useState("");
-  const [message, setMessage] = useState("");
+  const [status, setStatus] = useState<Status>("idle");
 
   return (
     <form
       className={styles.form}
-      onSubmit={(e) => {
+      onSubmit={async (e) => {
         e.preventDefault();
-        const subject = `Liên hệ gia phả — ${name}`;
-        const body = `Họ tên: ${name}\nEmail: ${from}\nSố điện thoại: ${phone}\n\n${message}`;
-        window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        const form = e.currentTarget;
+        const data = Object.fromEntries(new FormData(form).entries());
+        setStatus("sending");
+        try {
+          const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(email)}`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify({
+              ...data,
+              _subject: `Gia phả họ Nguyễn — lời nhắn từ ${data["Họ tên"]}`,
+              _replyto: data["Email"],
+              _template: "table",
+              _captcha: "false",
+            }),
+          });
+          const json = (await res.json().catch(() => ({}))) as { success?: string | boolean };
+          if (res.ok && String(json.success) === "true") {
+            setStatus("sent");
+            form.reset();
+          } else {
+            setStatus("error");
+          }
+        } catch {
+          setStatus("error");
+        }
       }}
     >
-      <label>
-        Họ tên người liên hệ *
-        <input className="input" required value={name} onChange={(e) => setName(e.target.value)} autoComplete="name" />
-      </label>
-      <label>
-        Email *
-        <input className="input" type="email" required value={from} onChange={(e) => setFrom(e.target.value)} autoComplete="email" />
-      </label>
-      <label>
-        Số điện thoại *
-        <input className="input" type="tel" required value={phone} onChange={(e) => setPhone(e.target.value)} autoComplete="tel" />
-      </label>
-      <label>
-        Nội dung liên hệ *
-        <textarea className="input" required rows={6} value={message} onChange={(e) => setMessage(e.target.value)} />
-      </label>
-      <button type="submit" className="btn btn-primary">
-        Gửi
+      {/* Ô bẫy chống tin rác: người thật không thấy ô này */}
+      <input type="text" name="_honey" className={styles.honey} tabIndex={-1} autoComplete="off" aria-hidden="true" />
+
+      <input className={styles.field} name="Họ tên" required placeholder="Họ tên người liên hệ *" aria-label="Họ tên người liên hệ" autoComplete="name" />
+      <input className={styles.field} name="Email" type="email" required placeholder="Địa chỉ E-mail *" aria-label="Địa chỉ E-mail" autoComplete="email" />
+      <input className={styles.field} name="Số điện thoại" type="tel" required placeholder="Số điện thoại *" aria-label="Số điện thoại" autoComplete="tel" />
+      <textarea className={styles.field} name="Nội dung" required rows={6} placeholder="Nội dung *" aria-label="Nội dung" />
+
+      <button type="submit" className={styles.submit} disabled={status === "sending"}>
+        {status === "sending" ? "Đang gửi…" : "Gửi"}
       </button>
-      <p className="muted small">Bấm Gửi sẽ mở ứng dụng email trên máy bạn với nội dung đã điền sẵn.</p>
+
+      <p className={styles.status} role="status" data-state={status}>
+        {status === "sent" && "Đã gửi lời nhắn. Cảm ơn bạn, ban liên lạc sẽ liên hệ lại sớm."}
+        {status === "error" && (
+          <>
+            Chưa gửi được, bạn thử lại sau ít phút hoặc gửi thư trực tiếp tới <a href={`mailto:${email}`}>{email}</a>.
+          </>
+        )}
+      </p>
     </form>
   );
 }

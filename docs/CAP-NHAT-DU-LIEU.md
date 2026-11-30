@@ -97,9 +97,12 @@ Mã mới nên bắt đầu từ `p1001`, `p1002`... để không trùng mã cũ
 - `heroImageBrightness`: độ sáng ảnh, `100` = giữ nguyên, `80` = tối hơn, `120` = sáng hơn.
 
 ### Thông tin trang Liên hệ (`data/clan.json`)
-Điền vào mục `contact`; ô nào để trống `""` thì trang ghi "Đang cập nhật". Có email thì trang Liên hệ tự hiện ô gửi lời nhắn.
+Điền vào mục `contact`; ô nào để trống `""` thì trang ghi "Đang cập nhật".
+- `formEmail`: email **nhận** tin nhắn từ ô "Gửi lời nhắn" (không hiện ra trên trang). Tin nhắn được chuyển qua dịch vụ miễn phí FormSubmit; lần đầu đổi email này, thư đầu tiên sẽ là thư "Activate Form" — mở thư và bấm nút xác nhận một lần.
+- `email`, `phone`, `address`: thông tin hiện ra trên trang Liên hệ.
 ```json
   "contact": {
+    "formEmail": "khanhbo2004@gmail.com",
     "email": "ten@gmail.com",
     "phone": "0912 345 678",
     "address": "Nhà thờ họ Nguyễn, xóm Mỹ Khánh"

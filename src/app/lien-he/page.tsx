@@ -14,6 +14,7 @@ export default function ContactPage() {
   const withBirth = people.filter((p) => p.birth?.solar).length;
   const named = s.total - s.withoutName;
   const email = clan.contact?.email?.trim();
+  const inbox = clan.contact?.formEmail?.trim() || email;
   const phone = clan.contact?.phone?.trim();
   const address = clan.contact?.address?.trim();
 
@@ -69,8 +70,8 @@ export default function ContactPage() {
           <h2 className="card-title" id="loi-nhan">
             Gửi lời nhắn
           </h2>
-          {email ? (
-            <ContactForm email={email} />
+          {inbox ? (
+            <ContactForm email={inbox} />
           ) : (
             <p className="muted">Ô gửi lời nhắn sẽ mở khi ban liên lạc cập nhật địa chỉ email.</p>
           )}
