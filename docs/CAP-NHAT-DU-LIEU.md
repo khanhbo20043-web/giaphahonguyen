@@ -34,7 +34,7 @@ Bạn **không cần cài gì**: sửa ngay trên GitHub bằng trình duyệt, 
   "residence": "TP Đồng Xoài, Bình Phước",
   "hometown": "Xóm Mỹ Khánh, Khánh Thành",
   "spouses": [
-    { "name": "Nguyễn Thị Thanh Vân", "birth": { "solar": "08/08/1979" }, "hometown": "Xóm Mỹ Khánh, Khánh Thành" }
+    { "name": "Nguyễn Thị Thanh Vân", "birth": { "solar": "08/12/1979" }, "hometown": "Xóm Mỹ Khánh, Khánh Thành" }
   ],
   "notes": ["Ghi chú, tiểu sử..."],
   "source": "so-do"
