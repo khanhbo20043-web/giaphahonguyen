@@ -79,12 +79,13 @@ if (Array.isArray(people)) {
       roots[p.chart]?.push(p.id);
       continue;
     }
+    // người đứng đầu sơ đồ có thể là con của một người ở sơ đồ khác (chi trưởng nối vào các đời trên)
+    if (byId.get(p.parentId) && byId.get(p.parentId).chart !== p.chart) roots[p.chart]?.push(p.id);
     const parent = byId.get(p.parentId);
     if (!parent) {
       errors.push(`${p.id} (${p.name ?? p.callName ?? ""}): parentId "${p.parentId}" không tồn tại`);
       continue;
     }
-    if (parent.chart !== p.chart) errors.push(`${p.id}: nằm ở sơ đồ khác với người cha/mẹ ${parent.id}`);
     // vòng lặp tổ tiên
     const seen = new Set([p.id]);
     let cur = parent;

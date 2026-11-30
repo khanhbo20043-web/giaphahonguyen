@@ -63,8 +63,6 @@ export interface ClanInfo {
     {
       label: string;
       rootNote: string;
-      /** Đời thứ mấy của cụ đứng đầu sơ đồ (phả hệ chỉ là phần cắt ra từ các đời của dòng họ) */
-      firstGeneration?: number;
     }
   >;
   intro: string[];

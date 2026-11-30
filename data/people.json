@@ -1,8 +1,17 @@
 [
  {
+  "id": "p522",
+  "callName": "Điệp",
+  "gender": "female",
+  "parentId": "p521",
+  "chart": "cac-doi-tren",
+  "source": "so-do"
+ },
+ {
   "id": "p1",
   "callName": "Hướng",
   "gender": "male",
+  "parentId": "p521",
   "chart": "chi-truong",
   "alias": "tên khác: Viện",
   "spouses": [
@@ -6097,30 +6106,6 @@
    {
     "name": "Lai"
    }
-  ],
-  "source": "so-do"
- },
- {
-  "id": "p522",
-  "callName": "Điệp",
-  "gender": "female",
-  "parentId": "p521",
-  "chart": "cac-doi-tren",
-  "source": "so-do"
- },
- {
-  "id": "p523",
-  "callName": "Kiên",
-  "gender": "male",
-  "parentId": "p521",
-  "chart": "cac-doi-tren",
-  "spouses": [
-   {
-    "name": "Hường"
-   }
-  ],
-  "notes": [
-   "Chi ông Tràng (theo sơ đồ)"
   ],
   "source": "so-do"
  },

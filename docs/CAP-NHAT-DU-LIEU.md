@@ -48,7 +48,7 @@ Bạn **không cần cài gì**: sửa ngay trên GitHub bằng trình duyệt, 
 | `callName` | | Tên gọi ghi trong sơ đồ (thường chỉ một chữ) |
 | `gender` | ✓ | `"male"` (nam) hoặc `"female"` (nữ) |
 | `parentId` | | Mã của cha (hoặc mẹ). Chỉ cụ tổ của mỗi sơ đồ là không có. |
-| `chart` | ✓ | `"chi-truong"` hoặc `"cac-doi-tren"`, phải giống cha/mẹ |
+| `chart` | ✓ | `"chi-truong"` hoặc `"cac-doi-tren"`, phải giống cha/mẹ (riêng cụ Hướng thuộc chi trưởng nhưng là con ông Phai ở các đời trên) |
 | `birth.solar` | | Ngày sinh dương lịch `"dd/mm/yyyy"`, hoặc chỉ năm `"yyyy"` |
 | `birth.lunar` | | Ngày sinh âm lịch `"dd/mm/yyyy"` |
 | `death.year` | | Năm mất |

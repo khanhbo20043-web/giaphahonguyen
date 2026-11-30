@@ -44,7 +44,7 @@ export function OutlineTree({ nodes, charts, chart, onChartChange, collapseFrom,
   const [hitIndex, setHitIndex] = useState(0);
   const [current, setCurrent] = useState<string | null>(null);
 
-  const root = useMemo(() => nodes.find((n) => n.chart === chart && !n.parentId), [nodes, chart]);
+  const root = useMemo(() => nodes.find((n) => n.chart === chart && (!n.parentId || byId.get(n.parentId)?.chart !== chart)), [nodes, chart]);
 
   const ancestorsOf = useCallback(
     (id: string) => {

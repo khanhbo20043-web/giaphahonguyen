@@ -74,7 +74,7 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
   const [ready, setReady] = useState(false);
   const [fullscreen, setFullscreen] = useState(false);
 
-  const root = useMemo(() => nodes.find((n) => n.chart === chart && !n.parentId), [nodes, chart]);
+  const root = useMemo(() => nodes.find((n) => n.chart === chart && (!n.parentId || byId.get(n.parentId)?.chart !== chart)), [nodes, chart]);
 
   const ancestorsOf = useCallback(
     (id: string) => {
@@ -290,7 +290,7 @@ function Tree({ nodes, charts, collapseFrom }: Props) {
               setView({ kind: "root" });
             }}
           >
-            Thu gọn đến đời {(nodes.find((n) => n.chart === chart && !n.parentId)?.gen ?? 1) + collapseFrom - 1}
+            Thu gọn đến đời {(root?.gen ?? 1) + collapseFrom - 1}
           </button>
         </div>
       </div>

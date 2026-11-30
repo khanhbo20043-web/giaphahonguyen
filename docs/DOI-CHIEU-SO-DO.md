@@ -47,3 +47,25 @@ Mới đọc chắc được **đời 10 đến đời 14**. Từ đời 15 tr�
 | 14 | Ông Tình (chưa có vợ) | Nguyễn Tình, vợ Phan Thị Phú (?) |
 
 Dấu (?) là chữ trên ảnh mờ, đọc chưa chắc.
+
+# Đối chiếu bản vẽ AutoCAD `SƠ ĐỒ GIA PHẢ.dxf` (bản cập nhật 30/11/2026)
+
+Đọc tự động 498 ô người và các đường nối trong bản vẽ, so với dữ liệu web.
+
+## Đã cập nhật theo bản vẽ
+
+- **Nối liền hai sơ đồ:** cụ Viện (Hướng), người đứng đầu chi trưởng, là con **ông Phai** (sơ đồ các đời trên).
+  Ô trước đây ghi "ông Kiên, vợ Hường" (con ông Phai) chính là cụ Hướng → đã gộp vào cụ Hướng.
+- **Số đời đếm từ cụ Khiếu (đời 1):** Khiếu → Vị → Kỳ → Cơ → Duệ → Tư → Thọ → Quỳnh → Phai → **cụ Hướng đời 10**.
+- Thứ tự con ông Phai theo bản vẽ: bà Điệp, cụ Hướng, ông Quyết, ông Xung.
+
+## Giữ nguyên (theo yêu cầu: tên họ giữ như trên web)
+
+- Vợ cụ Hướng: web ghi **Thường**, bản vẽ ghi **Hường**.
+- Các ô trên bản vẽ chỉ ghi "BÀ"/"Ô." chưa có tên: web đã có tên đầy đủ (từ danh sách bổ sung), giữ nguyên.
+
+## Bản vẽ còn hở đường nối (web đã nối đúng, không đổi)
+
+Các ô sau trên bản vẽ không có đường nối lên cha/mẹ: bà Hướng, bà Tám, bà Huế (con cụ Cơ); ông Cung, ông Bích, bà Khiêm,
+bà Thuận (con ông Thường); bà Nhàn; ông Luật; ông Lục – bà Sáu (nhóm con ông Lục còn vẽ trùng 2 lần); ông Tám – bà Thu;
+bà Giang; ông Đức; ông Tài. Ô của ông Nguyễn Luận dính với 2 khung trống.

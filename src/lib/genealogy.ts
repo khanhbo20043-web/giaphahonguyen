@@ -45,16 +45,24 @@ people.forEach((p) => computeDescendants(p.id));
 export const getPerson = (id: string) => byId.get(id);
 export const getChildren = (id: string) => childrenOf.get(id) ?? [];
 export const getParent = (p: Person) => (p.parentId ? byId.get(p.parentId) : undefined);
-/** Đời thứ mấy của cụ đứng đầu mỗi sơ đồ (cụ Hướng là đời 10). */
-export const firstGeneration = (chart: ChartId) => clan.charts[chart]?.firstGeneration ?? 1;
-/** Bậc trong sơ đồ: cụ đứng đầu = 1. */
-export const getDepth = (p: Person) => generation.get(p.id) ?? 1;
-/** Đời thứ mấy trong dòng họ. */
-export const getGeneration = (p: Person) => getDepth(p) + firstGeneration(p.chart) - 1;
+/**
+ * Đời thứ mấy trong dòng họ, đếm từ cụ Khiếu (đời 1). Hai sơ đồ nối liền nhau:
+ * cụ Hướng (Viện), người đứng đầu chi trưởng, là con ông Phai ở sơ đồ các đời trên, nên là đời 10.
+ */
+export const getGeneration = (p: Person) => generation.get(p.id) ?? 1;
+/** Người đứng đầu một sơ đồ: không có cha/mẹ, hoặc cha/mẹ thuộc sơ đồ khác. */
+export const isChartRoot = (p: Person) => {
+  const parent = p.parentId ? byId.get(p.parentId) : undefined;
+  return !parent || parent.chart !== p.chart;
+};
+/** Đời thứ mấy của người đứng đầu sơ đồ. */
+export const firstGeneration = (chart: ChartId) => getGeneration(chartRoot(chart));
+/** Bậc trong sơ đồ: người đứng đầu sơ đồ = 1. */
+export const getDepth = (p: Person) => getGeneration(p) - firstGeneration(p.chart) + 1;
 export const getDescendantCount = (id: string) => descendantCount.get(id) ?? 0;
 export const getSiblings = (p: Person) => (p.parentId ? getChildren(p.parentId) : [p]);
 export const peopleInChart = (chart: ChartId) => people.filter((p) => p.chart === chart);
-export const chartRoot = (chart: ChartId) => people.find((p) => p.chart === chart && !p.parentId)!;
+export const chartRoot = (chart: ChartId) => people.find((p) => p.chart === chart && isChartRoot(p))!;
 export const maxGeneration = (chart: ChartId) => Math.max(...peopleInChart(chart).map(getGeneration));
 /** Số đời được ghi trong một sơ đồ. */
 export const generationCount = (chart: ChartId) => Math.max(...peopleInChart(chart).map(getDepth));
