@@ -1,15 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ContactForm } from "@/components/ContactForm";
 import { PageHeader } from "@/components/PageHeader";
-import { people, stats } from "@/lib/genealogy";
-import styles from "./bo-sung.module.css";
+import { clan, people, stats } from "@/lib/genealogy";
+import styles from "./lien-he.module.css";
 
-export const metadata: Metadata = { title: "Bổ sung thông tin" };
+export const metadata: Metadata = { title: "Liên hệ" };
 
-export default function ContributePage() {
+const PENDING = <span className="na">Đang cập nhật</span>;
+
+export default function ContactPage() {
   const s = stats();
   const withBirth = people.filter((p) => p.birth?.solar).length;
   const named = s.total - s.withoutName;
+  const email = clan.contact?.email?.trim();
+  const phone = clan.contact?.phone?.trim();
+  const address = clan.contact?.address?.trim();
 
   /** [mục, đã có, tổng] */
   const progress: [string, number, number][] = [
@@ -23,16 +29,55 @@ export default function ContributePage() {
     "Ghi họ tên đầy đủ của người cần bổ sung, và là con của ai.",
     "Ghi ngày sinh, ngày mất và ngày giỗ (theo âm lịch), nơi an táng, nơi ở hiện nay — biết đến đâu ghi đến đó.",
     "Nếu có, chụp ảnh sổ sách, bài vị, bia mộ hoặc ảnh chân dung gửi kèm.",
-    "Gửi cho người quản lý trang; thông tin sẽ được đọc, kiểm tra và cập nhật lên web.",
+    "Gửi về ban liên lạc họ tộc; thông tin sẽ được đọc, kiểm tra và cập nhật lên web.",
   ];
 
   return (
     <div className="container page">
       <PageHeader
-        title="Bổ sung thông tin"
-        description="Gia phả còn nhiều chỗ trống. Con cháu biết thông tin nào xin gửi về người quản lý trang để cập nhật."
+        eyebrow="Liên hệ & đóng góp"
+        title="Cùng nhau gìn giữ cội nguồn"
+        description="Mỗi cái tên, mỗi tấm ảnh, mỗi câu chuyện bạn gửi về đều giúp gia phả thêm trọn vẹn cho con cháu mai sau."
       />
+
       <div className="grid-main">
+        <section className="card" aria-labelledby="ket-noi">
+          <h2 className="card-title" id="ket-noi">
+            Kết nối với ban liên lạc họ tộc
+          </h2>
+          <p>
+            Bạn có thêm tư liệu, ảnh tư liệu cũ, hay phát hiện một thành viên/nhánh còn thiếu trong gia phả? Hãy để lại lời nhắn
+            — chúng tôi sẽ liên hệ lại để cùng bổ sung.
+          </p>
+          <dl className={styles.contact}>
+            <dt>Email</dt>
+            <dd>{email ? <a href={`mailto:${email}`}>{email}</a> : PENDING}</dd>
+            {phone && (
+              <>
+                <dt>Điện thoại</dt>
+                <dd>
+                  <a href={`tel:${phone.replace(/\s/g, "")}`}>{phone}</a>
+                </dd>
+              </>
+            )}
+            <dt>Nhà thờ họ</dt>
+            <dd>{address || PENDING}</dd>
+          </dl>
+        </section>
+
+        <section className="card" aria-labelledby="loi-nhan">
+          <h2 className="card-title" id="loi-nhan">
+            Gửi lời nhắn
+          </h2>
+          {email ? (
+            <ContactForm email={email} />
+          ) : (
+            <p className="muted">Ô gửi lời nhắn sẽ mở khi ban liên lạc cập nhật địa chỉ email.</p>
+          )}
+        </section>
+      </div>
+
+      <div className={`grid-main ${styles.more}`}>
         <section className="card" aria-labelledby="dang-thieu">
           <h2 className="card-title" id="dang-thieu">
             Gia phả đã ghi được bao nhiêu

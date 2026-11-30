@@ -37,8 +37,8 @@ const PAGES: { title: string; href: string; text: string }[] = [
     text: "Những bài viết, lời hay ý đẹp và kinh nghiệm sống được con cháu sưu tầm, chia sẻ cho nhau.",
   },
   {
-    title: "Đóng góp tư liệu",
-    href: "/bo-sung",
+    title: "Liên hệ & đóng góp",
+    href: "/lien-he",
     text: "Nơi bạn gửi thêm tư liệu, ảnh cũ, hoặc báo một thành viên/nhánh còn thiếu — cùng nhau làm gia phả thêm trọn vẹn.",
   },
   {
@@ -101,7 +101,7 @@ export default function GuidePage() {
           <Link className="btn btn-primary" href="/pha-do">
             Xem phả đồ
           </Link>
-          <Link className="btn" href="/bo-sung">
+          <Link className="btn" href="/lien-he">
             Đóng góp tư liệu
           </Link>
         </div>

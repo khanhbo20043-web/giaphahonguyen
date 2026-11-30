@@ -1,0 +1,20 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 500;
+}
+.form textarea {
+  min-height: 140px;
+  padding-block: var(--s2);
+  resize: vertical;
+  font: inherit;
+}
+.form button {
+  align-self: flex-start;
+}

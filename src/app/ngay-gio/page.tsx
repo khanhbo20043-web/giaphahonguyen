@@ -21,7 +21,7 @@ export default function GioPage() {
         <EmptyState
           title="Chưa có ngày giỗ nào được ghi"
           actions={
-            <Link className="btn btn-primary" href="/bo-sung">
+            <Link className="btn btn-primary" href="/lien-he">
               Xem cách bổ sung
             </Link>
           }

@@ -61,3 +61,20 @@
   color: var(--accent);
   font: 700 15px var(--font-serif);
 }
+
+.contact {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--s2) var(--s4);
+  margin: var(--s4) 0 0;
+}
+.contact dt {
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.contact dd {
+  margin: 0;
+}
+.more {
+  margin-top: var(--s5);
+}

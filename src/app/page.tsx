@@ -64,7 +64,7 @@ export default function HomePage() {
     ["#cac-nhanh", "Các nhánh", `${branches.length} nhánh tỏa ra từ cụ ${root.callName}.`],
     ["/pha-do?so-do=cac-doi-tren", "Các đời trên", `${peopleInChart("cac-doi-tren").length} người, từ cụ ${top.callName}.`],
     ["/ngay-gio", "Ngày giỗ", gioCount ? `${gioCount} ngày giỗ, tự đổi sang dương lịch.` : "Lịch giỗ theo âm lịch, tự đổi sang dương lịch."],
-    ["/bo-sung", "Đóng góp tư liệu", "Gửi tên, ngày giỗ, ảnh để gia phả thêm đầy đủ."],
+    ["/lien-he", "Liên hệ & đóng góp", "Gửi tên, ngày giỗ, ảnh để gia phả thêm đầy đủ."],
   ];
 
   return (
@@ -277,7 +277,7 @@ export default function HomePage() {
           <SectionHead eyebrow="Cùng tiếp nối" title="Gìn giữ ký ức, nối dài mạch nguồn" light>
             Mỗi cái tên, mỗi ngày giỗ, mỗi tấm ảnh bạn góp vào đều giúp gia phả thêm đầy đặn cho con cháu mai sau.
           </SectionHead>
-          <Link className="btn btn-gold" href="/bo-sung">
+          <Link className="btn btn-gold" href="/lien-he">
             Đóng góp tư liệu
           </Link>
         </div>

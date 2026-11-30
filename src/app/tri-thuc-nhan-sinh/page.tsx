@@ -31,7 +31,7 @@ export default function KnowledgePage() {
         <EmptyState
           title="Chưa có bài viết nào"
           actions={
-            <Link className="btn btn-primary" href="/bo-sung">
+            <Link className="btn btn-primary" href="/lien-he">
               Gửi bài viết
             </Link>
           }

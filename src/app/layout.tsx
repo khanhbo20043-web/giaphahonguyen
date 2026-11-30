@@ -96,7 +96,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <h2 id="ft-dong-gop">Cùng tiếp nối</h2>
               <ul>
                 <li>
-                  <Link href="/bo-sung">Đóng góp tư liệu</Link>
+                  <Link href="/lien-he">Liên hệ & đóng góp</Link>
                 </li>
                 <li>
                   <Link href="/pha-do?so-do=cac-doi-tren">Các đời trên</Link>

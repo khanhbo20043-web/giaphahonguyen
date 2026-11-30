@@ -86,6 +86,16 @@ Thêm một khối mới vào **ngay sau anh chị em của cháu**, nhớ dấu
 ```
 Mã mới nên bắt đầu từ `p1001`, `p1002`... để không trùng mã cũ.
 
+### Thông tin trang Liên hệ (`data/clan.json`)
+Điền vào mục `contact`; ô nào để trống `""` thì trang ghi "Đang cập nhật". Có email thì trang Liên hệ tự hiện ô gửi lời nhắn.
+```json
+  "contact": {
+    "email": "ten@gmail.com",
+    "phone": "0912 345 678",
+    "address": "Nhà thờ họ Nguyễn, xóm Mỹ Khánh"
+  },
+```
+
 ### Đổi cài đặt riêng tư (`data/clan.json`)
 ```json
 "privacy": {

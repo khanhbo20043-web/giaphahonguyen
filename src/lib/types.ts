@@ -61,6 +61,8 @@ export interface ClanInfo {
   charts: Record<ChartId, { label: string; rootNote: string }>;
   intro: string[];
   motto: string;
+  /** Thông tin trang Liên hệ; để trống thì trang ghi "Đang cập nhật" */
+  contact?: { email?: string; phone?: string; address?: string };
   /** Ảnh lớn ở trang chủ (tùy chọn), ví dụ "/anh/nha-tho-ho.jpg" trong thư mục public/ */
   heroImage?: string;
   privacy: {

@@ -16,7 +16,7 @@ const NAV: (NavLink | NavGroup)[] = [
   { href: "/pha-do", label: "Phả đồ" },
   { href: "/pha-ky", label: "Phả ký" },
   { label: "Thư viện", children: LIBRARY_LINKS },
-  { href: "/bo-sung", label: "Đóng góp tư liệu" },
+  { href: "/lien-he", label: "Liên hệ" },
 ];
 
 export function SiteHeader({ title }: { title: string }) {
