@@ -25,8 +25,8 @@
     "address": ""
   },
   "privacy": {
-    "birthDateForLiving": "full",
-    "allowSearchEngines": false
+    "birthDateForLiving": "year",
+    "allowSearchEngines": true
   },
   "defaultCollapseFromGeneration": 3
 }

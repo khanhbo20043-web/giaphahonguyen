@@ -113,11 +113,11 @@ Mã mới nên bắt đầu từ `p1001`, `p1002`... để không trùng mã cũ
 ```json
 "privacy": {
   "birthDateForLiving": "year",
-  "allowSearchEngines": false
+  "allowSearchEngines": true
 }
 ```
 - `"birthDateForLiving": "year"`: chỉ hiện **năm sinh** của những người chưa có thông tin mất. `"full"` thì hiện đủ ngày.
-- `"allowSearchEngines": true`: cho phép Google tìm thấy trang. Mặc định `false`.
+- `"allowSearchEngines": true`: cho phép Google, Bing, Brave… tìm thấy trang (kèm sơ đồ trang `/sitemap.xml`). `false` thì chặn hết.
 
 ## Khi Vercel báo lỗi dữ liệu
 

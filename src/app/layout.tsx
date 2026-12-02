@@ -8,6 +8,7 @@ import { LIBRARY_LINKS } from "@/lib/nav";
 import { TodayLine } from "@/components/TopBar";
 import { clan } from "@/lib/genealogy";
 import { themeScript } from "@/lib/theme";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const body = Be_Vietnam_Pro({
@@ -27,6 +28,7 @@ const display = Merriweather({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: { default: clan.title, template: `%s · ${clan.title}` },
   description: `Gia phả họ ${clan.surname}, ${clan.place.full}. Phả đồ, phả ký và thông tin các đời con cháu.`,
   robots: clan.privacy.allowSearchEngines ? { index: true, follow: true } : { index: false, follow: false },
