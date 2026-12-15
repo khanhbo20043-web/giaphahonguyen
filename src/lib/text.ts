@@ -26,10 +26,10 @@ export const LUNAR_MONTHS = [
 
 export const WEEKDAYS = ["Chủ nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"] as const;
 
-/** "12-3" → "ngày 12 tháng Ba âm lịch" */
+/** "12-3" → "Ngày 12 Tháng 3 (Âm lịch)" */
 export function lunarDateText(value: string): string {
   const [d, m] = value.split("-").map(Number);
-  return `ngày ${d} tháng ${LUNAR_MONTHS[m] ?? m} âm lịch`;
+  return `Ngày ${d} Tháng ${m} (Âm lịch)`;
 }
 
 export function pad2(n: number): string {
