@@ -140,7 +140,15 @@ export default async function PersonPage({ params }: { params: Promise<Params> }
         NA
       ),
     ],
-    ["Năm mất", p.death?.year ? String(p.death.year) : p.status ?? NA],
+    p.death?.solar
+      ? [
+          "Ngày mất",
+          <>
+            {p.death.solar}
+            {p.death.lunar && <span className={`na ${styles.subline}`}>Âm lịch: {p.death.lunar}</span>}
+          </>,
+        ]
+      : ["Năm mất", p.death?.year ? String(p.death.year) : p.status ?? NA],
     [
       "Ngày giỗ",
       p.death?.lunarDate ? (

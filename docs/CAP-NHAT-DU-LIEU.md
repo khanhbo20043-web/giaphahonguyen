@@ -52,6 +52,8 @@ Bạn **không cần cài gì**: sửa ngay trên GitHub bằng trình duyệt, 
 | `birth.solar` | | Ngày sinh dương lịch `"dd/mm/yyyy"`, hoặc chỉ năm `"yyyy"` |
 | `birth.lunar` | | Ngày sinh âm lịch `"dd/mm/yyyy"` |
 | `death.year` | | Năm mất |
+| `death.solar` | | Ngày mất dương lịch `"dd/mm/yyyy"` (nhớ ghi cả `death.year`) |
+| `death.lunar` | | Ngày mất âm lịch `"dd/mm/yyyy"` |
 | `death.lunarDate` | | **Ngày giỗ âm lịch** dạng `"ngày-tháng"`, ví dụ giỗ 12 tháng Ba là `"12-3"`. Có mục này thì người đó tự hiện trong trang Ngày giỗ. |
 | `death.burial` | | Nơi an táng |
 | `status` | | Ghi chú tình trạng: `"Mất sớm"`, `"Liệt sĩ"`... |

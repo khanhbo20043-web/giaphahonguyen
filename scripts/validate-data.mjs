@@ -61,6 +61,8 @@ if (Array.isArray(people)) {
     if (!["so-do", "danh-sach"].includes(p.source)) errors.push(`${where}: source phải là "so-do" hoặc "danh-sach"`);
     checkDate(p.birth?.solar, SOLAR, where);
     checkDate(p.birth?.lunar, LUNAR, where);
+    checkDate(p.death?.solar, SOLAR, where);
+    checkDate(p.death?.lunar, LUNAR, where);
     if (p.death?.lunarDate !== undefined) {
       const m = String(p.death.lunarDate).match(LUNAR_DAY);
       if (!m || +m[1] < 1 || +m[1] > 30 || +m[2] < 1 || +m[2] > 12)

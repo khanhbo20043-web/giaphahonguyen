@@ -15,6 +15,10 @@ export interface BirthInfo {
 export interface DeathInfo {
   /** Năm mất (dương lịch) */
   year?: number;
+  /** Ngày mất dương lịch "dd/mm/yyyy", nếu biết đủ ngày */
+  solar?: string;
+  /** Ngày mất âm lịch "dd/mm/yyyy" */
+  lunar?: string;
   /** Ngày giỗ theo âm lịch, dạng "ngày-tháng", ví dụ "12-3" */
   lunarDate?: string;
   /** Nơi an táng */

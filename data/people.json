@@ -497,6 +497,12 @@
   "gender": "male",
   "parentId": "p48",
   "chart": "chi-truong",
+  "death": {
+   "year": 1998,
+   "solar": "23/07/1998",
+   "lunar": "01/06/1998",
+   "lunarDate": "1-6"
+  },
   "spouses": [
    {
     "name": "Hoàng Thị Chung"
